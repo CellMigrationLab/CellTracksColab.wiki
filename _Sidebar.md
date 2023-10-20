@@ -10,7 +10,7 @@
 ---
 
 ### 📊 [**Analysis & Visualization**](https://github.com/guijacquemet/CellTracksColab/wiki/Analysis-&-Visualization)
-- 🛠 [**Filter and Smooth Your Tracks**]()
+- 🛠 [**Track Visualization and Data Refinement**](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Visualization-and-Data-Refinement)
 - 📈 [**Track Metrics**](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics)
 - 📉 [**Plotting Track Metrics**](#PLACEHOLDER_LINK)
 - ✅ [**Quality Control**](#PLACEHOLDER_LINK)
