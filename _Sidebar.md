@@ -12,10 +12,10 @@
 ### 📊 [**Analysis & Visualization**](https://github.com/guijacquemet/CellTracksColab/wiki/Analysis-&-Visualization)
 - 🛠 [**Track Visualization and Data Refinement**](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Visualization-and-Data-Refinement)
 - 📈 [**Track Metrics**](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics)
-- 📉 [**Plotting Track Metrics**](#PLACEHOLDER_LINK)
-- ✅ [**Quality Control**](#PLACEHOLDER_LINK)
-- 🔍 [**Explore your high-dimensional data**](#PLACEHOLDER_LINK)
+- 📉 [**Plotting Track Metrics**](https://github.com/guijacquemet/CellTracksColab/wiki/Plotting-Track-Metrics)
+- ✅ [**Quality Control**](https://github.com/guijacquemet/CellTracksColab/wiki/Quality-Control)
+- 🔍 [**Explore your high-dimensional data**](https://github.com/guijacquemet/CellTracksColab/wiki/Explore-your-high%E2%80%90dimensional-data)
 
 ---
-### 🛠 [**Add custom analyses**](#PLACEHOLDER_LINK)
+### 🛠 [**Add custom analyses**](https://github.com/guijacquemet/CellTracksColab/wiki/Add-custom-analyses)
 
