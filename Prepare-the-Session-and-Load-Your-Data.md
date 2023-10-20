@@ -21,36 +21,21 @@ Once you have opened the notebook you want to use. Follow the instructions and r
 ### **3. Navigating to Your Dataset**
 - Use the Files tab (located on the left sidebar) in Google Colab.
 - Navigate to the folder containing your dataset on Google Drive.
-
-![Step 3 Screenshot](INSERT_LINK_TO_STEP3_SCREENSHOT_HERE)
-
----
-
-### **4. Loading Your Data into the Notebook**
 - Adjust the `Folder_path` parameter to match the path of your dataset on Google Drive.
-- Load your data while ensuring it adheres to the structure and format specified in the [Before Getting Started](LINK_TO_THE_PAGE) section.
-
-![Step 4 Screenshot](INSERT_LINK_TO_STEP4_SCREENSHOT_HERE)
-
----
-
-### **5. Using the Test Dataset**
+- Load your data while adhering to the structure and format specified in the [Before Getting Started](LINK_TO_THE_PAGE) section.
 - If you want to use the provided test dataset, set the `Use_test_dataset` parameter to `True`.
 - The test dataset will be downloaded and loaded automatically.
 
-![Step 5 Screenshot](INSERT_LINK_TO_STEP5_SCREENSHOT_HERE)
+![Step 3 Screenshot](INSERT_LINK_TO_STEP3_SCREENSHOT_HERE)
 
----
-
-### **6. Specify a Results Folder**
+### **4. Specify a Results Folder**
 - Choose a directory on your Google Drive for storing analysis results.
 - Adjust the `Results_Folder` parameter to match your chosen path.
-- If the folder doesn't exist, it will be created automatically.
 
-![Step 6 Screenshot](INSERT_LINK_TO_STEP6_SCREENSHOT_HERE)
+![Step 4 Screenshot](INSERT_LINK_TO_STEP6_SCREENSHOT_HERE)
 
 ---
-### **7. Understanding how your data are stored**
+### **5. Understanding how your data are stored**
 
 Once you've completed the data loading steps, two primary DataFrames will be generated, which contain the compiled information from your dataset:
 
@@ -71,5 +56,7 @@ Once you've completed the data loading steps, two primary DataFrames will be gen
   - Other columns similar to `merged_tracks_df` include `File_name`, `Condition`, `experiment_nb`, `Repeat`, and `Unique_ID`.
   
   Additionally, this DataFrame may have other spot-specific attributes and metrics.
+
+Both DataFrame are saved in your `Results_Folder`.
 
 
