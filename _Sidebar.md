@@ -9,12 +9,12 @@
 
 ---
 
-### 📊 **Analysis & Visualization**
+### 📊 [**Analysis & Visualization**](#PLACEHOLDER_LINK)
 - 📈 [**Track Metrics**](#PLACEHOLDER_LINK)
 - 📉 [**Plotting Track Metrics**](#PLACEHOLDER_LINK)
 - ✅ [**Quality Control**](#PLACEHOLDER_LINK)
 - 🔍 [**Explore your high-dimensional data**](#PLACEHOLDER_LINK)
 
 ---
-### 🔧 **Add custom analyses**
-- 🛠 [**Add custom analyses**](#PLACEHOLDER_LINK)
+### 🛠 [**Add custom analyses**](#PLACEHOLDER_LINK)
+
