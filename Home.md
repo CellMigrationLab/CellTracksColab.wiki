@@ -51,12 +51,4 @@ Make CellTracksColab truly yours. Add custom analyses, expand its capabilities, 
 ---
 
 
-## **💡 Need Help?**
-
-From FAQs to troubleshooting tips, you can find all the help you need to make your analysis journey.
-
-[Get Help](link_to_help_page)
-
----
-
 
