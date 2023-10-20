@@ -22,10 +22,11 @@ To begin your analysis journey, click the "Open In Colab" button below, correspo
 
 Prepare for your analysis journey. Understand the data requirements, familiarize yourself with the recommended folder hierarchy, and get hands-on with our test dataset.
 
-[Get Started with the General notebook](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
+  * [Check the Get Started page](https://github.com/guijacquemet/CellTracksColab/wiki/Getting-started)
 
+  * [Get Started with the General Notebook](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
 
-[Get Started with the TrackMate notebook](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
+  * [Get Started with the TrackMate Notebook](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
 
 ---
 
