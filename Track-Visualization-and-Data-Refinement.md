@@ -5,7 +5,7 @@ Visualizing raw tracks is the first critical step, ensuring that your data is lo
 - The platform visualizes tracks for each loaded CSV file.
 - Use the dropdown menu to select and inspect individual files dynamically.
   
-![Screenshot of Track Visualization](path_to_your_screenshot_for_track_visualization)
+> ![Screenshot of Track Visualization](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20tracks.png)
 
 ### **2. Filtering and Smoothing Tracks**
 Fine-tune your tracking data for a more precise analysis and interpretation:
@@ -26,18 +26,18 @@ Fine-tune your tracking data for a more precise analysis and interpretation:
 3. **Smoothing**: Control the track smoothing level.
 4. **Apply Filters**: Click this button to apply your chosen parameters.
 
-![Screenshot of Filteringf](path_to_your_screenshot_for_filtering)
+> ![Screenshot of Filtering](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20filter.png)
 
 ### **3. Choose Data for Further Analysis**
 After refining your data, it's pivotal to decide which dataset will serve as the foundation for subsequent analysis:
 
 - **Visual Comparison**: Contrast raw and filtered tracks side-by-side to make an informed decision.
   
-![Screenshot for Side by Side Comparison](path_to_your_screenshot_for_Side)
+> ![Screenshot for Side by Side Comparison](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20compare%20tracks.png)
 
 - **Dataset Selection**:
   - **Raw Data**: The unmodified initial dataset.
   - **Smoothed and Filtered Data**: The refined dataset after filtering and smoothing.
   - Make your choice based on visual assessment and research needs.
   
-![Screenshot for Data Decision](path_to_your_screenshot_for_data_decision)
+> ![Screenshot for Data Decision](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20data%20to%20use.png)
