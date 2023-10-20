@@ -32,7 +32,7 @@ If you're unfamiliar with Google Colab:
 
 * [Get Started with the TrackMate notebook](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
 
----
+- If you want CellTracksColab to be compatible with other dataset formats, please be in touch.
 
 ---
 
