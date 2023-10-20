@@ -18,13 +18,25 @@ Once you have opened the notebook you want to use. Follow the instructions and r
 
 ---
 
-### **3. Navigating to Your Dataset**
-- Use the Files tab (located on the left sidebar) in Google Colab.
-- Navigate to the folder containing your dataset on Google Drive.
-- Adjust the `Folder_path` parameter to match the path of your dataset on Google Drive.
-- Load your data while adhering to the structure and format specified in the [Before Getting Started](LINK_TO_THE_PAGE) section.
-- If you want to use the provided test dataset, set the `Use_test_dataset` parameter to `True`.
-- The test dataset will be downloaded and loaded automatically.
+### **3. Navigating to Your Dataset on Google Drive**
+
+1. **Access Google Drive within Colab**: 
+   - Click on the Files tab located on the left sidebar in Google Colab to access your Google Drive files.
+   
+2. **Locate Your Dataset**:
+   - Browse and find the folder that contains your dataset.
+
+3. **Update Dataset Path**:
+   - Ensure the `Folder_path` parameter in the notebook reflects the exact path to your dataset on Google Drive.
+
+4. **Adhere to Data Organization**:
+   - Please make sure your data is organized as required. Depending on which notebook you're working with, the data requirements might vary.
+     - For the General notebook: [Data Organization & Requirements](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
+     - For the TrackMate notebook: [Data Organization & Requirements](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
+
+5. **Using the Test Dataset (Optional)**:
+   - To explore using the provided test dataset, set the `Use_test_dataset` parameter to `True`.
+   - This will prompt the notebook to download and load the test dataset for you automatically.
 
 ![Step 3 Screenshot](INSERT_LINK_TO_STEP3_SCREENSHOT_HERE)
 
