@@ -40,8 +40,6 @@ Prepare for your analysis journey. Understand the data requirements, familiarize
 
 Each section breaks down complex analysis into digestible steps, ensuring a smooth and comprehensive understanding.
 
-[Begin Analysis](link_to_analysis_sections_overview_page)
-
 ---
 
 ## **🛠 Adding Your Own Analysis**
