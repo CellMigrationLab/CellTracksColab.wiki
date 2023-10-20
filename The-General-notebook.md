@@ -1,9 +1,3 @@
----
-
-## 🌟 **Before Getting Started with the General Notebook** 🌟
-
----
-
 #### 🛠 **Data Requirements**
 
 For a successful analysis using this notebook, ensure your data meets the following criteria:
