@@ -4,13 +4,10 @@
 
 CellTracksColab offers advanced capabilities to refine and enhance the quality of your tracking data:
 
-- **Track Filtering**: Easily remove short-lived or irrelevant tracks to focus on significant object movements.
+- **Track Filtering**: Remove short-lived or irrelevant tracks to focus on significant object movements.
 - **Track Smoothing**: Address jitteriness in object tracks using moving average. It is beneficial when the main interest is discerning an object's overall movement direction rather than momentary shifts.
 
 For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
-
-
-![Screenshot of Filter & Smooth Features](path_to_your_screenshot_for_filter_and_smooth)
 
 ## 📈 Track Metrics
 
@@ -22,8 +19,6 @@ CellTracksColab computes multiple useful track metrics :
 - **Spatial Coverage**: Represents the area or volume covered by an object's movement in 2D or 3D space, respectively.
 
 For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
-
-![Screenshot of Track Metrics](path_to_your_screenshot_for_track_metrics)
 
 ## 📉 Plotting Track Metrics
 
@@ -37,19 +32,14 @@ Visualization tools in CellTracksColab facilitate the interpretation of tracking
 For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
 
 
-![Screenshot of Plotting Track Metrics](path_to_your_screenshot_for_plotting_track_metrics)
-
 ## ✅ Quality Control
 
-Quality control ensures that the tracking data is consistent, reliable, and free from outliers.
+Quality control ensures the tracking data is consistent, reliable, and outliers-free.
 
 - **Hierarchical Clustering**: Used to determine the similarity among different fields of view, experimental conditions, and repeats.
 - **Dendrograms**: Visual representations showcasing the hierarchical relationship between data points.
 
 For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
-
-
-![Screenshot for Quality Control](path_to_your_screenshot_for_quality_control)
 
 ## 🔍 Explore your high-dimensional data
 
@@ -62,7 +52,4 @@ High-dimensional tracking data can be overwhelming, but CellTracksColab offers t
 - **Fingerprinting**: This feature captures the distribution of clusters across different experimental conditions, providing a holistic and unbiased snapshot of the data.
 
 For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
-
-
-![Screenshot for High-dimensional data exploration](path_to_your_screenshot_for_data_exploration)
 
