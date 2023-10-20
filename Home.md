@@ -1,0 +1,68 @@
+# **CellTracksColab Wiki**
+
+---
+
+Welcome to CellTracksColab, your comprehensive platform for analyzing cell migration tracks. Whether you're a beginner or an experienced researcher, our platform offers intuitive guidance every step of the way. You'll find detailed explanations in the notebooks to help you navigate the analysis process. Plus, a test dataset is provided to get you started immediately.
+
+
+## 🛠️ **Quick Start**
+To begin your analysis journey, click the "Open In Colab" button below, corresponding to your data type. For a seamless experience, right-click the button and select "Open in a new tab."
+
+
+1. **For TrackMate Data**:
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_TrackMate.ipynb)
+
+2. **For Other Data**:
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab.ipynb)
+
+---
+
+
+## **🔬 Introduction to CellTracksColab**
+
+Dive deep into the world of cell migration track analysis with CellTracksColab. 
+
+[Explore Introduction](link_to_introduction_page)
+
+---
+
+## **🚀 Before Getting Started**
+
+Prepare for your analysis journey. Understand the data requirements, familiarize yourself with the recommended folder hierarchy, and get hands-on with our test dataset.
+
+[Get Started](link_to_before_getting_started_page)
+
+---
+
+## **📊 Analysis Sections**
+
+1. **🛠 Prepare the Session and Load Your Data**
+2. **📈 Compute Additional Metrics**
+3. **🎨 Plot Track Parameters**
+4. **🔎 Quality Control**
+5. **🌌 Explore Your High-dimensional Data**
+
+Each section breaks down complex analysis into digestible steps, ensuring a smooth and comprehensive understanding.
+
+[Begin Analysis](link_to_analysis_sections_overview_page)
+
+---
+
+## **🛠 Adding Your Own Analysis**
+
+Make CellTracksColab truly yours. Add custom analyses, expand its capabilities, and contribute to the community. Learn the best practices and get creative!
+
+[Customize and Contribute](link_to_adding_your_own_analysis_page)
+
+---
+
+
+## **💡 Need Help?**
+
+From FAQs to troubleshooting tips, you can find all the help you need to make your analysis journey.
+
+[Get Help](link_to_help_page)
+
+---
+
+
