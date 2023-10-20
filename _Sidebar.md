@@ -10,7 +10,7 @@
 ---
 
 ### 📊 [**Analysis & Visualization**](#PLACEHOLDER_LINK)
-- 📈 [**Track Metrics**](#PLACEHOLDER_LINK)
+- 📈 [**Track Metrics**](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics)
 - 📉 [**Plotting Track Metrics**](#PLACEHOLDER_LINK)
 - ✅ [**Quality Control**](#PLACEHOLDER_LINK)
 - 🔍 [**Explore your high-dimensional data**](#PLACEHOLDER_LINK)
