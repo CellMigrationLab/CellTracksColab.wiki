@@ -18,12 +18,9 @@ In this section, users can generate visual representations and statistical analy
 
 ---
 
-## **Plot Examples**
+## **Example**
 
-<div style="display: flex; justify-content: space-between;">
-    <img src="https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot4.png" alt="Example" width="45%" />
-    <img src="https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot4.png" alt="Example" width="45%" />
-</div>
+> ![Example](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20plot%20example.png)
 
 ---
 
