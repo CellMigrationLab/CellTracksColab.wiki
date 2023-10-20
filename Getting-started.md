@@ -1,4 +1,3 @@
-# **Before Getting Started with CellTracksColab**
 
 Welcome to **CellTracksColab**! Before diving into the platform, let's ensure you have everything set up correctly and understand some foundational concepts.
 
