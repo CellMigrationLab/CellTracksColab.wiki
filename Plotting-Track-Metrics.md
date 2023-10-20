@@ -14,12 +14,16 @@ In this section, users can generate visual representations and statistical analy
 
 1. **Visualize Track Parameters**: Create box plots for all available track parameters using `matplotlib` and `seaborn`, two popular Python visualization libraries. Each biological repeat is represented as individual data points, color-coded for distinction.
 2. **Statistical Analyses**: Examining metrics like Cohen's d, the Randomization Test, and the Bonferroni Correction. All are displayed as mirrored heatmaps.
-3. **Save Your Results**: All your generated graphs and data are automatically saved in your results folder, ensuring that you can revisit and share your findings.
+3. **Save Your Results**: All your generated graphs and data are automatically saved in your results folder, ensuring you can revisit and share your findings.
 
 ---
 
 ## **Plot Examples**
 
+<div style="display: flex; justify-content: space-between;">
+    <img src="https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot4.png" alt="Example" width="45%" />
+    <img src="https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot4.png" alt="Example" width="45%" />
+</div>
 
 ---
 
@@ -31,7 +35,7 @@ This metric quantifies the size of the difference between two groups, normalized
 - **Medium**: 0.2 to 0.5
 - **Large**: 0.5 and above
 
-Cohen's d provides a quantitative measure of the observed difference, offering insights beyond statistical significance.
+Cohen's d quantitatively measures the observed difference, offering insights beyond statistical significance.
 
 ### 2. **Randomization Test**:
 This non-parametric test evaluates whether the observed differences could have arisen from random chance. Shuffling condition labels multiple times and recalculating Cohen's d provides a p-value that signifies the chance of occurrence of the observed difference.
