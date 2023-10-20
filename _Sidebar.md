@@ -1,5 +1,3 @@
-## 🌐 **CellTracksColab Wiki Navigation**
-
 ---
 🏠 [**Home**](https://github.com/guijacquemet/CellTracksColab/wiki)
 ---
