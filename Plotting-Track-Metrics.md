@@ -10,7 +10,7 @@ In this section, users can generate visual representations and statistical analy
 
 ---
 
-## **Plots:**
+## **What you can achieve:**
 
 1. **Visualize Track Parameters**: Create box plots for all available track parameters using `matplotlib` and `seaborn`, two popular Python visualization libraries. Each biological repeat is represented as individual data points, color-coded for distinction.
 2. **Statistical Analyses**: Examining metrics like Cohen's d, the Randomization Test, and the Bonferroni Correction. All are displayed as mirrored heatmaps.
@@ -18,7 +18,12 @@ In this section, users can generate visual representations and statistical analy
 
 ---
 
-## **Statistical Analyses:**
+## **Plot Examples**
+
+
+---
+
+## **Interpret the Statistical Analyses:**
 
 ### 1. **Cohen's d (Effect Size)**:
 This metric quantifies the size of the difference between two groups, normalized by their pooled standard deviation:
@@ -26,7 +31,7 @@ This metric quantifies the size of the difference between two groups, normalized
 - **Medium**: 0.2 to 0.5
 - **Large**: 0.5 and above
 
-Cohen's d provides a quantitative measure of the difference observed, offering insights beyond just statistical significance.
+Cohen's d provides a quantitative measure of the observed difference, offering insights beyond statistical significance.
 
 ### 2. **Randomization Test**:
 This non-parametric test evaluates whether the observed differences could have arisen from random chance. Shuffling condition labels multiple times and recalculating Cohen's d provides a p-value that signifies the chance of occurrence of the observed difference.
@@ -41,11 +46,6 @@ The Bonferroni Correction adjusts the significance thresholds to mitigate false 
 Your plots are safely stored in:
 - **PDF Format**: `track_parameters_plots/pdf` directory in your results folder.
 - **CSV Format**: `track_parameters_plots/csv` directory, containing combined statistical data for each track parameter.
-
----
-
-## **Examples**
-
 
 ---
 
