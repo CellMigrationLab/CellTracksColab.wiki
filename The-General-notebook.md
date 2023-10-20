@@ -15,6 +15,15 @@ For a successful analysis using this notebook, ensure your data meets the follow
 
 Be advised: This notebook does not support Track splitting.
 
+**Example**
+
+| Track ID | X Coordinate | Y Coordinate | Z Coordinate | Time Point | 
+|----|------------|------------|------------|------------|
+| 0  | 687.991    | 150.047    | 0.0        | 0.0        | 
+| 1  | 1255.994   | 467.008    | 0.0        | 0.0        |
+| 2  | 171.994    | 853.024    | 0.0        | 0.0        |
+... (and so on)
+
 ---
 
 #### 📂 **Data Organization Blueprint**
@@ -49,7 +58,7 @@ In this representation, different symbols are used to represent folders and file
 
 A test dataset can be downloaded directly within this notebook or accessed via the following link:
 
-[**Test Dataset on Zenodo**](https://zenodo.org/record/8413510)
+[**Test Dataset on Zenodo**](https://zenodo.org/records/8420011)
 
 ---
 
