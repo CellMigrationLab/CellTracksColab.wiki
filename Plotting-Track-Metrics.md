@@ -45,7 +45,7 @@ The Bonferroni Correction adjusts the significance thresholds to mitigate false 
 
 Your plots are safely stored in:
 - **PDF Format**: `track_parameters_plots/pdf` directory in your results folder.
-- **CSV Format**: `track_parameters_plots/csv` directory, containing combined statistical data for each track parameter.
+- **CSV Format**: `track_parameters_plots/csv` directory in your results folder.
 
 ---
 
