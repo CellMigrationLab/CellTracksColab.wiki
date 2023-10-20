@@ -1,6 +1,6 @@
 ## **Prepare the Session and Load Your Data**
 
-Once you have opened the notebook you want to use. Follow the instructions and run the code cells in sequence, one after the other, to ensure smooth execution. Enjoy your analysis journey with CellTracksColab!
+Once you have opened the notebook you want to use, follow the instructions and run the code cells in sequence, one after the other, to ensure smooth execution. Enjoy your analysis journey with CellTracksColab!
 
 ### **1. Installation and Setup**
 - Set up the necessary dependencies and libraries.
@@ -30,7 +30,7 @@ Once you have opened the notebook you want to use. Follow the instructions and r
    - Ensure the `Folder_path` parameter in the notebook reflects the exact path to your dataset on Google Drive.
 
 4. **Adhere to Data Organization**:
-   - Please make sure your data is organized as required. Depending on which notebook you're working with, the data requirements might vary.
+   - Please make sure your data is organized as required. The data requirements might vary depending on which notebook you're working with.
      - For the General notebook: [Data Organization & Requirements](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
      - For the TrackMate notebook: [Data Organization & Requirements](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
 
@@ -38,16 +38,14 @@ Once you have opened the notebook you want to use. Follow the instructions and r
    - To explore using the provided test dataset, set the `Use_test_dataset` parameter to `True`.
    - This will prompt the notebook to download and load the test dataset for you automatically.
 
-![Step 3 Screenshot](INSERT_LINK_TO_STEP3_SCREENSHOT_HERE)
-
-### **4. Specify a Results Folder**
+6. **Specify a Results Folder**:
 - Choose a directory on your Google Drive for storing analysis results.
 - Adjust the `Results_Folder` parameter to match your chosen path.
 
-![Step 4 Screenshot](INSERT_LINK_TO_STEP6_SCREENSHOT_HERE)
+![Step 3 Screenshot](INSERT_LINK_TO_STEP3_SCREENSHOT_HERE)
 
 ---
-### **5. Understanding how your data are stored**
+### **4. Understanding how your data are stored**
 
 Once you've completed the data loading steps, two primary DataFrames will be generated, which contain the compiled information from your dataset:
 
@@ -69,6 +67,6 @@ Once you've completed the data loading steps, two primary DataFrames will be gen
   
   Additionally, this DataFrame may have other spot-specific attributes and metrics.
 
-Both DataFrame are saved in your `Results_Folder`.
+Both DataFrames are saved in your `Results_Folder`.
 
 
