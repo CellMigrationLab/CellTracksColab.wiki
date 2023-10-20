@@ -1,5 +1,17 @@
 # Analysis & Visualization in CellTracksColab
 
+## 🔧 Filter and Smooth Your Tracks
+
+CellTracksColab offers advanced capabilities to refine and enhance the quality of your tracking data:
+
+- **Track Filtering**: Easily remove short-lived or irrelevant tracks to focus on significant object movements.
+- **Track Smoothing**: Address jitteriness in object tracks using moving average. It is beneficial when the main interest is discerning an object's overall movement direction rather than momentary shifts.
+
+For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
+
+
+![Screenshot of Filter & Smooth Features](path_to_your_screenshot_for_filter_and_smooth)
+
 ## 📈 Track Metrics
 
 CellTracksColab computes multiple useful track metrics :
@@ -13,8 +25,6 @@ For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/w
 
 ![Screenshot of Track Metrics](path_to_your_screenshot_for_track_metrics)
 
-
-
 ## 📉 Plotting Track Metrics
 
 Visualization tools in CellTracksColab facilitate the interpretation of tracking data.
@@ -24,6 +34,9 @@ Visualization tools in CellTracksColab facilitate the interpretation of tracking
 - Distinct color-coding for biological repeat aids clarity.
 - Statistical insights, such as Cohen's d-value and randomization p-values, are provided, allowing researchers to discern significant patterns in their data.
 
+For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
+
+
 ![Screenshot of Plotting Track Metrics](path_to_your_screenshot_for_plotting_track_metrics)
 
 ## ✅ Quality Control
@@ -32,6 +45,9 @@ Quality control ensures that the tracking data is consistent, reliable, and free
 
 - **Hierarchical Clustering**: Used to determine the similarity among different fields of view, experimental conditions, and repeats.
 - **Dendrograms**: Visual representations showcasing the hierarchical relationship between data points.
+
+For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
+
 
 ![Screenshot for Quality Control](path_to_your_screenshot_for_quality_control)
 
@@ -44,6 +60,9 @@ High-dimensional tracking data can be overwhelming, but CellTracksColab offers t
 - **Heatmaps & Track Metrics**: By plotting track metrics for each cluster, users can understand the characteristics defining each group. Normalized heatmaps further assist in understanding the variation of metrics across clusters.
 - **Exemplar Tracks**: HDBSCAN can pinpoint representative tracks for each cluster, bridging the gap between abstract data points and tangible examples.
 - **Fingerprinting**: This feature captures the distribution of clusters across different experimental conditions, providing a holistic and unbiased snapshot of the data.
+
+For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
+
 
 ![Screenshot for High-dimensional data exploration](path_to_your_screenshot_for_data_exploration)
 
