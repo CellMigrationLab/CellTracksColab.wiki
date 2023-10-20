@@ -27,9 +27,9 @@ Here's a minimalistic view of the kind of data you'd be working on within the Tr
 | 2        | 0.0         | 29.0       | 30.0           | 196.9              |
 ... (and so on)
 
-You can also check our test datasets [here](https://zenodo.org/records/8413510).
+You can also check our test dataset [here](https://zenodo.org/records/8413510).
 
-#### 📂 **Data Organization Blueprint**
+#### 📂 **Data Organization**
 
 To load your TrackMate outputs, your dataset should be meticulously organized into a two-tiered folder hierarchy as depicted below:
 
