@@ -18,14 +18,6 @@ To begin your analysis journey, click the "Open In Colab" button below, correspo
 ---
 
 
-## **🔬 Introduction to CellTracksColab**
-
-Dive deep into the world of cell migration track analysis with CellTracksColab. 
-
-[Explore Introduction](link_to_introduction_page)
-
----
-
 ## **🚀 Before Getting Started**
 
 Prepare for your analysis journey. Understand the data requirements, familiarize yourself with the recommended folder hierarchy, and get hands-on with our test dataset.
