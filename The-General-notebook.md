@@ -26,7 +26,7 @@ Be advised: This notebook does not support Track splitting.
 
 ---
 
-#### 📂 **Data Organization Blueprint**
+#### 📂 **Data Organization**
 
 For smooth processing, maintain a two-tiered folder hierarchy:
 
