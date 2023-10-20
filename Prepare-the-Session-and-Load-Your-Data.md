@@ -6,7 +6,7 @@ Once you have opened the notebook you want to use, follow the instructions and r
 - Set up the necessary dependencies and libraries.
 - Install the required packages.
 
-![Step 1 Screenshot](INSERT_LINK_TO_STEP1_SCREENSHOT_HERE)
+> ![Installation and Setup](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20install.png)
 
 ---
 
@@ -14,14 +14,14 @@ Once you have opened the notebook you want to use, follow the instructions and r
 - Ensure your data is available on Google Drive.
 - Authenticate and authorize the notebook to access your Google Drive.
 
-![Step 2 Screenshot](INSERT_LINK_TO_STEP2_SCREENSHOT_HERE)
+> ![Google Drive Connection](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20Google%20Drive.png)
 
 ---
 
 ### **3. Navigating to Your Dataset on Google Drive**
 
 1. **Access Google Drive within Colab**: 
-   - Click on the Files tab located on the left sidebar in Google Colab to access your Google Drive files.
+   - Click on the Files tab on the left sidebar in Google Colab to access your Google Drive files.
    
 2. **Locate Your Dataset**:
    - Browse and find the folder that contains your dataset.
@@ -42,7 +42,7 @@ Once you have opened the notebook you want to use, follow the instructions and r
 - Choose a directory on your Google Drive for storing analysis results.
 - Adjust the `Results_Folder` parameter to match your chosen path.
 
-![Step 3 Screenshot](INSERT_LINK_TO_STEP3_SCREENSHOT_HERE)
+> ![Step 3 Screenshot](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20load%20your%20data.png)
 
 ---
 ### **4. Understanding how your data are stored**
