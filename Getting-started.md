@@ -28,9 +28,9 @@ If you're unfamiliar with Google Colab:
 - **Organization**: Files should be organized within a two-tiered folder hierarchy: primary folder for experimental conditions and subfolders for biological repeats.
 - **Limitations**: CellTracksColab does not support track splitting or merging.
 
-* [Get Started with the General notebook](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
+  * [Get Started with the General notebook](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
 
-* [Get Started with the TrackMate notebook](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
+  * [Get Started with the TrackMate notebook](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
 
 - If you want CellTracksColab to be compatible with other dataset formats, please be in touch.
 
