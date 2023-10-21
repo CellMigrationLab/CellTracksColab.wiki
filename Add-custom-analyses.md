@@ -2,6 +2,14 @@
 
 Welcome to the realm of customization in CellTracksColab! This guide will help you extend the platform's capabilities to suit your specific needs. Whether you're aiming to implement a unique data-loading strategy or compute custom track metrics, you're in the right place. However, before diving deep into custom analyses, it's essential to understand the foundation: the way CellTracksColab handles and stores data.
 
+CellTracksColab harnesses the power of Jupyter notebooks, providing a flexible and interactive platform for cell tracking analysis. The inherent modularity of these notebooks is a critical feature that makes CellTracksColab so adaptable to a researcher's needs. Here's how this modularity aids in integrating custom analyses:
+
+- **Ease of Insertion**: CellTracksColab's structure allows for integrating new cells. Whether halfway through an analysis or starting, seamlessly insert a new cell to add custom code, enhancing your analysis capabilities.
+
+- **Iterative Development**: The cell-based structure of CellTracksColab promotes iterative code development. As you introduce custom analyses, you can refine, test, and optimize them step-by-step, all within the platform's interactive environment.
+
+In summary, CellTracksColab's modularity, stemming from its Jupyter notebook foundation, provides an accommodating environment for researchers to introduce and test custom cell tracking analyses seamlessly.
+
 ---
 
 ## 1. **Understanding Data Storage in CellTracksColab**
