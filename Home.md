@@ -8,22 +8,37 @@ Welcome to CellTracksColab, your comprehensive platform for analyzing cell migra
 
 CellTracksColab is inspired by several key projects in cell tracking and analysis. We acknowledge the influential contributions of **[Traject3d](https://www.nature.com/articles/s41467-022-32958-x)**, **[CellPhe](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10070448/)**, **[CelltrackR](https://www.sciencedirect.com/science/article/pii/S2667119021000033)**, the **[MotilityLab website](https://www.motilitylab.net/)**, and **[Cellplato on Zenodo](https://zenodo.org/records/8096717)**. The innovative use of UMAP and HDBSCAN for analyzing tracking data, as featured in CellTracksColab, was first introduced in **[CellPlato](https://github.com/Michael-shannon/cellPLATO)**.
 
+---
 
 ## 🛠️ **Quick Start**
+
 To begin your analysis journey, click the "Open In Colab" button below, corresponding to your data type. For a seamless experience, right-click the button and select "Open in a new tab."
 
-
 1. **For TrackMate Data**:
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab%20-%20TrackMate.ipynb)
+   - Delve into your TrackMate data with our specialized notebook.
+   - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab%20-%20TrackMate.ipynb)
 
-2. **For Other Data**:
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab.ipynb)
+2. **Analysis for Other Data Types**:
+   - Explore our general-purpose notebook for analyzing diverse tracking datasets.
+   - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab.ipynb)
 
-Do you want to just load a dataset already in the CellTracksColab format? or share a dataset with colleagues, check out our viewer notebook!
+## 🔍 **Additional Notebooks**
 
-3. **CellTracksColab - Viewer**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Viewer.ipynb)
+Maximize your analysis with our supplementary tools and modules.
 
+### 🌐 **Data Viewing and Sharing**
 
+- **CellTracksColab - Viewer**:
+  - Ideal for loading datasets in CellTracksColab format or sharing data with colleagues.
+  - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Viewer.ipynb)
+
+### 📈 **Advanced Analysis Modules**
+
+- **CellTracksColab - Track Clustering Analysis**:
+  - Dive deeper into your dataset with our track clustering analysis module.
+  - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Track_Clustering.ipynb)
+
+- More to come soon
 
 ---
 
