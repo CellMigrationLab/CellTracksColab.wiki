@@ -101,7 +101,7 @@ HDBSCAN excels in clustering data from UMAP or t-SNE outputs. It determines clus
 #### How to Use
 - **Raw Image Location**: Specify the directory of raw stack data.
 - **File Compatibility**: Only .tif or .tiff files are supported, named corresponding to their analysis CSV files.
-- **Pixel Calibration**: Use the same calibration as in TrackMate for consistency.
+- **Pixel Calibration**: Use the same pixel calibration for consistency.
 - **Interactive Visualization**: Select clusters to view overlaid information on microscopy video frames.
 
 ---
