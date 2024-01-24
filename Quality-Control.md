@@ -12,7 +12,7 @@ Ensuring a balanced dataset is crucial in cell tracking and similar biological a
 
 > **Note**: If your data is imbalanced, consider balancing it when plotting your track metrics to prevent skewing your results.
 
-> ![Dataset Balance Evaluation](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20tracks.png)
+> ![Dataset Balance Evaluation](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Balancing.png)
 
 
 
