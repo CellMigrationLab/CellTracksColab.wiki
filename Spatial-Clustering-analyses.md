@@ -54,7 +54,7 @@ Ripley's L function is derived from Ripley's K Function.
 Ripley's K function, a vital tool in spatial analysis, elucidates clustering or dispersion patterns of points in a two-dimensional space.
 
 ### How Ripley's K Function Works
-- **K_r = ripley_k(points, r, area)
+- K_r = ripley_k(points, r, area)
   - `points`: The coordinates of the points in the dataset.
   - `r`: The radius within which to count point pairs.
   - `area`: The total area of the region being analyzed.
