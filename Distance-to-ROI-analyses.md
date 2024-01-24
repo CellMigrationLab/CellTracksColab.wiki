@@ -21,7 +21,7 @@ The "Distance to ROI" notebook in CellTracksColab analyzes movement tracks relat
 ### Distance Calculation Process
 
 - **ROI Image Processing**: Read ROI images, ensuring correct naming and format.
-- **Distance Transform Application**: Calculate the distance to the nearest labeled pixel in the ROI image for each spot.
+- **Distance Transform Application**: For each spot in the DataFrame, calculate the distance to the nearest labeled pixel in the ROI image using the distance transform method.
 - **Pixel Calibration Adjustment**: Convert distances from pixel units to real-world units (e.g., micrometers) using the pixel calibration value.
 
 ### Visual Validation and Metrics Calculation
