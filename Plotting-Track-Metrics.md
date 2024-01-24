@@ -18,7 +18,7 @@ In this section, users can generate visual representations and statistical analy
 
 ---
 
-## **Example**
+## **Examples**
 
 > ![Example](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Directionality_Plot.png)
 
