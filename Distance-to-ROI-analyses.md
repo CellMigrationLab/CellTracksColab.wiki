@@ -23,19 +23,61 @@ The "Distance to ROI" notebook in CellTracksColab analyzes movement tracks relat
 2. **Specify ROI Folder Path**: Indicate the directory containing ROI images, following the correct format and naming conventions.
 3. **Define ROI Name and Pixel Calibration**: Align the ROI name with image files and specify pixel calibration for accurate measurements.
 
-### Distance Calculation Process
+## Distance Calculation Process
 
 - **ROI Image Processing**: Read ROI images, ensuring correct naming and format.
 - **Distance Transform Application**: For each spot in the DataFrame, calculate the distance to the nearest labeled pixel in the ROI image using the distance transform method.
 - **Pixel Calibration Adjustment**: Convert distances from pixel units to real-world units (e.g., micrometers) using the pixel calibration value.
 
-### Visual Validation and Metrics Calculation
+## Visual Validation 
 
 - **Visual Check**: Validate computed distances in the notebook.
 
 > ![Distance_to_ROI](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Distance_to_ROI.png)
 
-- **Metrics Computation**: Calculate metrics like MaxDistance, MinDistance, MedianDistance, and more to analyze spatial behavior in relation to ROIs.
+### Metrics Computation 
+
+Calculate metrics like MaxDistance, MinDistance, MedianDistance, and more to analyze spatial behavior in relation to ROIs.
+
+1. **MaxDistance_{ROI_name}**:
+   - The maximum distance of the track from the ROI during the tracking period.
+   - Indicates the farthest point reached relative to the ROI.
+
+2. **MinDistance_{ROI_name}**:
+   - The minimum distance of the track from the ROI during the tracking period.
+   - Represents the closest approach to the ROI.
+
+3. **StartDistance_{ROI_name}** and **EndDistance_{ROI_name}**:
+   - Distances from the ROI at the start and end of the tracking period, respectively.
+   - Useful for understanding initial and final positioning relative to the ROI.
+
+4. **MedianDistance_{ROI_name}**:
+   - The median of all recorded distances to the ROI.
+   - Provides a central tendency measure, less affected by outliers than the mean.
+
+5. **StdDevDistance_{ROI_name}**:
+   - Standard deviation of the distances.
+   - Indicates the variability or consistency of the track's distance from the ROI.
+
+6. **DirectionMovement_{ROI_name}**:
+   - Calculated as `EndDistance - StartDistance`.
+   - A positive value indicates moving away from the ROI over time, and a negative value suggests moving closer.
+
+7. **AvgRateChange_{ROI_name}**:
+   - Average rate of change in distance per frame.
+   - Helps assess the speed of movement towards or away from the ROI.
+
+8. **PercentageChange_{ROI_name}**:
+   - Percentage change in distance from the start to the end of the track.
+   - Normalizes the movement relative to the initial distance.
+
+9. **TrendSlope_{ROI_name}**:
+   - Slope of a linear regression line fitted to the distance values over time.
+   - Indicates the general trend of movement (increasing or decreasing distance).
+
+- These metrics are calculated considering the distance to the closest ROI at each time point. If the ROI moves, the metrics reflect the relative motion between the track and the ROI.
+- The closest ROI to a track at each time point may change if multiple ROIs exist. This factor is inherently considered in the distance calculations.
+- It is essential to consider the movement of both the track and the ROI when interpreting these metrics. For example, a decreasing distance over time could mean the track is moving towards the ROI, the ROI is moving towards the track, or both.
 
 
 ## Quality Control and Plotting
