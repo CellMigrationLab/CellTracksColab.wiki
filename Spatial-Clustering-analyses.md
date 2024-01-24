@@ -39,9 +39,17 @@ This interactive tool allows for comparing and selecting the most suitable analy
 ### Visualization and Analysis
 
 - **Plot Results for Each FOV**: Visualize the outcomes of Ripley's L function.
+
+> ![RipleyL](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/RipleyL.png)
+
 - **Choose a Specific Radius and Plot Results**: Focus analysis on a particular spatial scale.
 - **Comparison of Ripley's L Values Across Conditions**: Examine differences across experimental conditions.
+
+> ![RipleyL_conditions](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/RipleyL_conditions.png)
+
 - **Plot the Analysis Point for Each FOV**: Gain deeper insights by visualizing the selected analysis points.
+
+> ![coordinates](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/coordinates.png)
 
 ---
 
