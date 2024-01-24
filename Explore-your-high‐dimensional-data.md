@@ -16,7 +16,8 @@ UMAP and t-SNE effectively reduce the dimensionality of cell-tracking datasets w
 2. **UMAP/t-SNE Configuration**: Configure settings for either UMAP or t-SNE. Detailed configuration options are available in the notebook.
 3. **Visualization**: Post-reduction, visualize results in scatter plots, where each point represents a cell track, and its layout indicates similarity in high-dimensional space.
 
-> ![UMAP/t-SNE Visualization](#)  <!-- Add the link to your image here -->
+> ![Dataset Balance Evaluation](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/UMAP_2d.png)
+
 
 ## HDBSCAN: Clustering
 
@@ -30,7 +31,7 @@ HDBSCAN excels in clustering data from UMAP or t-SNE outputs. It determines clus
 2. **Cluster Identification**: The algorithm labels each cell track with its cluster membership.
 3. **Cluster Visualization**: Display clusters in scatter plots, with distinct colors representing each cluster.
 
-> ![HDBSCAN Clustering Visualization](#)  <!-- Add the link to your image here -->
+> ![Dataset Balance Evaluation](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/HDBSCAN.png)
 
 ### Where Results are Saved
 
@@ -43,57 +44,36 @@ HDBSCAN excels in clustering data from UMAP or t-SNE outputs. It determines clus
 
 ### Fingerprint Visualization
 
-#### Purpose
-- **Cluster Distribution Insights**: Visualize the distribution of clusters across different conditions, revealing each cluster's unique 'fingerprint' per condition.
+Visualize the distribution of clusters across different conditions, revealing each cluster's unique 'fingerprint' per condition.
 
-#### How to Use
-- **Visualization**: Displays cluster fingerprints, highlighting distribution variances across conditions.
-
----
+> ![Dataset Balance Evaluation](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Fingerprint.png)
 
 ### Understanding Clusters Using Heatmaps
 
-#### Purpose
-- **Parameter Variation Analysis**: Visualize variations in track parameters across clusters using heatmaps.
+Visualize variations in track parameters across clusters using heatmaps.
 
-#### How to Use
-- **Heatmap Creation**: Generates color-coded heatmaps displaying median parameter values for each cluster.
-- **Pattern Detection**: Facilitates identification of distinct patterns or anomalies among clusters.
-
----
 
 ### Understanding Clusters Using Box Plots
 
-#### Purpose
-- **Parameter Distribution Overview**: Showcases the distribution of track parameters across clusters via box plots.
+- Showcases the distribution of track parameters across clusters via box plots.
 
-#### How to Use
-- **Box Plot Visualization**: Creates box plots for selected parameters, illustrating the spread and variance within each cluster.
+- Creates box plots for selected parameters, illustrating the spread and variance within each cluster.
 
 ---
 
 ### Plotting Track Parameters for Selected Clusters
 
-#### Description
 - Enables detailed analysis of specific clusters through focused parameter plotting.
 
 ---
 
 ### Identifying Exemplar Tracks
 
-#### Purpose
-- **Cluster Representation**: Select exemplar tracks that typify each cluster's characteristics.
+- Select exemplar tracks that typify each cluster's characteristics.
 
-#### Note
 - Not all clusters may have identifiable exemplars.
-
----
-
-### Viewing Exemplar Tracks
-
-#### Description
-- Allows for inspection and analysis of exemplar tracks within each identified cluster.
-
+- Viewing Exemplar Tracks
+ 
 ---
 
 ### Finding Exemplar Tracks on Raw Images
@@ -108,7 +88,6 @@ HDBSCAN excels in clustering data from UMAP or t-SNE outputs. It determines clus
 
 ### Exporting Movies of Exemplar Tracks
 
-#### Description
-- **Dynamic Visualization**: Exports movies highlighting labeled exemplar tracks, showcasing typical behaviors within each cluster.
+Exports movies highlighting labeled exemplar tracks, showcasing typical behaviors within each cluster.
 
 ---
