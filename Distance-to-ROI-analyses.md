@@ -5,6 +5,9 @@
 
 The "Distance to ROI" notebook in CellTracksColab analyzes movement tracks relative to designated Regions of Interest (ROIs). It computes the distances between moving objects (tracks) and ROIs, providing insights into spatial behavior. This notebook is essential for studying movement patterns, interactions, and overall dynamics of tracked entities in relation to ROIs.
 
+> **Note**: This notebook only works with 2D + t datasets
+
+
    - **CellTracksColab - Distance to ROI**  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Distance_to_ROI.ipynb)
 
 ## Requirements
@@ -30,9 +33,9 @@ The "Distance to ROI" notebook in CellTracksColab analyzes movement tracks relat
 
 - **Visual Check**: Validate computed distances in the notebook.
 
+> ![Dataset Balance Evaluation](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Distance_to_ROI)
 
 - **Metrics Computation**: Calculate metrics like MaxDistance, MinDistance, MedianDistance, and more to analyze spatial behavior in relation to ROIs.
-
 
 
 ## Quality Control and Plotting
