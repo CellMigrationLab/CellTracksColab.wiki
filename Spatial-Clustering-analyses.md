@@ -3,7 +3,9 @@
 
 ---
 
-<font size=4>**Explore Spatial Clustering in Track Data with CellTracksColab**</font>: This Colab Notebook is designed to help you analyze spatial clustering of tracks in your data. Ensure your data is loaded in the CellTracksColab format for optimal analysis.
+<font size=4>**Explore Spatial Clustering in Track Data with CellTracksColab**</font>: This Colab Notebook is designed to help you analyze spatial clustering of tracks in your data. Please ensure your data is loaded in the CellTracksColab format for optimal analysis.
+
+- **CellTracksColab - Track Clustering Analysis**:  - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Track_Clustering.ipynb)
 
 
 ## Assessing Spatial Clustering Using Ripley's L Function
