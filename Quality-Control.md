@@ -5,15 +5,15 @@
 
 ### Purpose
 
-In cell tracking and similar biological analyses, ensuring a balanced dataset is crucial. This means that each biological repeat should carry equal weight in the analysis. A balanced dataset is essential for:
+Ensuring a balanced dataset is crucial in cell tracking and similar biological analyses. This means that each biological repeat should carry equal weight in the analysis. A balanced dataset is essential for:
 
 - **Capturing True Biological Variation**: Biological repeats are vital for capturing the inherent variability in biological systems. Equal weighting ensures accurate representation.
 - **Reducing Sampling Bias**: Balancing the dataset helps avoid overemphasizing characteristics from any single repeat, which might not represent the broader biological context.
 
 > **Note**: If your data is imbalanced, consider balancing it when plotting your track metrics to prevent skewing your results.
 
+> ![Dataset Balance Evaluation](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20tracks.png)
 
-> ![Dataset Balance Evaluation](#)  <!-- Add the link to your image here -->
 
 
 ### Where Results are Saved
@@ -42,7 +42,8 @@ This section provides tools for computing and visualizing similarities between d
 
 #### Visualization of Similarity Metrics
 
-> ![Similarity Metrics Visualization](#)  <!-- Add the link to your image here -->
+> ![Similarity between FOV and biological repeats](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/dendograms.png)
+
 
 ### Where Results are Saved
 
