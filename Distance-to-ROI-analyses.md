@@ -26,8 +26,12 @@ The "Distance to ROI" notebook in CellTracksColab analyzes movement tracks relat
 
 ### Visual Validation and Metrics Calculation
 
-- **Visual Check**: Validate computed distances for accuracy.
+- **Visual Check**: Validate computed distances in the notebook.
+
+
 - **Metrics Computation**: Calculate metrics like MaxDistance, MinDistance, MedianDistance, and more to analyze spatial behavior in relation to ROIs.
+
+
 
 ## Quality Control and Plotting
 
