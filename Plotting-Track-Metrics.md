@@ -13,7 +13,7 @@ In this section, users can generate visual representations and statistical analy
 ## **What you can achieve:**
 
 1. **Visualize Track Parameters**: Create box plots for all available track parameters using `matplotlib` and `seaborn`, two popular Python visualization libraries. Each biological repeat is represented as individual data points, color-coded for distinction.
-2. **Statistical Analyses**: Examining metrics like Cohen's d, the Randomization Test, and the Bonferroni Correction. All are displayed as mirrored heatmaps.
+2. **Statistical Analyses**: Examining metrics like Cohen's d, the Randomization Test, and the Bonferroni Correction. All are displayed as mirrored heat maps.
 3. **Save Your Results**: All your generated graphs and data are automatically saved in your results folder, ensuring you can revisit and share your findings.
 
 ---
@@ -42,11 +42,40 @@ The Bonferroni Correction adjusts the significance thresholds to mitigate false 
 
 ---
 
+# Resampling in CellTracksColab
+
+## What is Resampling?
+
+Resampling is a statistical method used to balance the dataset. It involves adjusting the dataset to ensure that each condition or experimental group has an equal or nearly equal number of tracks. This process is crucial for maintaining the validity and reliability of statistical analyses by preventing biases that can arise from unequal sample sizes.
+
+## When to Use Resampling?
+
+Resampling should be used when:
+- Your dataset has unequal group sizes, which could lead to biased statistical analysis.
+- You aim to compare different experimental conditions or biological repeats and need to ensure that each group is equally represented.
+
+## How Does Resampling Work?
+
+The resampling process involves the following steps:
+-  **Downsampling**: The larger groups in the dataset are downsized to match the number of tracks in the smallest group. This is achieved by randomly selecting tracks from these larger groups.
+-  **Reproducibility**: A `random_seed` parameter ensures reproducibility.
+-  **Maintaining Data Integrity**: Care is taken to ensure that the downsampling process does not significantly alter the inherent properties of the dataset.
+
+## How to Evaluate Resampling?
+
+To evaluate the impact of resampling, the following steps are undertaken:
+-  **Kolmogorov-Smirnov Test**: This statistical test compares the distribution of each numerical column in the original and resampled datasets to assess if there is a significant change. The Kolmogorov-Smirnov p-values are saved as a CSV file in the `Balanced_dataset` directory within your `Results_Folder`. for further analysis or record-keeping.
+-  **Visualization**: Heatmaps are generated to visually represent the Kolmogorov-Smirnov p-values, providing an easy way to identify significant differences in distributions. These heatmaps are saved in a PDF file in the `Balanced_dataset` directory within your `Results_Folder`. 
+
 ## **Saved Results:**
 
-Your plots are safely stored in:
+When plotting your entire dataset, your plots are safely stored in:
 - **PDF Format**: `track_parameters_plots/pdf` directory in your results folder.
 - **CSV Format**: `track_parameters_plots/csv` directory in your results folder.
+
+When plotting your resampled dataset, your plots are safely stored in:
+- **PDF Format**: `Balanced_dataset/track_parameters_plots/pdf` directory in your results folder.
+- **CSV Format**: `Balanced_dataset/track_parameters_plots/csv` directory in your results folder.
 
 ---
 
