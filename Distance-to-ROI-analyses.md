@@ -33,7 +33,7 @@ The "Distance to ROI" notebook in CellTracksColab analyzes movement tracks relat
 
 - **Visual Check**: Validate computed distances in the notebook.
 
-> ![Dataset Balance Evaluation](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Distance_to_ROI)
+> ![Distance_to_ROI](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Distance_to_ROI.png)
 
 - **Metrics Computation**: Calculate metrics like MaxDistance, MinDistance, MedianDistance, and more to analyze spatial behavior in relation to ROIs.
 
