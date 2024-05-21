@@ -12,9 +12,9 @@
 
 (For information how to import the environment through the Anaconda GUI check the [Anaconda tutorial here ](https://docs.anaconda.com/free/navigator/tutorials/manage-environments/#:~:text=At%20the%20bottom%20of%20the%20environments%20list%2C%20select%20Import.,or%20use%20the%20existing%20name))
 
-## Activate the Environment (before every run)
+## Run the notebook in **Jupyter lab**
 1. Navigate to the your celltrackscolab folder e.g.:
-`cd C:/Users/.../Desktop/CellTracksColab`
+`cd C:/Users/.../CellTracksColab`
 2. Activate the environment :`activate celltracks`
 3. Start jupyter lab: `jupyter lab`
 ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/b7b232b1-9464-4498-ba69-05e72b745fda)
@@ -23,5 +23,19 @@
 
 5. Open the notebook you want to run 
 <img width="960" alt="image" src="https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/99c3cf68-381d-4768-a02e-fafef7f7cc33">
+
+## Run the notebook in a locally connected GoogleColab (find a better phrase)
+1. Navigate to the your celltrackscolab folder e.g.:
+`cd C:/Users/.../CellTracksColab`
+2. Activate the environment :`activate celltracks`
+3. Install "jupyter_http_over_ws" to allow Google to connect to your local runtime 
+`pip install jupyter_http_over_ws`
+4. Activate "jupyter_http_over_ws" 
+`jupyter server extension enable --py jupyter_http_over_ws` 
+5. Start jupyter while allowing Google Colab access 
+`jupyter notebook --NotebookApp.allow_origin='https://colab.research.google.com' --port=8888 --NotebookApp.port_retries=0`
+![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1730bea9-5dc5-4b43-96fd-b15cb960bce0)
+6. Copy your local runtime address from the console 
+![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f127d3d1-ab9c-4917-a7ab-ef1a2e450233)
 
 6. Run the notebook as described here for [TrackMate data](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-TrackMate-notebook), for output from [other software ](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-General-notebook) or for the [viewer notebook ](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Visualization-and-Data-Refinement)
