@@ -8,8 +8,6 @@
 - 🛠 [**Prepare the Session & Load Data in Colab**](https://github.com/guijacquemet/CellTracksColab/wiki/Prepare-the-Session-and-Load-Your-Data)
 - 🛠 [**Prepare the Session & Load Data locally**](https://github.com/CellMigrationLab/CellTracksColab/wiki/Prepare-the-Session-&-Load-Data-locally)
 
-https://github.com/CellMigrationLab/CellTracksColab/wiki/Prepare-the-Session-&-Load-Data-locally
-
 ---
 
 ### 📊 [**Analysis & Visualization**](https://github.com/guijacquemet/CellTracksColab/wiki/Analysis-&-Visualization)
