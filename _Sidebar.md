@@ -5,7 +5,7 @@
 ### 🚀 [**Getting Started**](https://github.com/guijacquemet/CellTracksColab/wiki/Getting-started)
 - 📓 [**General Notebook**](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
 - 📔 [**TrackMate Notebook**](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
-- 🛠 [**Prepare the Session & Load Data**](https://github.com/guijacquemet/CellTracksColab/wiki/Prepare-the-Session-and-Load-Your-Data)
+- 🛠 [**Prepare the Session & Load Data in Colab**](https://github.com/guijacquemet/CellTracksColab/wiki/Prepare-the-Session-and-Load-Your-Data)
 - 🛠 [**Prepare the Session & Load Data locally**](https://github.com/CellMigrationLab/CellTracksColab/wiki/Prepare-the-Session-&-Load-Data-locally)
 
 https://github.com/CellMigrationLab/CellTracksColab/wiki/Prepare-the-Session-&-Load-Data-locally
