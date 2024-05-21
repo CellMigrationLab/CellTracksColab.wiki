@@ -1,6 +1,6 @@
-## 1. **Understanding Data Storage in CellTracksColab**
+## **Understanding Data Storage in CellTracksColab**
 
-In CellTracksColab, the core of most analyses revolves around two DataFrames: `merged_tracks_df` and `merged_spots_df`. These DataFrames ensure a standardized structure, facilitating consistent data access and manipulation throughout the platform.
+When tracking data is loaded into CellTracksColab, it is automatically compiled into the CellTracksColab format, which constitutes the core for most analyses in the notebook. The CellTracksColab format entails two data frames `merged_tracks_df` and `merged_spots_df`. These data frames ensure a standardized structure, facilitating consistent data access and manipulation throughout the platform. 
 
 ### a. **The `merged_tracks_df` DataFrame**
 
