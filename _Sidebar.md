@@ -32,6 +32,6 @@
 
 ---
 ### 🧪 [**Add custom analyses**](https://github.com/guijacquemet/CellTracksColab/wiki/Add-custom-analyses)
-- The CellTracksColab format
+- [**The CellTracksColab format**](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-CellTracksColab-format)
 - Computing a new Track Metrics in CellTracksColab
 
