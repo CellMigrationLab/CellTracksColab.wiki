@@ -32,8 +32,8 @@
 
 ---
 ### 🧪 [**Add custom analyses**](https://github.com/guijacquemet/CellTracksColab/wiki/Add-custom-analyses)
-- 📊 [**The CellTracksColab format**](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-CellTracksColab-format)
-- :memo:[**Computing a new Track Metrics in CellTracksColab**](https://github.com/CellMigrationLab/CellTracksColab/wiki/Computing-a-new-Track-Metric-in-CellTracksColab)
+- :memo: [**The CellTracksColab format**](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-CellTracksColab-format)
+- 📊 [**Computing a new Track Metrics in CellTracksColab**](https://github.com/CellMigrationLab/CellTracksColab/wiki/Computing-a-new-Track-Metric-in-CellTracksColab)
 
 ---
 ### :bulb:[**Contribute to CellTracksColab**](https://github.com/CellMigrationLab/CellTracksColab?tab=readme-ov-file#-contribute)
