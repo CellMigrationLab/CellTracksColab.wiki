@@ -45,8 +45,6 @@ Once you have opened the notebook you want to use, follow the instructions and r
    - Ensure the `Folder_path` parameter in the notebook reflects the exact path to your tracking dataset on Google Drive.
    - Tip - to quickly insert the tracking folder path, right-click on the desired folder and click copy-path and paste it to the `Folder_path` cell.
 
-> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/658532b1-7224-4b33-aef0-7adbf129ca83)
-
 4. **Adhere to Data Organization**:
    - Please make sure your data is organized as required. The data requirements might vary depending on which notebook you're working with.
      - For the General notebook: [Data Organization & Requirements](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
