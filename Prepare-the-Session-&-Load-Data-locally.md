@@ -35,7 +35,17 @@
 5. Start jupyter while allowing Google Colab access 
 `jupyter notebook --NotebookApp.allow_origin='https://colab.research.google.com' --port=8888 --NotebookApp.port_retries=0`
 ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1730bea9-5dc5-4b43-96fd-b15cb960bce0)
+
 6. Copy your local runtime address from the console 
 ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f127d3d1-ab9c-4917-a7ab-ef1a2e450233)
 
-6. Run the notebook as described here for [TrackMate data](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-TrackMate-notebook), for output from [other software ](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-General-notebook) or for the [viewer notebook ](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Visualization-and-Data-Refinement)
+7. Open the desired notebook in GoogleColab and go to the "Connect" options
+![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1873524b-9256-4f47-8128-74e6b9de0b69)
+
+8. Go to "Connect to local runtime" and paste the url of your local runtime as copied from the console, click "connect"
+![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/8a2e7ef5-65c9-4337-a074-066612c6be96)
+
+9. Confirm that Google Colab is connected 
+![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f5dd348e-d64c-4bc2-8bcb-3c6e07afe148)
+
+10. Run the notebook as described here for [TrackMate data](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-TrackMate-notebook), for output from [other software ](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-General-notebook) or for the [viewer notebook ](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Visualization-and-Data-Refinement)
