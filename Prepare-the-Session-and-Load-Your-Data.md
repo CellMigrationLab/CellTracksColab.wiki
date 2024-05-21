@@ -2,7 +2,7 @@
 
 Once you have opened the notebook you want to use, follow the instructions and run the code cells in sequence, one after the other, to ensure smooth execution. Enjoy your analysis journey with CellTracksColab!
 
-### **0. Installation and Setup**
+### **1. Installation and Setup**
 - Set up the necessary dependencies and libraries.
 - Install the required packages.
 - When running the notebook locally, this step can be skipped.
@@ -17,9 +17,23 @@ Once you have opened the notebook you want to use, follow the instructions and r
 
 > ![Google Drive Connection](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20Google%20Drive.png)
 
+- Click on the Files tab on the left sidebar in Google Colab to see if you have succesfully connedted to your Google Drive. You should see your Google Drive folder in the left menu.
+
+> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/b0f08a50-17ab-4d69-a2db-38d6b740a048)
+
+- If you cannot see your Google Drive, you need to reconnect to the hosted runtime by clicking the small arrow at the top right of the page.
+
+> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/b0a291ec-9b74-4232-9db5-ebd6011dcdbd)
+
 ---
 
-### **3. Navigating to Your Dataset on Google Drive**
+### **3. Load the key dependencies**
+- Load the installed dependencies.
+
+> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/0b4fa1bf-6428-4851-a67c-def1fdbd7d3e)
+
+
+### **4. Navigating to Your Dataset on Google Drive**
 
 1. **Access Google Drive within Colab**: 
    - Click on the Files tab on the left sidebar in Google Colab to access your Google Drive files.
