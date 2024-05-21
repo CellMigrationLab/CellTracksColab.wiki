@@ -39,5 +39,5 @@
 ### :bulb:[**Contribute to CellTracksColab**](https://github.com/CellMigrationLab/CellTracksColab?tab=readme-ov-file#-contribute)
 
 ___
-### ❓ [**Toubleshooting**]https://github.com/CellMigrationLab/CellTracksColab/wiki/Troubleshooting
+### ❓ [**Toubleshooting**](https://github.com/CellMigrationLab/CellTracksColab/wiki/Troubleshooting)
 
