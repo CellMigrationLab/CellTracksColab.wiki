@@ -41,8 +41,11 @@ Once you have opened the notebook you want to use, follow the instructions and r
 2. **Locate Your Dataset**:
    - Browse and find the folder that contains your dataset.
 
-3. **Update Dataset Path**:
-   - Ensure the `Folder_path` parameter in the notebook reflects the exact path to your dataset on Google Drive.
+3. **Specify a Dataset Folder**:
+   - Ensure the `Folder_path` parameter in the notebook reflects the exact path to your tracking dataset on Google Drive.
+   - Tip - to quickly insert the tracking folder path, right-click on the desired folder and click copy-path and paste it to the `Folder_path` cell.
+
+> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/658532b1-7224-4b33-aef0-7adbf129ca83)
 
 4. **Adhere to Data Organization**:
    - Please make sure your data is organized as required. The data requirements might vary depending on which notebook you're working with.
@@ -50,7 +53,7 @@ Once you have opened the notebook you want to use, follow the instructions and r
      - For the TrackMate notebook: [Data Organization & Requirements](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
 
 5. **Using the Test Dataset (Optional)**:
-   - To explore using the provided test dataset, set the `Use_test_dataset` parameter to `True`.
+   - To explore using the provided test dataset, tick the `Use_test_dataset` box.
    - This will prompt the notebook to download and load the test dataset for you automatically.
 
 6. **Specify a Results Folder**:
@@ -60,9 +63,9 @@ Once you have opened the notebook you want to use, follow the instructions and r
 > ![Step 3 Screenshot](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20load%20your%20data.png)
 
 ---
-### **4. Understanding how your data are stored**
+### **5. Understanding how your data are stored in CellTracksColab**
 
-Once you've completed the data loading steps, two primary DataFrames will be generated, which contain the compiled information from your dataset:
+Once you've completed the data loading steps, two primary data frames will be generated, we call these the CallTracksColab format. These data frames contain the compiled information from your dataset:
 
 - `merged_tracks_df`: This DataFrame consolidates track information. Key columns include:
   - `TRACK_ID`: The unique identifier for each track you loaded
@@ -82,6 +85,6 @@ Once you've completed the data loading steps, two primary DataFrames will be gen
   
   Additionally, this DataFrame may have other spot-specific attributes and metrics.
 
-Both DataFrames are saved in your `Results_Folder`.
+Both DataFrames are saved in your `Results_Folder`. Read more about [CellTracksColab format](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-CellTracksColab-format).
 
 
