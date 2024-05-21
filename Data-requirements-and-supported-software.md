@@ -1,3 +1,31 @@
+## 📂 **Data Organization**
+
+For smooth processing, maintain a two-tiered folder hierarchy:
+
+- 📁 **Experiments** `[Folder_path]`
+  - 🌿 **Condition_1** `[‘condition’ is derived from this folder name]`
+    - 🔄 **R1** `[‘repeat’ is derived from this folder name]`
+      - 📄 `FOV1.csv`
+      - 📄 `FOV2.csv`
+    - 🔄 **R2**
+      - 📄 `FOV1.csv`
+      - 📄 `FOV2.csv`
+  - 🌿 **Condition_2**
+    - 🔄 **R1**
+    - 🔄 **R2**
+
+This helps in the proper identification of conditions and repeats.
+
+
+In this representation, different symbols are used to represent folders and files clearly:
+
+📁 represents the main folder or directory.
+🌿 represents the condition folders.
+🔄 represents the repeat folders.
+📄 represents the individual CSV files.</font>
+
+---
+
 ## 🛠 **CellTracksColab - TrackMate notebook**
 
 This CellTracksColab - TrackMate notebook is optimized to work with [TrackMate](https://imagej.net/TrackMate) batcher output. TrackMate is a popular tool in Fiji for tracking, and its batcher output typically generates two types of files required by CellTracksColab:
@@ -28,37 +56,6 @@ Here's a minimalistic view of the kind of data you'd be working on within the Tr
 ... (and so on)
 
 You can also check our test dataset [here](https://zenodo.org/records/8413510).
-
-#### 📂 **Data Organization**
-
-To load your TrackMate outputs, your dataset should be meticulously organized into a two-tiered folder hierarchy as depicted below:
-
-- 📁 **Experiments** 
-  - 🌿 **Condition_1** (The term ‘condition’ is derived from this folder name)
-    - 🔄 **R1** (The term ‘repeat’ is derived from this folder name)
-      - 📄 `FOV1-spots.csv`
-      - 📄 `FOV1-tracks.csv`
-      - 📄 `FOV2-spots.csv`
-      - 📄 `FOV2-tracks.csv`
-    - 🔄 **R2**
-      - 📄 `FOV1-spots.csv`
-      - 📄 `FOV1-tracks.csv`
-      - 📄 `FOV2-spots.csv`
-      - 📄 `FOV2-tracks.csv`
-  - 🌿 **Condition_2**
-    - 🔄 **R1**
-    - 🔄 **R2**
-
-Organizing your data this way will ensure that your conditions and repeats are correctly loaded in the notebook.
-
-#### 📤 **Uploading to Google Drive**
-
-1. Start your analysis in an empty folder on Google Drive.
-2. Optionally, pre-create a "Results" folder within this directory for organized storage.
-3. Grant notebook access to your Google Drive when prompted.
-4. The notebook will save processed data directly to the specified folder in Google Drive.
-
-Remember always to be cautious about data privacy!
 
 ---
 ## 🛠 **CellTracksColab - Custom notebook**
@@ -106,38 +103,21 @@ All tested datasets can be downloaded in Zenodo (add link here).
 
 ---
 
-#### 📂 **Data Organization**
-
-For smooth processing, maintain a two-tiered folder hierarchy:
-
-- 📁 **Experiments** `[Folder_path]`
-  - 🌿 **Condition_1** `[‘condition’ is derived from this folder name]`
-    - 🔄 **R1** `[‘repeat’ is derived from this folder name]`
-      - 📄 `FOV1.csv`
-      - 📄 `FOV2.csv`
-    - 🔄 **R2**
-      - 📄 `FOV1.csv`
-      - 📄 `FOV2.csv`
-  - 🌿 **Condition_2**
-    - 🔄 **R1**
-    - 🔄 **R2**
-
-This helps in the proper identification of conditions and repeats.
-
-
-In this representation, different symbols are used to represent folders and files clearly:
-
-📁 represents the main folder or directory.
-🌿 represents the condition folders.
-🔄 represents the repeat folders.
-📄 represents the individual CSV files.</font>
-
----
-
 #### 📥 **Test Dataset**
 
 A test dataset can be downloaded directly within this notebook or accessed via the following link:
 
 [**Test Dataset on Zenodo**](https://zenodo.org/records/8420011)
+
+---
+
+#### 📤 **Uploading to Google Drive**
+
+1. Start your analysis in an empty folder on Google Drive.
+2. Optionally, pre-create a "Results" folder within this directory for organized storage.
+3. Grant notebook access to your Google Drive when prompted.
+4. The notebook will save processed data directly to the specified folder in Google Drive.
+
+Remember always to be cautious about data privacy!
 
 ---
