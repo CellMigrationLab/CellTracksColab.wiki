@@ -10,7 +10,7 @@
 
 ### 🚀 [**Getting Started**](https://github.com/guijacquemet/CellTracksColab/wiki/Getting-started)
 - 📔 [**The TrackMate notebook**](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
-- 📓 [**The Custom notebook**](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
+- 📓 [**The Custom notebook**](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-Custom-notebook)
 - 🖼️ [**The Viewer notebook**](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Visualization-and-Data-Refinement)
 
 ---
