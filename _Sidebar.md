@@ -35,3 +35,6 @@
 - [**The CellTracksColab format**](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-CellTracksColab-format)
 - Computing a new Track Metrics in CellTracksColab
 
+---
+### [**Contribute to CellTracksColab**](https://github.com/CellMigrationLab/CellTracksColab?tab=readme-ov-file#-contribute)
+
