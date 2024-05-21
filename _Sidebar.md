@@ -2,7 +2,7 @@
 🏠 [**Home**](https://github.com/guijacquemet/CellTracksColab/wiki)
 ---
 ### 🚀 [**Before getting Started**](https://github.com/CellMigrationLab/CellTracksColab/wiki#-before-getting-started)
-- [**Data requirement and supported software**](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software)
+- 👍 [**Data requirement and supported software**](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software)
 - 🛠 [**Prepare the Session & Load Data in Colab**](https://github.com/guijacquemet/CellTracksColab/wiki/Prepare-the-Session-and-Load-Your-Data)
 - 🛠 [**Prepare the Session & Load Data locally**](https://github.com/CellMigrationLab/CellTracksColab/wiki/Prepare-the-Session-&-Load-Data-locally)
 
