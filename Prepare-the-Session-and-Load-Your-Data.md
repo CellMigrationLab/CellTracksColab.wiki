@@ -2,9 +2,10 @@
 
 Once you have opened the notebook you want to use, follow the instructions and run the code cells in sequence, one after the other, to ensure smooth execution. Enjoy your analysis journey with CellTracksColab!
 
-### **1. Installation and Setup**
+### **0. Installation and Setup**
 - Set up the necessary dependencies and libraries.
 - Install the required packages.
+- When running the notebook locally, this step can be skipped.
 
 > ![Installation and Setup](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20install.png)
 
