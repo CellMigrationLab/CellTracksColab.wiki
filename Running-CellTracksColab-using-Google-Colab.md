@@ -1,6 +1,6 @@
 ## **Open the Notebook You Want to Use**
 
-* You can acces the notebooks either directly through the [startpage of this wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki) 
+* You can access the notebooks directly through the [startpage of this wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki) 
 > ![2024-05-22_11h42_56](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/c14c8445-2f77-4282-b77e-f3b31ec2126a)
 
 
