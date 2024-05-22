@@ -1,6 +1,6 @@
 | Notebook                 | Input data                              | Optional data  |
 |--------------------------|-----------------------------------------|----------------|
-| Trackmate                | xml or csv                              |                |
+| TrackMate                | xml or csv                              |                |
 
 #### 🛠 **TrackMate Integration**
 
