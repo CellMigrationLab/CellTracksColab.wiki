@@ -36,6 +36,53 @@ CellTracksColab has been tested with tracking outputs from:
 
 All tested datasets can be downloaded from Zenodo (add link here).
 
+## 📂 **Data Organization**
+
+For smooth processing, maintain a two-tiered folder hierarchy either locally or in your Google Drive. This helps in the proper identification of conditions and repeats.
+
+- 📁 **Experiments** `[Folder_path]`
+  - 🌿 **Condition_1** `[‘condition’ is derived from this folder name]`
+    - 🔄 **R1** `[‘repeat’ is derived from this folder name]`
+      - 📄 `FOV1.csv`
+      - 📄 `FOV2.csv`
+    - 🔄 **R2**
+      - 📄 `FOV1.csv`
+      - 📄 `FOV2.csv`
+  - 🌿 **Condition_2**
+    - 🔄 **R1**
+    - 🔄 **R2**
+
+
+
+CellTracksColab does not require a minimum number of conditions or repeats to function. For users with smaller datasets, organizing data can indeed be straightforward. The simplest structure necessary follows a single condition and a single repeat, organized as Condition > Repeat 1 > Tracks. 
+
+- 📁 **Experiments** `[Folder_path]`
+  - 🌿 **Condition_1** `[‘condition’ is derived from this folder name]`
+    - 🔄 **R1** `[‘repeat’ is derived from this folder name]`
+      - 📄 `FOV1.csv`
+      - 📄 `FOV2.csv`
+
+
+In these representations:
+- 📁 represents the main folder or directory.
+- 🌿 represents the condition folders.
+- 🔄 represents the repeat folders.
+- 📄 represents the individual CSV files.
+
+## 🛠 **Notebook Data Requirements**
+
+Depending on the notebook you want to use, your input data varies:
+
+| Notebook                 | Input Data                              | Optional Data  | Notes                                                                                       |
+|--------------------------|------------------------------------------|----------------|---------------------------------------------------------------------------------------------|
+| TrackMate                | XML or CSV                               |                | For CSV, optimized for TrackMate batcher output and require both the -spots and -tracks tables. |
+| Custom                   | CSV                                      |                |                                                                                             |
+| TrackMate Plate          | XML or CSV                               |                |                                                                                             |
+| Viewer                   | CellTracksColab format*                  |                |                                                                                             |
+| Distance to ROI          | CellTracksColab format*, ROI images      | Raw movies     |                                                                                             |
+| Clustering               | CellTracksColab format*                  |                |                                                                                             |
+| Dimensionality Reduction | CellTracksColab format*                  | Raw movies     |                                                                                             |
+
 ## 🛠 **Minimal Data Requirements**
 
 To use other software, the minimal data requirements are CSV files that include the following essential columns:
@@ -57,43 +104,3 @@ Optional Columns:
 | 1        | 1255.994     | 467.008      | 0.0          | 0.0        |
 | 2        | 171.994      | 853.024      | 0.0          | 0.0        |
 | ...      | ...          | ...          | ...          | ...        |
-
-## 📂 **Data Organization**
-
-For smooth processing, maintain a two-tiered folder hierarchy either locally or in your Google Drive:
-
-- 📁 **Experiments** `[Folder_path]`
-  - 🌿 **Condition_1** `[‘condition’ is derived from this folder name]`
-    - 🔄 **R1** `[‘repeat’ is derived from this folder name]`
-      - 📄 `FOV1.csv`
-      - 📄 `FOV2.csv`
-    - 🔄 **R2**
-      - 📄 `FOV1.csv`
-      - 📄 `FOV2.csv`
-  - 🌿 **Condition_2**
-    - 🔄 **R1**
-    - 🔄 **R2**
-
-This helps in the proper identification of conditions and repeats.
-
-In this representation:
-- 📁 represents the main folder or directory.
-- 🌿 represents the condition folders.
-- 🔄 represents the repeat folders.
-- 📄 represents the individual CSV files.
-
-CellTracksColab does not require a minimum number of conditions or repeats to function. For users with smaller datasets, organizing data can indeed be straightforward. The simplest structure necessary follows a single condition and a single repeat, organized as Condition > Repeat 1 > Tracks. 
-
-## 🛠 **Notebook Data Requirements**
-
-Depending on the notebook you want to use, your input data varies:
-
-| Notebook                 | Input Data                              | Optional Data  | Notes                                                                                       |
-|--------------------------|------------------------------------------|----------------|---------------------------------------------------------------------------------------------|
-| TrackMate                | XML or CSV                               |                | For CSV, optimized for TrackMate batcher output and require both the -spots and -tracks tables. |
-| Custom                   | CSV                                      |                |                                                                                             |
-| TrackMate Plate          | XML or CSV                               |                |                                                                                             |
-| Viewer                   | CellTracksColab format*                  |                |                                                                                             |
-| Distance to ROI          | CellTracksColab format*, ROI images      | Raw movies     |                                                                                             |
-| Clustering               | CellTracksColab format*                  |                |                                                                                             |
-| Dimensionality Reduction | CellTracksColab format*                  | Raw movies     |                                                                                             |
