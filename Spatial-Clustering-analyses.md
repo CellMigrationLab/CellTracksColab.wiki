@@ -1,5 +1,11 @@
 # CellTracksColab - Spatial Track Clustering Analysis
 
+| Notebook                 | Input data                              | Optional data  |
+|--------------------------|-----------------------------------------|----------------|
+| Clustering               | CellTracksColab format*              |                |
+
+\* Output of the TrackMate and Custom notebooks
+
 ---
 
 <font size="4">**Explore Spatial Clustering in Track Data with CellTracksColab**:</font> This Colab Notebook is designed to analyze spatial clustering in your track data. Please ensure your data is loaded in the CellTracksColab format for the best results.
