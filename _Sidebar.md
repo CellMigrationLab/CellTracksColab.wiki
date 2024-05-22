@@ -17,7 +17,7 @@
 
 ### 📊 **Analysis & Visualization**
 - 🎇 [**Track Visualization**](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Visualization)
-- [**Track Filtering**](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-filtering)
+- 🔍 [**Track Filtering**](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-filtering)
 - 📈 [**Track Metrics**](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics)
 - ✅ [**Quality Control**](https://github.com/guijacquemet/CellTracksColab/wiki/Quality-Control)
 - 📉 [**Plotting Track Metrics**](https://github.com/guijacquemet/CellTracksColab/wiki/Plotting-Track-Metrics)
