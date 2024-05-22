@@ -6,10 +6,11 @@
 <img src="https://imagej.net/media/icons/trackmate.png" alt="TrackMate Logo" width="200">
 </td>
 <td>
-The TrackMate notebook supports both TrackMate **XML files** and TrackMate **CSV files**. Using TrackMate XML files can be very convenient as you can directly read the information in the tracked files. However, these files tend to be quite large and can be cumbersome to upload when using Google Colab. The notebook also supports CSV files due to their smaller size, which simplifies the uploading process to our online platform and minimizes upload costs for users. 
+The TrackMate notebook supports both TrackMate <strong>XML files</strong> and TrackMate <strong>CSV files</strong>. Using TrackMate XML files can be very convenient as you can directly read the information in the tracked files. However, these files tend to be quite large and can be cumbersome to upload when using Google Colab. The notebook also supports CSV files due to their smaller size, which simplifies the uploading process to our online platform and minimizes upload costs for users.
 </td>
 </tr>
 </table>
+
 
 ## 📂 **Data Requirements**
 
@@ -85,5 +86,3 @@ Organizing your data this way will ensure that your conditions and repeats are c
 ... (and so on)
 
 You can also check our test dataset [here](https://zenodo.org/records/8413510).
-
-![TrackMate Logo](https://imagej.net/media/icons/trackmate.png)
