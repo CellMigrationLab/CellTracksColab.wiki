@@ -35,16 +35,13 @@
 5. Start jupyter while allowing Google Colab access 
 `jupyter notebook --NotebookApp.allow_origin='https://colab.research.google.com' --port=8888 --NotebookApp.port_retries=0`
 > ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1730bea9-5dc5-4b43-96fd-b15cb960bce0)
-
+**NOTE:** Jupyter will open in your browser - please ignore it and go back to your Anaconda Prompt
 6. Copy your local runtime address from the console 
 > ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f127d3d1-ab9c-4917-a7ab-ef1a2e450233)
-
-7. Open the desired notebook in GoogleColab (as described [here](https://github.com/CellMigrationLab/CellTracksColab/wiki/Running-CellTracksColab-using-Google-Colab)) and go to the "Connect" options as described 
+7. Open the desired notebook in GoogleColab from the the Github start page (also described [here](https://github.com/CellMigrationLab/CellTracksColab/wiki/Running-CellTracksColab-using-Google-Colab)) and go to the "Connect" options as described 
 > ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1873524b-9256-4f47-8128-74e6b9de0b69)
-
 8. Go to "Connect to local runtime" and paste the url of your local runtime as copied from the console, click "connect"
 > ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/8a2e7ef5-65c9-4337-a074-066612c6be96)
-
 9. Confirm that Google Colab is connected 
 > ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f5dd348e-d64c-4bc2-8bcb-3c6e07afe148)
 
