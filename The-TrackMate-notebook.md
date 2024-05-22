@@ -1,3 +1,7 @@
+| Notebook                 | Input data                              | Optional data  |
+|--------------------------|-----------------------------------------|----------------|
+| Trackmate                | xml or csv                              |                |
+
 #### 🛠 **TrackMate Integration**
 
 This CellTracksColab - TrackMate notebook is optimized to work with [TrackMate](https://imagej.net/TrackMate) batcher output. TrackMate is a popular tool in Fiji for tracking, and its batcher output typically generates two types of files required by CellTracksColab:
