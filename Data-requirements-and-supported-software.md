@@ -70,6 +70,7 @@ Here are the column names for remapping purposes for these tracking outputs:
 
 | Software                    | Website                                    | Notes                                                                                       |
 |-----------------------------|--------------------------------------------|---------------------------------------------------------------------------------------------|
+| TrackMate | https://imagej.net/plugins/trackmate/                  | Optimized for TrackMate batcher output                                                                                             |
 | CellProfiler - TrackObjects | https://cellprofiler.org/                  |                                                                                             |
 | Fiji - Manual tracking      | https://imagej.net/software/fiji/downloads | check that all files have same column headers                                               |
 | Icy - spot tracking         | https://icy.bioimageanalysis.org/          | csv files need to be exported specifically using the 'Track Processor Export to CSV' module |
