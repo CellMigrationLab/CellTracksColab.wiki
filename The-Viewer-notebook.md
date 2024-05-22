@@ -10,6 +10,14 @@ The Viewer Notebook is designed to provide an easy way to visualize and share tr
 
 To use the Viewer Notebook, your data must be formatted in the CellTracksColab format. This involves compiling your tracking data into two main DataFrames: `merged_tracks_df` and `merged_spots_df`.
 
+## ✨ **Sections available in the notebook**
+
+* 🎇 [Track Visualization](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Visualization)
+* 🔍[Track Filtering](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-filtering)
+* 📈 [Track Metrics](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics)
+* ✅ [Quality Control](https://github.com/guijacquemet/CellTracksColab/wiki/Quality-Control)
+* 📉 [Plotting Track Metrics](https://github.com/guijacquemet/CellTracksColab/wiki/Plotting-Track-Metrics)
+
 ## Compiling Your Data
 
 To format your tracking data into the CellTracksColab format, you can use the following notebooks:
