@@ -68,12 +68,12 @@ CellTracksColab has been so far tested with tracking output from CellProfiler, I
 
 Here are the column names for remapping purposes for these tracking outputs:
 
-| Software  | Track ID | X Coordinate  |Y Coordinate|Time Point| 
-| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-| CellProfiler - TrackObjects      | TrackObjects_Label_xx * | AreaShape_Center_X | AreaShape_Center_Y | Metadata_FrameNumber |
-| Fiji - Manual tracking | Track n° | X | Y | Slice n° |
-| Icy - spot tracking | TrackID | x | y | t |
-| ilastik - Tracking | trackId | Object_Center_0 | Object_Center_1 | frame |
+| Software  | Website | Notes  | 
+| ------------- |:-------------:|:-------------:|
+| CellProfiler - TrackObjects      | https://cellprofiler.org/ |  |
+| Fiji - Manual tracking | https://imagej.net/software/fiji/downloads | |
+| Icy - spot tracking | https://icy.bioimageanalysis.org/| |
+| ilastik - Tracking | https://www.ilastik.org/ |  |
 
 (*) xx refers to the filtering of track length done in CellProfiler
 
