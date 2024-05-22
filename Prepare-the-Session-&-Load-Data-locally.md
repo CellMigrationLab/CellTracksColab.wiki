@@ -17,7 +17,7 @@
 `cd C:/Users/.../CellTracksColab`
 2. Activate the environment :`activate celltracks`
 3. Start jupyter lab: `jupyter lab`
-![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/b7b232b1-9464-4498-ba69-05e72b745fda)
+> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/b7b232b1-9464-4498-ba69-05e72b745fda)
 4. The landing page will open in your browser
 <img width="960" alt="image" src="https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/22560905-8448-4a3d-88e0-4934b2a90e77">
 
