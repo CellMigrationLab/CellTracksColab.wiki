@@ -29,7 +29,7 @@ Welcome to CellTracksColab, your comprehensive platform for analyzing cell migra
 </tr>
 </table>
 
-## 🛠️ **Quick Start**
+### 🛠️ **Quick Start**
 
 The easiest way to start using **CellTracksColab** is in the cloud using Google Collaboratory, but it can also be used on your own computer using Jupyter Notebooks. See our [wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki) for installation instructions.
 
@@ -37,43 +37,94 @@ The easiest way to start using **CellTracksColab** is in the cloud using Google 
 
 We provide three notebooks for loading and analyzing your data depending on its format:
 
-#### For TrackMate Data (CSV or XML files):
-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_TrackMate.ipynb)
-- See how to prepare the data in the [TrackMate notebook wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-TrackMate-notebook).
-
-#### For Data Generated in CellProfiler, ICY, ilastik, or the Fiji Manual Tracker (CSV files):
-- Explore our general-purpose notebook for analyzing diverse tracking datasets.
-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Custom.ipynb)
-- See how to prepare the data in the [General notebook wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-General-notebook).
-
-#### For Data Already in the CellTracksColab Format:
-- **CellTracksColab - Viewer**: Ideal for loading datasets in CellTracksColab format or sharing data with colleagues.
-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Viewer.ipynb)
+<table>
+  <tr>
+    <th>Notebook</th>
+    <th>Purpose</th>
+    <th>Required File Format</th>
+    <th>Link</th>
+  </tr>
+  <tr>
+    <td><strong>CellTracksColab - TrackMate</strong></td>
+    <td>Load and analyze TrackMate data</td>
+    <td>CSV or XML files</td>
+    <td>
+      <a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_TrackMate.ipynb">
+        <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
+      </a>
+      <br>
+      See how to prepare the data in the <a href="https://github.com/CellMigrationLab/CellTracksColab/wiki/The-TrackMate-notebook">TrackMate notebook wiki</a>.
+    </td>
+  </tr>
+  <tr>
+    <td><strong>CellTracksColab - Custom</strong></td>
+    <td>Analyze data from CellProfiler, ICY, ilastik, or Fiji Manual Tracker</td>
+    <td>CSV files</td>
+    <td>
+      <a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Custom.ipynb">
+        <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
+      </a>
+      <br>
+      See how to prepare the data in the <a href="https://github.com/CellMigrationLab/CellTracksColab/wiki/The-General-notebook">General notebook wiki</a>.
+    </td>
+  </tr>
+  <tr>
+    <td><strong>CellTracksColab - Viewer</strong></td>
+    <td>Load and share data in the CellTracksColab format</td>
+    <td>CellTracksColab format</td>
+    <td>
+      <a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Viewer.ipynb">
+        <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### 2. **Advanced Analysis Modules**
 
 These notebooks require your dataset to be in the CellTracksColab format.
 
-#### CellTracksColab - Dimensionality Reduction: 
-  - Utilize advanced dimensionality reduction techniques to facilitate the interpretation of complex, high-dimensional data.
-  - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Dimensionality_Reduction.ipynb)
+<table>
+  <tr>
+    <th>Notebook</th>
+    <th>Purpose</th>
+    <th>Required File Format</th>
+    <th>Link</th>
+  </tr>
+  <tr>
+    <td><strong>CellTracksColab - Dimensionality Reduction</strong></td>
+    <td>Utilize advanced dimensionality reduction techniques</td>
+    <td>CellTracksColab format</td>
+    <td>
+      <a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Dimensionality_Reduction.ipynb">
+        <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>CellTracksColab - Track Spatial Clustering Analysis</strong></td>
+    <td>Dive deeper into your dataset with track clustering analysis</td>
+    <td>CellTracksColab format</td>
+    <td>
+      <a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Track_Clustering.ipynb">
+        <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>CellTracksColab - Distance to ROI</strong></td>
+    <td>Analyze movement tracks in relation to designated ROIs</td>
+    <td>CellTracksColab format</td>
+    <td>
+      <a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Distance_to_ROI.ipynb">
+        <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
+      </a>
+    </td>
+  </tr>
+</table>
 
-#### CellTracksColab - Track Spatial Clustering Analysis:
-  - Dive deeper into your dataset with our track clustering analysis module.
-  - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Track_Clustering.ipynb)
+More to come
 
-#### CellTracksColab - Distance to ROI: 
-  - Analyze movement tracks in relation to designated Regions of Interest (ROIs). Compute and analyze the distances between moving objects (tracks) and dynamic ROIs.
-  - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Distance_to_ROI.ipynb)
-
-#### More to come
-
-##  Other Notebooks
-
-#### CellTracksColab - TrackMate - Plate:
-  - Handle TrackMate data structured in a plate format, such as file names commonly produced by incubator microscopes like Incucytes.
-  - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_TrackMate_Plate.ipynb)
-    
 ---
 
 ## **🚀 Before Getting Started**
@@ -150,6 +201,4 @@ Guillaume Jacquemet. (2023). CellTracksColab—A platform for compiling, analyzi
 
 [Download PDF](https://www.biorxiv.org/content/early/2023/10/26/2023.10.20.563252.full.pdf)
 
-
----
 
