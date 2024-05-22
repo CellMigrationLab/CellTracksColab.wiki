@@ -62,7 +62,7 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
      ```bash
      conda env create -f environment.yml
      ```
-- During the installation the terminal may ask you to install a list of packages. Write ```y``` (for yes) and click on Enter. Once this process is finished, you will have a new conda environment called “celltrackscolab” with all the required dependencies.
+   - During the installation the terminal may ask you to install a list of packages. Write ```y``` (for yes) and click on Enter. Once this process is finished, you will have a new conda environment called “celltrackscolab” with all the required dependencies.
 
 4. **Additional Information**
    - For information on how to install through the Anaconda GUI, check the [Anaconda tutorial here](https://docs.anaconda.com/free/navigator/tutorials/manage-environments/#:~:text=At%20the%20bottom%20of%20the%20environments%20list%2C%20select%20Import.,or%20use%20the%20existing%20name).
