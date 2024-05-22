@@ -56,7 +56,7 @@ We provide three notebooks for loading and analyzing your data depending on its 
   </tr>
   <tr>
     <td><strong>CellTracksColab - Custom</strong></td>
-    <td>Analyze data from CellProfiler, ICY, ilastik, or Fiji Manual Tracker. More info on how to prepare the data <a href="https://github.com/CellMigrationLab/CellTracksColab/wiki/The-General-notebook">here</a>.</td>
+    <td>Analyze data from CellProfiler, ICY, ilastik, or Fiji Manual Tracker. More info on how to prepare the data <a href="https://github.com/CellMigrationLab/CellTracksColab/wiki/The-Custom-notebook">here</a>.</td>
     <td>CSV files</td>
     <td>
       <a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Custom.ipynb">
