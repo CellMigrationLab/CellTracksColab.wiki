@@ -71,7 +71,7 @@ Once you have opened the notebook you want to use, follow the instructions and r
 ---
 ### **5. Understanding how your data are stored in CellTracksColab**
 
-Once you've completed the data loading steps, two primary data frames will be generated, we call these the [CellTracksColab format](https://imagej.net/TrackMate). These data frames contain the compiled information from your dataset:
+Once you've completed the data loading steps, two primary data frames will be generated, we call these the [CellTracksColab format](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-CellTracksColab-format). These data frames contain the compiled information from your dataset:
 
 - `merged_tracks_df`: This DataFrame consolidates track information. Key columns include:
   - `TRACK_ID`: The unique identifier for each track you loaded
