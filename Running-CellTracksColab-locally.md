@@ -50,3 +50,6 @@
 > ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f5dd348e-d64c-4bc2-8bcb-3c6e07afe148)
 
 10. Run the notebook as described here for [TrackMate data](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-TrackMate-notebook), for output from [other software ](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-General-notebook) or for the [viewer notebook ](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Visualization-and-Data-Refinement)
+
+***
+**IMPORTANT:** The first section (Part 0) of all notebooks is dedicated to set up the GoogleColab session. Skip these when running the notbooks locally.
