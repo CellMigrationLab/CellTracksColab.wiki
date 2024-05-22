@@ -34,9 +34,9 @@ Depending on the notebook you want to use your input data varies:
 | B | Custom                   | csv                                     |                |
 | C | Trackmate plate          | xml or csv                              |                |
 | D | Viewer                   | CellTracksColab dataframes*             |                |
-| E | Distance to ROI          | CellTracksColab dataframes,  ROI images | Tracked movies |
+| E | Distance to ROI          | CellTracksColab dataframes,  ROI images | Raw movies     |
 | F | Clustering               | CellTracksColab dataframes              |                |
-| G | Dimensionality reduction | CellTracksColab dataframes              | Tracked movies |
+| G | Dimensionality reduction | CellTracksColab dataframes              | Raw movies     |
 
 \* Output of the Trackmate and Custom notebooks
 
