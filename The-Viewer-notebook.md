@@ -1,8 +1,8 @@
 | Notebook                 | Input data                              | Optional data  |
 |--------------------------|-----------------------------------------|----------------|
-| Viewer                   | CellTracksColab dataframes*             |                |
+| Viewer                   | CellTracksColab format*             |                |
 
-\* Output of the Trackmate and Custom notebooks
+\* Output of the TrackMate and Custom notebooks
 
 # The Viewer Notebook
 
