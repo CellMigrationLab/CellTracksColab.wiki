@@ -2,7 +2,7 @@
 
 * Download the notebook(s) and environment to a celltrackscolab folder
 * Have Jupyter installed 
-* Have your data organized as shown in [Data requirement and supported software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirement-and-supported-software)
+* Have your data organized as shown in [Data requirement and supported software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software)
 
 ## Import the Environment (only needed the first time)
 1. Open Anaconda prompt 
