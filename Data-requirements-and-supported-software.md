@@ -77,7 +77,7 @@ Depending on the notebook you want to use, your input data varies:
 |--------------------------|------------------------------------------|----------------|---------------------------------------------------------------------------------------------|
 | TrackMate                | XML or CSV                               |                | For CSV, optimized for TrackMate batcher output and requires both the -spots and -tracks tables. |
 | Custom                   | CSV                                      |                |                                                                                             |
-| TrackMate Plate          | XML or CSV                               |                |                                                                                             |
+| TrackMate Plate          | CSV                               |                | For CSV, optimized for TrackMate batcher output and requires both the -spots and -tracks tables.                                                                                            |
 | Viewer                   | CellTracksColab format*                  |                |                                                                                             |
 | Distance to ROI          | CellTracksColab format*, ROI images      | Raw movies     |                                                                                             |
 | Clustering               | CellTracksColab format*                  |                |                                                                                             |
