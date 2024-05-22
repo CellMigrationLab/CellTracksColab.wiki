@@ -31,7 +31,7 @@ CellTracksColab has been tested with tracking outputs from:
 
 - **Fiji Manual Tracker**: Ensure that all files have the same column headers. Visit [Fiji](https://imagej.net/software/fiji/downloads) for more information.
 
-- **Others**: CellTracksColab may also be compatible with other tracking software exporting tracking results that meet our minimal requirements.
+- **Others**: CellTracksColab may also be compatible with other tracking software exporting tracking results that meet our [minimal requirements](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software#-minimal-data-requirements).
 
 
 All tested datasets can be downloaded from Zenodo (add link here).
