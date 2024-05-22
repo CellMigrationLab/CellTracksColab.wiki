@@ -19,17 +19,22 @@ CellTracksColab has been tested with tracking outputs from:
   </tr>
 </table>
 
-| Software                    | Website                                    | Notes                                                                                       |
-|-----------------------------|--------------------------------------------|---------------------------------------------------------------------------------------------|
-| TrackMate                   | [TrackMate](https://imagej.net/plugins/trackmate/)                  | Optimized for TrackMate batcher output                                                                                             |
-| CellProfiler - TrackObjects | [CellProfiler](https://cellprofiler.org/)                  |                                                                                             |
-| Fiji - Manual tracking      | [Fiji](https://imagej.net/software/fiji/downloads) | Check that all files have the same column headers                                               |
-| Icy - spot tracking         | [Icy](https://icy.bioimageanalysis.org/)          | CSV files need to be exported specifically using the 'Track Processor Export to CSV' module |
-| ilastik - Tracking          | [ilastik](https://www.ilastik.org/)                   |                                                                                             |
+### Notes for Specific Software:
+
+- **TrackMate**: Optimized for TrackMate batcher output. Visit [TrackMate](https://imagej.net/plugins/trackmate/) for more information.
+  
+- **CellProfiler**: Compatible with TrackObjects. Visit [CellProfiler](https://cellprofiler.org/) for more details.
+
+- **Icy**: When using [Icy](https://icy.bioimageanalysis.org/), use the Icy - spot tracking. CSV files need to be exported specifically using the 'Track Processor Export to CSV' module.
+
+- **ilastik**: Compatible with ilastik Tracking. Visit [ilastik](https://www.ilastik.org/) for more details.
+
+- **Fiji Manual Tracker**: Ensure that all files have the same column headers. Visit [Fiji](https://imagej.net/software/fiji/downloads) for more information.
+
+- **Others**: CellTracksColab may also be compatible with other tracking software exporting tracking results that meet our minimal requirements.
+
 
 All tested datasets can be downloaded from Zenodo (add link here).
-
-CellTracksColab may also be compatible with other tracking software exporting tracking results that meet our minimal requirements.
 
 ## 🛠 **Minimal Data Requirements**
 
