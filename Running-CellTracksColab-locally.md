@@ -78,7 +78,7 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
 2. **Activate the Environment**
    - Activate the environment by running the following command:
      ```bash
-     conda activate celltracks
+     conda activate celltrackscolab
      ```
 
 3. **Start Jupyter Lab**
