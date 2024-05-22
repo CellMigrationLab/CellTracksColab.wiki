@@ -56,20 +56,13 @@ For a successful analysis using this notebook, ensure your data meets the follow
 | 2  | 171.994    | 853.024    | 0.0        | 0.0        |
 ... (and so on)
 
-## 📂 **Data Mapping**
+## ✨ **Sections available in the notebook**
 
-In the notebook, you will be asked to map your data to the required columns. Your CSV file's naming and the sequence of columns aren't critical. You'll have the flexibility to map them during the analysis process in this notebook. Here are the column names for remapping the tracking outputs of the supported Software:
-
-| Software  | Track ID | X Coordinate  | Y Coordinate | Time Point | 
-| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-| CellProfiler - TrackObjects      | TrackObjects_Label_xx * | AreaShape_Center_X | AreaShape_Center_Y | Metadata_FrameNumber |
-| Fiji - Manual tracking | Track n° | X | Y | Slice n° |
-| Icy - spot tracking | TrackID | x | y | t |
-| ilastik - Tracking | trackId | Object_Center_0 | Object_Center_1 | frame |
-
-(*) xx refers to the filtering of track length done in CellProfiler
-
-All tested datasets can be downloaded from Zenodo (add link here).
+* 🎇 [Track Visualization](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Visualization)
+* 🔍[Track Filtering](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-filtering)
+* 📈 [Track Metrics](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics)
+* ✅ [Quality Control](https://github.com/guijacquemet/CellTracksColab/wiki/Quality-Control)
+* 📉 [Plotting Track Metrics](https://github.com/guijacquemet/CellTracksColab/wiki/Plotting-Track-Metrics)
 
 ## 📂 **Data Organization**
 
@@ -87,7 +80,22 @@ For smooth processing, maintain a two-tiered folder hierarchy locally or in your
     - 🔄 **R1**
     - 🔄 **R2**
 
----
+## 📂 **Data Mapping**
+
+You will be asked to map your data to the required columns in the notebook. Your CSV file's naming and the sequence of columns aren't critical. You'll have the flexibility to map them during the analysis process in this notebook. Here are the column names for remapping the tracking outputs of the Supported Software:
+
+| Software  | Track ID | X Coordinate  | Y Coordinate | Time Point | 
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
+| CellProfiler - TrackObjects      | TrackObjects_Label_xx * | AreaShape_Center_X | AreaShape_Center_Y | Metadata_FrameNumber |
+| Fiji - Manual tracking | Track n° | X | Y | Slice n° |
+| Icy - spot tracking | TrackID | x | y | t |
+| ilastik - Tracking | trackId | Object_Center_0 | Object_Center_1 | frame |
+
+(*) xx refers to the filtering of track length done in CellProfiler
+
+All tested datasets can be downloaded from Zenodo (add link here).
+
+
 
 ## 📥 **Test Dataset**
 
