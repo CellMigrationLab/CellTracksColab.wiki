@@ -39,7 +39,7 @@
 6. Copy your local runtime address from the console 
 > ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f127d3d1-ab9c-4917-a7ab-ef1a2e450233)
 
-7. Open the desired notebook in GoogleColab and go to the "Connect" options
+7. Open the desired notebook in GoogleColab (as described [here](https://github.com/CellMigrationLab/CellTracksColab/wiki/Running-CellTracksColab-using-Google-Colab)) and go to the "Connect" options as described 
 > ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1873524b-9256-4f47-8128-74e6b9de0b69)
 
 8. Go to "Connect to local runtime" and paste the url of your local runtime as copied from the console, click "connect"
