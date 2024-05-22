@@ -30,15 +30,15 @@ Depending on the notebook you want to use your input data varies:
 
 | Notebook                 | Input data                              | Optional data  |
 |--------------------------|-----------------------------------------|----------------|
-| Trackmate                | xml or csv                              |                |
+| TrackMate                | xml or csv                              |                |
 | Custom                   | csv                                     |                |
-| Trackmate plate          | xml or csv                              |                |
-| Viewer                   | CellTracksColab dataframes*             |                |
-| Distance to ROI          | CellTracksColab dataframes,  ROI images | Raw movies     |
-| Clustering               | CellTracksColab dataframes              |                |
-| Dimensionality reduction | CellTracksColab dataframes              | Raw movies     |
+| TrackMate plate          | xml or csv                              |                |
+| Viewer                   | CellTracksColab format*             |                |
+| Distance to ROI          | CellTracksColab format*,  ROI images | Raw movies     |
+| Clustering               | CellTracksColab format*              |                |
+| Dimensionality reduction | CellTracksColab format*              | Raw movies     |
 
-\* Output of the Trackmate and Custom notebooks
+\* Output of the TrackMate and Custom notebooks
 
 If your input data are csv files, ensure they include the following essential columns:
    - **Track ID**: A unique identifier for each track. Each track should have a distinct ID.
