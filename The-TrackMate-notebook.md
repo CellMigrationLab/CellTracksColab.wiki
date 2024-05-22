@@ -33,6 +33,8 @@ Here's a minimalistic view of the kind of data you'd be working on within the Tr
 
 You can also check our test dataset [here](https://zenodo.org/records/8413510).
 
+---
+
 #### 📂 **Data Organization**
 
 To load your TrackMate outputs, your dataset should be meticulously organized into a two-tiered folder hierarchy as depicted below:
@@ -54,15 +56,6 @@ To load your TrackMate outputs, your dataset should be meticulously organized in
     - 🔄 **R2**
 
 Organizing your data this way will ensure that your conditions and repeats are correctly loaded in the notebook.
-
-#### 📤 **Uploading to Google Drive**
-
-1. Start your analysis in an empty folder on Google Drive.
-2. Optionally, pre-create a "Results" folder within this directory for organized storage.
-3. Grant notebook access to your Google Drive when prompted.
-4. The notebook will save processed data directly to the specified folder in Google Drive.
-
-Remember always to be cautious about data privacy!
 
 ---
 
