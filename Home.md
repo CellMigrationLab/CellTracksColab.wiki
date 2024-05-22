@@ -31,9 +31,44 @@ Welcome to CellTracksColab, your comprehensive platform for analyzing cell migra
 
 ### 🛠️ **Quick Start**
 
-The easiest way to start using **CellTracksColab** is in the cloud using Google Collaboratory, but it can also be used on your own computer using Jupyter Notebooks. See our [wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki) for installation instructions.
+### 1. Check and Organize Your Data
 
-### 1. **Load and Plot Your Data**
+CellTracksColab has been tested with tracking outputs from:
+
+<table>
+  <tr>
+    <th><a href="http://imagej.net/TrackMate"><img src="https://imagej.net/media/icons/trackmate.png" alt="TrackMate Logo" width="100"></a></th>
+    <th><a href="https://github.com/CellProfiler/CellProfiler"><img src="https://avatars.githubusercontent.com/u/710590?s=280&v=4" alt="CellProfiler Logo" width="100"></a></th>
+    <th><a href="http://icy.bioimageanalysis.org/"><img src="https://icy.bioimageanalysis.org/wp-content/uploads/2018/07/logo_full_notext600px.png" alt="Icy Logo" width="100"></a></th>
+    <th><a href="https://www.ilastik.org/"><img src="https://www.ilastik.org/assets/ilastik-logo.png" alt="ilastik Logo" width="100"></a></th>
+    <th><a href="https://imagej.net/Fiji"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/FIJI_%28software%29_Logo.svg/1200px-FIJI_%28software%29_Logo.svg.png" alt="Fiji Logo" width="100"></a></th>
+  </tr>
+  <tr>
+    <td style="text-align: center;"><a href="http://imagej.net/TrackMate">TrackMate</a></td>
+    <td style="text-align: center;"><a href="https://github.com/CellProfiler/CellProfiler">CellProfiler</a></td>
+    <td style="text-align: center;"><a href="http://icy.bioimageanalysis.org/">Icy</a></td>
+    <td style="text-align: center;"><a href="https://www.ilastik.org/">ilastik</a></td>
+    <td style="text-align: center;"><a href="https://imagej.net/Fiji">Fiji Manual Tracker</a></td>
+  </tr>
+</table>
+
+But may also be compatible with other tracking software exporting tracking results that meet our minimal requirements. Ensure your data is well-organized according to the recommended folder hierarchy. This structure helps in managing and analyzing the data efficiently.
+
+- [Check the data requirements and the supported software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software)
+
+
+### 2. Choose Where to Run CellTracksColab
+
+The easiest way to start using **CellTracksColab** is in the cloud using Google Collaboratory, but it can also be used on your own computer using Jupyter Notebooks. 
+
+- **Google Collaboratory**: Easy to set up and use with free computational resources. 
+  - [Learn more about running CellTracksColab on Google Colab](https://github.com/CellMigrationLab/CellTracksColab/wiki/Running-CellTracksColab-using-Google-Colab)
+  
+- **Local Installation**: Run on your own hardware for more control and privacy.
+  - [Learn more about running CellTracksColab locally](https://github.com/CellMigrationLab/CellTracksColab/wiki/Running-CellTracksColab-locally)
+
+
+### 3. **Load and Plot Your Data**
 
 We provide three notebooks for loading and analyzing your data depending on its format:
 
@@ -76,7 +111,7 @@ We provide three notebooks for loading and analyzing your data depending on its 
   </tr>
 </table>
 
-### 2. **Advanced Analysis Modules**
+### 4. **Advanced Analysis Modules**
 
 These notebooks require your dataset to be in the CellTracksColab format.
 
@@ -121,29 +156,12 @@ These notebooks require your dataset to be in the CellTracksColab format.
 
 More to come
 
----
-
-
-## **🚀 Before Getting Started**
-
-Prepare for your analysis journey. Understand the data requirements, familiarize yourself with the recommended folder hierarchy, and get hands-on with our test dataset.
-
-  * [Check the data requirements and the supported software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software)
-
-  * [Check how to run CellTracksColab in GoogleColab](https://github.com/CellMigrationLab/CellTracksColab/wiki/Running-CellTracksColab-using-Google-Colab)
-
-  * [Check how to run CellTracksColab locally](https://github.com/CellMigrationLab/CellTracksColab/wiki/Running-CellTracksColab-locally)
 
 ---
 ## 📦 **Resources**
 - **Test Dataset**: Start exploring with our test datasets in [CellTracksColab CSV format](https://zenodo.org/records/8420011), or [TrackMate CSV format](https://zenodo.org/records/8413510).
 - **Data Structure**: Organize with our two-tiered folder hierarchy. [Details here](https://github.com/CellMigrationLab/CellTracksColab/wiki/Prepare-the-Session-and-Load-Your-Data#3-navigating-to-your-dataset-on-google-drive).
 - **Data Requirements**: Note that **CellTracksColab** does not yet support track merging or splitting.
-
----
-
-## 📚 **Documentation**
-Dive deeper. [Visit our comprehensive wiki](https://github.com/guijacquemet/CellTracksColab/wiki).
 
 ---
 
