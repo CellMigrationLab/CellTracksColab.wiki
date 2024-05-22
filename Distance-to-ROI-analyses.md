@@ -1,5 +1,10 @@
-
 # CellTracksColab - Distance to ROI
+
+| Notebook                 | Input data                              | Optional data  |
+|--------------------------|-----------------------------------------|----------------|
+| Distance to ROI          | CellTracksColab format,  ROI images | Raw movies     |
+
+\* Output of the TrackMate and Custom notebooks
 
 ## Introduction
 
