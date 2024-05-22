@@ -36,7 +36,7 @@ Depending on the notebook you want to use your input data varies:
 | D | Viewer                   | CellTracksColab dataframes*             |                |
 | E | Distance to ROI          | CellTracksColab dataframes,  ROI images | Tracked movies |
 | F | Clustering               | CellTracksColab dataframes              |                |
-| G | Dimensionality reduction | CellTracksColab dataframes              |                |
+| G | Dimensionality reduction | CellTracksColab dataframes              | Tracked movies |
 
 \* Output of the Trackmate and Custom notebooks
 
