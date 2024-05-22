@@ -1,3 +1,9 @@
+| Notebook                 | Input data                              | Optional data  |
+|--------------------------|-----------------------------------------|----------------|
+| Viewer                   | CellTracksColab dataframes*             |                |
+
+\* Output of the Trackmate and Custom notebooks
+
 # The Viewer Notebook
 
 The viewer notebook provides a way to visualize and plot tracking data, that has already been formatted to the [TrackMate format](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-CellTracksColab-format).
