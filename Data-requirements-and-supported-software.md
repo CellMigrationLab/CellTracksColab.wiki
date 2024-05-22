@@ -25,11 +25,11 @@ CellTracksColab has been tested with tracking outputs from:
   
 - **CellProfiler**: Compatible with TrackObjects. Visit [CellProfiler](https://cellprofiler.org/) for more details.
 
-- **Icy**: When using [Icy](https://icy.bioimageanalysis.org/), use the Icy - spot tracking. CSV files need to be exported specifically using the 'Track Processor Export to CSV' module.
+- **Icy**: When using [Icy](https://icy.bioimageanalysis.org/), use the Icy - spot tracking. CSV files must be exported using the 'Track Processor Export to CSV' module.
 
 - **ilastik**: Compatible with ilastik Tracking. Visit [ilastik](https://www.ilastik.org/) for more details.
 
-- **Fiji Manual Tracker**: Ensure that all files have the same column headers. Visit [Fiji](https://imagej.net/software/fiji/downloads) for more information.
+- **Fiji Manual Tracker**: Ensure all files have the same column headers. Visit [Fiji](https://imagej.net/software/fiji/downloads) for more information.
 
 - **Others**: CellTracksColab may also be compatible with other tracking software exporting tracking results that meet our [minimal requirements](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software#-minimal-data-requirements).
 
@@ -38,7 +38,7 @@ All tested datasets can be downloaded from Zenodo (add link here).
 
 ## 📂 **Data Organization**
 
-For smooth processing, maintain a two-tiered folder hierarchy either locally or in your Google Drive. This helps in the proper identification of conditions and repeats.
+For smooth processing, maintain a two-tiered folder hierarchy locally or in your Google Drive. This helps in the proper identification of conditions and repeats.
 
 - 📁 **Experiments** `[Folder_path]`
   - 🌿 **Condition_1** `[‘condition’ is derived from this folder name]`
@@ -75,7 +75,7 @@ Depending on the notebook you want to use, your input data varies:
 
 | Notebook                 | Input Data                              | Optional Data  | Notes                                                                                       |
 |--------------------------|------------------------------------------|----------------|---------------------------------------------------------------------------------------------|
-| TrackMate                | XML or CSV                               |                | For CSV, optimized for TrackMate batcher output and require both the -spots and -tracks tables. |
+| TrackMate                | XML or CSV                               |                | For CSV, optimized for TrackMate batcher output and requires both the -spots and -tracks tables. |
 | Custom                   | CSV                                      |                |                                                                                             |
 | TrackMate Plate          | XML or CSV                               |                |                                                                                             |
 | Viewer                   | CellTracksColab format*                  |                |                                                                                             |
