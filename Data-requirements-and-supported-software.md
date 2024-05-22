@@ -85,22 +85,26 @@ Depending on the notebook you want to use, your input data varies:
 
 ## 🛠 **Minimal Data Requirements**
 
-To use other software, the minimal data requirements are CSV files that include the following essential columns:
-- **Track ID**: A unique identifier for each track. Each track should have a distinct ID.
-- **X Coordinate**: Represents the X position of the tracked object.
-- **Y Coordinate**: Represents the Y position of the tracked object.
-- **Time Point**: Indicates the time or frame at which the tracking data was recorded.
+To use other software, the minimal data requirements are:
 
-Optional Columns:
-- **Z Coordinate**: If available, this represents the Z position of the tracked object.
+1. CellTracksColab does not support Track splitting. Disable Track splitting during tracking.
+2. Remember to calibrate your tracking data.
+3. **CSV Format**: The dataset should be in CSV format.
+4. **Essential Columns**:
+   - **Track ID**: A unique identifier for each track. Each track should have a distinct ID.
+   - **X Coordinate**: Represents the X position of the tracked object.
+   - **Y Coordinate**: Represents the Y position of the tracked object.
+   - **Time Point**: Indicates the time or frame at which the tracking data was recorded.
+5. **Optional Columns**:
+   - **Z Coordinate**: If available, this represents the Z position of the tracked object.
 
-**Note**: The naming and sequence of columns in your CSV file are not critical. You'll have the flexibility to map them during the analysis process.
+**Note**: Your CSV file's naming and the sequence of columns aren't critical. You'll have the flexibility to map them during the analysis process in this notebook.
 
 **Example**
 
 | Track ID | X Coordinate | Y Coordinate | Z Coordinate | Time Point | 
-|----------|--------------|--------------|--------------|------------|
-| 0        | 687.991      | 150.047      | 0.0          | 0.0        | 
-| 1        | 1255.994     | 467.008      | 0.0          | 0.0        |
-| 2        | 171.994      | 853.024      | 0.0          | 0.0        |
-| ...      | ...          | ...          | ...          | ...        |
+|----|------------|------------|------------|------------|
+| 0  | 687.991    | 150.047    | 0.0        | 0.0        | 
+| 1  | 1255.994   | 467.008    | 0.0        | 0.0        |
+| 2  | 171.994    | 853.024    | 0.0        | 0.0        |
+... (and so on)
