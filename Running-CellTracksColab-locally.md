@@ -1,16 +1,17 @@
-## Why running locally
+# Running CellTracksColab Locally
 
+Google Colab, while user-friendly, has some limitations, especially concerning data upload, data privacy, and reliance on Google's cloud services. To address these concerns, we offer the following options for running CellTracksColab locally. This can be achieved using Jupyter Notebook or by using Google Colab with Local Runtime.
 
-Google Colab, while user-friendly, has some limitations, especially concerning data upload, data privacy and reliance on Google's cloud services. To address these concerns, we offer the following options for running CellTracksColab locally. This can be achieved using Jupyter notebook or by using Google Colab with Local Runtime.
+## Options for Running CellTracksColab Locally
 
-1. **Jupyter Notebooks**: 
+### 1. **Jupyter Notebooks**: 
    - **Full Privacy**: Running the platform locally using Jupyter Notebooks ensures complete data privacy as all computations are performed on your local machine.
    - **Code Visibility**: Although Jupyter Notebooks do not natively support hiding code, we have encapsulated the visible code within external functions. This significantly improves the clarity of the user interface and reduces potential intimidation for non-programmers, making the platform more user-friendly for all.
 
-2. **Google Colab with Local Runtime**:
+### 2. **Google Colab with Local Runtime**:
    - **Hybrid Solution**: This approach leverages Google Colab's user-friendly interface while running computations on your local resources. This mitigates data privacy concerns and reduces dependency on Google's cloud services.
 
-Both solutions requires you to :
+## Getting Started
 
 ### 1. Download the CellTracksColab Folder from GitHub
 - Visit the [CellTracksColab GitHub page](https://github.com/CellMigrationLab/CellTracksColab).
@@ -28,7 +29,6 @@ Both solutions requires you to :
   1. Open Anaconda Navigator.
   2. Go to the "Home" tab.
   3. Search for "Jupyter" and click "Install".
-
 - To install Jupyter using the command line:
   1. Open Anaconda Prompt (Windows) or Terminal (macOS/Linux).
   2. Run the following command:
@@ -39,8 +39,7 @@ Both solutions requires you to :
 ### 4. Organize Your Data
 - Ensure your data is organized as shown in the [Data Requirements and Supported Software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software).
 
-
-## Import the CellTracksColab Environment (Only Needed the First Time)
+### 5. Import the CellTracksColab Environment
 
 1. **Open Anaconda Prompt**
    - Open the Anaconda Prompt from your start menu (Windows) or applications folder (macOS/Linux).
@@ -61,8 +60,7 @@ Both solutions requires you to :
 4. **Additional Information**
    - For information on how to import the environment through the Anaconda GUI, check the [Anaconda tutorial here](https://docs.anaconda.com/free/navigator/tutorials/manage-environments/#:~:text=At%20the%20bottom%20of%20the%20environments%20list%2C%20select%20Import.,or%20use%20the%20existing%20name).
 
-
-## Run the Notebook in **Jupyter Lab**
+## Running the CellTracksColab Notebook in **Jupyter Lab**
 
 1. **Navigate to the CellTracksColab Folder**
    - Open Anaconda Prompt and navigate to your CellTracksColab folder using the `cd` command. For example:
@@ -97,27 +95,67 @@ Both solutions requires you to :
 
    ![Opened Notebook](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/99c3cf68-381d-4768-a02e-fafef7f7cc33)
 
-## Run the notebook in a locally connected GoogleColab (find a better phrase)
-1. Navigate to the your celltrackscolab folder e.g.:
-`cd C:/Users/.../CellTracksColab`
-2. Activate the environment :`activate celltracks`
-3. Install "jupyter_http_over_ws" to allow Google to connect to your local runtime 
-`pip install jupyter_http_over_ws`
-4. Activate "jupyter_http_over_ws" 
-`jupyter server extension enable --py jupyter_http_over_ws` 
-5. Start jupyter while allowing Google Colab access 
-`jupyter notebook --NotebookApp.allow_origin='https://colab.research.google.com' --port=8888 --NotebookApp.port_retries=0`
-> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1730bea9-5dc5-4b43-96fd-b15cb960bce0)
-**NOTE:** Jupyter will open in your browser - please ignore it and go back to your Anaconda Prompt
-6. Copy your local runtime address from the console 
-> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f127d3d1-ab9c-4917-a7ab-ef1a2e450233)
-7. Open the desired notebook in GoogleColab from the the [startpage of this wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki) (also described [here](https://github.com/CellMigrationLab/CellTracksColab/wiki/Running-CellTracksColab-using-Google-Colab)) and go to the "Connect" options in the top right corner
-> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1873524b-9256-4f47-8128-74e6b9de0b69)
-8. Go to "Connect to local runtime" and paste the url of your local runtime as copied from the console, click "connect"
-> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/8a2e7ef5-65c9-4337-a074-066612c6be96)
-9. Confirm that Google Colab is connected 
-> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f5dd348e-d64c-4bc2-8bcb-3c6e07afe148)
-10. Run the notebook as described here for [TrackMate data](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-TrackMate-notebook), for output from [other software ](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-General-notebook) or for the [viewer notebook ](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Visualization-and-Data-Refinement)
+**IMPORTANT:** The first section (Part 0) of all notebooks is dedicated to setting up the Google Colab session. Skip these when running the notebooks locally.
 
-***
-**IMPORTANT:** The first section (Part 0) of all notebooks is dedicated to set up the GoogleColab session. Skip these when running the notbooks locally.
+## Running the CellTracksColab Notebook in Google Colab with Local Runtime
+
+1. **Navigate to the CellTracksColab Folder**
+   - Open Anaconda Prompt and navigate to your CellTracksColab folder using the `cd` command. For example:
+     ```bash
+     cd C:/Users/YourUsername/Path/To/CellTracksColab
+     ```
+   - Replace `C:/Users/YourUsername/Path/To/CellTracksColab` with the actual path to the folder on your computer.
+
+2. **Activate the Environment**
+   - Activate the environment by running the following command:
+     ```bash
+     conda activate celltracks
+     ```
+
+3. **Install Jupyter HTTP Over WebSockets**
+   - Install the `jupyter_http_over_ws` package to allow Google Colab to connect to your local runtime:
+     ```bash
+     pip install jupyter_http_over_ws
+     ```
+
+4. **Enable the Extension**
+   - Enable the Jupyter HTTP over WebSockets extension:
+     ```bash
+     jupyter server extension enable --py jupyter_http_over_ws
+     ```
+
+5. **Start Jupyter Notebook with Google Colab Access**
+   - Start Jupyter Notebook while allowing Google Colab access:
+     ```bash
+     jupyter notebook --NotebookApp.allow_origin='https://colab.research.google.com' --port=8888 --NotebookApp.port_retries=0
+     ```
+
+   ![Console Output](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1730bea9-5dc5-4b43-96fd-b15cb960bce0)
+
+   **NOTE:** Jupyter will open in your browser. Please ignore it and go back to your Anaconda Prompt.
+
+6. **Copy Your Local Runtime Address**
+   - Copy the local runtime address from the console output in Anaconda Prompt.
+
+   ![Copy Runtime Address](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f127d3d1-ab9c-4917-a7ab-ef1a2e450233)
+
+7. **Open the Desired Notebook in Google Colab**
+   - Go to the [start page of this wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki) and open the desired notebook in Google Colab.
+
+8. **Connect to Local Runtime**
+   - In Google Colab, click on the "Connect" button in the top right corner, then select "Connect to local runtime."
+   - Paste the URL of your local runtime copied from the console and click "Connect."
+
+   ![Connect to Local Runtime](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1873524b-9256-4f47-8128-74e6b9de0b69)
+
+9. **Confirm Connection**
+   - Confirm that Google Colab is connected to your local runtime.
+
+   ![Confirm Connection](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/8a2e7ef5-65c9-4337-a074-066612c6be96)
+
+   ![Connected](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f5dd348e-d64c-4bc2-8bcb-3c6e07afe148)
+
+10. **Run the Notebook**
+    - Follow the instructions provided in the notebook for running analyses.
+
+**IMPORTANT:** The first section (Part 0) of all notebooks is dedicated to setting up the Google Colab session. Skip these when running the notebooks locally.
