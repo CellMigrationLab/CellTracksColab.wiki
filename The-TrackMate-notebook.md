@@ -6,7 +6,16 @@
 <img src="https://imagej.net/media/icons/trackmate.png" alt="TrackMate Logo" width="200">
 </td>
 <td>
-The TrackMate notebook supports both TrackMate <strong>XML files</strong> and TrackMate <strong>CSV files</strong>. Using TrackMate XML files can be very convenient as you can directly read the information in the tracked files. However, these files tend to be quite large and can be cumbersome to upload when using Google Colab. The notebook also supports CSV files due to their smaller size, which simplifies the uploading process to our online platform and minimizes upload costs for users.
+<a href="https://imagej.net/plugins/trackmate/" target="_blank">TrackMate</a> is a Fiji plugin fully equipped with a GUI, multiple segmentation strategies, and trackers. It also has a very easy-to-use batcher for processing large datasets.
+
+The TrackMate notebook supports both TrackMate **XML files** and **CSV files**:
+<ul>
+  <li><strong>XML Files</strong>: Convenient for directly reading the tracked information, but they are large and may be cumbersome to upload in Google Colab.</li>
+  <li><strong>CSV Files</strong>: Smaller and easier to upload.</li>
+</ul>
+<a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_TrackMate.ipynb">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
+</a>
 </td>
 </tr>
 </table>
