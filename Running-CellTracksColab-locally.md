@@ -42,23 +42,10 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
 - [Download Anaconda](https://www.anaconda.com/products/distribution#download-section) for your operating system.
 - Follow the [installation instructions](https://docs.anaconda.com/anaconda/install/) for your operating system.
 
-### 3. Install Jupyter
-- Jupyter is included with Anaconda. If it's not already installed, you can install it via the Anaconda Navigator or using the command line.
-- To install Jupyter using Anaconda Navigator:
-  1. Open Anaconda Navigator.
-  2. Go to the "Home" tab.
-  3. Search for "Jupyter" and click "Install".
-- To install Jupyter using the command line:
-  1. Open Anaconda Prompt (Windows) or Terminal (macOS/Linux).
-  2. Run the following command:
-     ```bash
-     conda install jupyter
-     ```
-
-### 4. Organize Your Data
+### 3. Organize Your Data
 - Ensure your data is organized as shown in the [Data Requirements and Supported Software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software).
 
-### 5. Import the CellTracksColab Environment
+### 4. Import the CellTracksColab Environment
 
 1. **Open Anaconda Prompt**
    - Open the Anaconda Prompt from your start menu (Windows) or applications folder (macOS/Linux).
