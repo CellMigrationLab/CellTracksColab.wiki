@@ -1,20 +1,58 @@
+## Video Tutorials
+
+If you are unfamiliar with Google Colab, you can watch the following tutorials to get started:
+
+<table>
+  <tr>
+    <td>
+      <a href="https://www.youtube.com/watch?v=Ii6gs9zADEA" target="_blank">
+        <img src="https://img.youtube.com/vi/Ii6gs9zADEA/0.jpg" alt="Colab 101: Your Ultimate Beginner's Guide!" width="100%">
+      </a>
+      <p style="text-align: center;"><a href="https://www.youtube.com/watch?v=Ii6gs9zADEA" target="_blank">Colab 101: Your Ultimate Beginner's Guide!</a></p>
+    </td>
+    <td>
+      <a href="https://www.youtube.com/watch?v=example" target="_blank">
+        <img src="https://img.youtube.com/vi/example/0.jpg" alt="Using CellTracksColab with Google Colab" width="100%">
+      </a>
+      <p style="text-align: center;"><a href="https://www.youtube.com/watch?v=example" target="_blank">Using CellTracksColab with Google Colab</a></p>
+    </td>
+  </tr>
+</table>
+
+## **To Get Started You Need**
+
+- A [Google account](https://accounts.google.com/signup)
+- Upload your tracking data to [Google Drive](https://drive.google.com/)
+- Ensure your data is properly organized according to our [data requirements and supported software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software)
+
+
 ## **Open the Notebook You Want to Use**
 
-You can access the notebooks directly through the [startpage of this wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki) 
-> ![2024-05-22_13h23_30](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/8b47c470-9111-4017-8af6-1de44ee0476a)
+You can access the notebooks directly from [here](https://github.com/CellMigrationLab/CellTracksColab/wiki).
+
+**Open the Notebook**: Click on the open in colab button.
+
+While you can use the notebooks directly, we recommend that you first save the notebook in your own Google Drive. Here’s how you can do it:
+
+**Save to Google Drive**:
+    - Once the notebook is open in Google Colab, go to the top menu and click on `File`.
+    - From the dropdown menu, select `Save a copy in Drive`.
+    - A new tab will open with a copy of the notebook saved to your Google Drive.
+
+This way, you can easily access and edit the notebook.
 
 ---
 
 ## **Prepare the Session and Load Your Data**
 
-Once you have opened the notebook you want to use, follow the instructions and run the code cells in sequence, one after the other, to ensure smooth execution. Enjoy your analysis journey with CellTracksColab!
+Once you have opened the notebook you want to use, follow the instructions and run the code cells in sequence, one after the other, to ensure smooth execution. 
 
 ### **1. Installation and Setup**
 - Set up the necessary dependencies and libraries.
 - Install the required packages.
 - When running the notebook locally, this step can be skipped.
 
-> ![Installation and Setup](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20install.png)
+![Installation and Setup](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20install.png)
 
 ---
 
@@ -22,22 +60,22 @@ Once you have opened the notebook you want to use, follow the instructions and r
 - Ensure your data is available on Google Drive.
 - Authenticate and authorize the notebook to access your Google Drive.
 
-> ![Google Drive Connection](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20Google%20Drive.png)
+![Google Drive Connection](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20Google%20Drive.png)
 
-- Click on the Files tab on the left sidebar in Google Colab to see if you have succesfully connedted to your Google Drive. You should see your Google Drive folder in the left menu.
+- Click on the Files tab on the left sidebar in Google Colab to see if you have successfully connected to your Google Drive. You should see your Google Drive folder in the left menu.
 
-> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/b0f08a50-17ab-4d69-a2db-38d6b740a048)
+![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/b0f08a50-17ab-4d69-a2db-38d6b740a048)
 
 - If you cannot see your Google Drive, you need to reconnect to the hosted runtime by clicking the small arrow at the top right of the page.
 
-> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/b0a291ec-9b74-4232-9db5-ebd6011dcdbd)
+![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/b0a291ec-9b74-4232-9db5-ebd6011dcdbd)
 
 ---
 
-### **3. Load the key dependencies**
+### **3. Load the Key Dependencies**
 - Load the installed dependencies.
 
-> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/0b4fa1bf-6428-4851-a67c-def1fdbd7d3e)
+![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/0b4fa1bf-6428-4851-a67c-def1fdbd7d3e)
 
 ---
 
@@ -63,34 +101,10 @@ Once you have opened the notebook you want to use, follow the instructions and r
    - This will prompt the notebook to download and load the test dataset for you automatically.
 
 6. **Specify a Results Folder**:
-- Choose a directory on your Google Drive for storing analysis results.
-- Adjust the `Results_Folder` parameter to match your chosen path.
+   - Choose a directory on your Google Drive for storing analysis results.
+   - Adjust the `Results_Folder` parameter to match your chosen path.
 
-> ![Step 3 Screenshot](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20load%20your%20data.png)
+![Step 3 Screenshot](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20load%20your%20data.png)
 
 ---
-### **5. Understanding how your data are stored in CellTracksColab**
-
-Once you've completed the data loading steps, two primary data frames will be generated, we call these the [CellTracksColab format](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-CellTracksColab-format). These data frames contain the compiled information from your dataset:
-
-- `merged_tracks_df`: This DataFrame consolidates track information. Key columns include:
-  - `TRACK_ID`: The unique identifier for each track you loaded
-  - `File_name`: The source file from which the track data is derived.
-  - `Condition`: The experimental condition extracted from your data organization.
-  - `experiment_nb`: The experiment number or repeat number.
-  - `Repeat`: A generated identifier based on the number of repeats for each condition.
-  - `Unique_ID`: A unique identifier for each track generated by combining `File_name` and `TRACK_ID`.
-  
-  This DataFrame may contain other track-specific metrics and information depending on your original dataset.
-
-- `merged_spots_df`: This DataFrame consolidates spot information associated with each track. Key columns include:
-  - `POSITION_X`, `POSITION_Y`, `POSITION_Z`: The coordinates of the tracked object.
-  - `POSITION_T`: The time or frame the spot data was recorded.
-  - `TRACK_ID`: The track identifier to which the spot belongs.
-  - Other columns similar to `merged_tracks_df` include `File_name`, `Condition`, `experiment_nb`, `Repeat`, and `Unique_ID`.
-  
-  Additionally, this DataFrame may have other spot-specific attributes and metrics.
-
-Both DataFrames are saved in your `Results_Folder`. Read more about [CellTracksColab format](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-CellTracksColab-format).
-
 
