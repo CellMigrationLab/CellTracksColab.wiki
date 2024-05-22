@@ -2,12 +2,12 @@
 
 ## **1. Track Visualization**
 Visualizing raw tracks is the first critical step, ensuring that your data is loaded correctly:
-- The platform visualizes tracks for each loaded CSV file.
+- The platform visualizes tracks for each loaded field of view.
 - Use the dropdown menu to select and inspect individual files dynamically.
   
 > ![Screenshot of Track Visualization](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20tracks.png)
 
-- Process all field of view will generate a pdf of each file into Tracks folder on your results folder.
+- Process all fields of view, which will generate a pdf of each file in the Tracks folder in your results folder.
 
 > ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/bd2a4e41-165a-47e7-8ee2-f11e2b934e29)
 
@@ -23,14 +23,14 @@ Visualizing raw tracks is the first critical step, ensuring that your data is lo
 
 ## **3. Origin-Normalized Plot for each condition and repeat**
 
-- Origin-Normalized Plot for each condition and repeat will generate a plot for where all repeats can be visualized in one plot.   
+- Origin-Normalized Plot for each condition and repeat will generate a plot where all repeats can be visualized in one plot.   
 
 > ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/97971b26-4c5e-49c2-ae9d-58873dd743ea)
 
 
 ## **4. Origin-Normalized Plot for each condition**
 
-- Origin-Normalized Plot for each condition combine all plots of centain confition in one plot.
+- Origin-Normalized Plot for each condition combines all plots of certain conditions in one plot.
 
 ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/19cceb9a-3345-4e64-bb77-aa24e8427d59)
 
@@ -39,7 +39,7 @@ Visualizing raw tracks is the first critical step, ensuring that your data is lo
 
 - Plot the migration vectors for each field of view will generate a migration vector for each cell track.
   - The orientation of the arrow represents the direction of migration, pointing from the starting position to the ending position.
-  - The arrow head size represents the vector's magnitude, with longer vectors having larger arrow heads.
+  - The arrowhead size represents the vector's magnitude, with longer vectors having larger arrowheads.
   - Color represents the magnitude of the vectors. Lighter color indicate a longer vector.
 
 
