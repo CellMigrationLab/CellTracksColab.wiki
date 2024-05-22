@@ -2,12 +2,12 @@
 |--------------------------|-----------------------------------------|----------------|
 | TrackMate                | xml or csv                              |                |
 
-#### 🛠 **TrackMate Integration**
+## 🛠 **TrackMate Integration**
 
 This CellTracksColab - TrackMate notebook is optimized to work with [TrackMate](https://imagej.net/TrackMate) batcher output. TrackMate is a popular tool in Fiji for tracking, and its batcher output typically generates two types of files required by CellTracksColab:
 
-1. **-tracks files**: These files contain information about track metrics.
-2. **-spots files**: These files contain information about each tracked spot, including their coordinates.
+1. **tracks files**: These files contain information about track metrics.
+2. **spots files**: These files contain information about each tracked spot, including their coordinates.
 
 #### 📈 **Data Glimpse**
 
@@ -35,7 +35,7 @@ You can also check our test dataset [here](https://zenodo.org/records/8413510).
 
 ---
 
-#### 📂 **Data Organization**
+## 📂 **Data Organization**
 
 To load your TrackMate outputs, your dataset should be meticulously organized into a two-tiered folder hierarchy as depicted below:
 
