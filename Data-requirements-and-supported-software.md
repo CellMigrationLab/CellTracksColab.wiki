@@ -68,13 +68,11 @@ CellTracksColab has been so far tested with tracking output from CellProfiler, I
 
 Here are the column names for remapping purposes for these tracking outputs:
 
-| Software  | Website | Notes  | 
-| ------------- |:-------------:|:-------------:|
-| CellProfiler - TrackObjects      | https://cellprofiler.org/ |  |
-| Fiji - Manual tracking | https://imagej.net/software/fiji/downloads | |
-| Icy - spot tracking | https://icy.bioimageanalysis.org/| |
-| ilastik - Tracking | https://www.ilastik.org/ |  |
-
-(*) xx refers to the filtering of track length done in CellProfiler
+| Software                    | Website                                    | Notes                                                                                       |
+|-----------------------------|--------------------------------------------|---------------------------------------------------------------------------------------------|
+| CellProfiler - TrackObjects | https://cellprofiler.org/                  |                                                                                             |
+| Fiji - Manual tracking      | https://imagej.net/software/fiji/downloads | check that all files have same column headers                                               |
+| Icy - spot tracking         | https://icy.bioimageanalysis.org/          | csv files need to be exportet specifically using the 'Track Processor Export to CSV' module |
+| ilastik - Tracking          | https://www.ilastik.org/                   |                                                                                             |
 
 All tested datasets can be downloaded in Zenodo (add link here).
