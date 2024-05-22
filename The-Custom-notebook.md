@@ -23,11 +23,11 @@ CellTracksColab Custom notebook has been tested with tracking outputs from:
 - **Icy**: When using [Icy](https://icy.bioimageanalysis.org/), use the Icy - spot tracking. CSV files must be exported using the 'Track Processor Export to CSV' module.
 - **ilastik**: Compatible with ilastik Tracking. Visit [ilastik](https://www.ilastik.org/) for more details.
 - **Fiji Manual Tracker**: Ensure all files have the same column headers. Visit [Fiji](https://imagej.net/software/fiji/downloads) for more information.
-- **Others**: CellTracksColab may also be compatible with other tracking software exporting tracking results that meet our [minimal requirements](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software#-minimal-data-requirements).
+- **Others**: CellTracksColab may also be compatible with other tracking software exporting tracking results that meet our minimal requirements.
 
 All tested datasets can be downloaded from Zenodo (add link here).
 
-## 🛠 **General Data Requirements**
+## 🛠 **Minimal requirements**
 
 For a successful analysis using this notebook, ensure your data meets the following criteria:
 
