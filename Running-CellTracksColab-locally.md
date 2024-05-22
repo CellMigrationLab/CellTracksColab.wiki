@@ -6,8 +6,8 @@
 
 ## Import the Environment (only needed the first time)
 1. Open Anaconda prompt 
-2. Navigate to the your celltrackscolab folder e.g.:
-`cd C:/Users/.../Desktop/CellTracksColab`
+2. Navigate to the celltrackscolab folder downloaded from GitHub e.g.:
+`cd C:/Users/.../CellTracksColab-main
 3. Import the environment 
 `conda env create -f environment.yml`
 
