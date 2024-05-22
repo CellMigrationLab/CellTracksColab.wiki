@@ -1,9 +1,9 @@
 ## **Open the Notebook You Want to Use**
 
-* You can access the notebooks directly through the [startpage of this wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki) 
+You can access the notebooks directly through the [startpage of this wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki) 
 > ![2024-05-22_13h23_30](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/8b47c470-9111-4017-8af6-1de44ee0476a)
 
-
+---
 
 ## **Prepare the Session and Load Your Data**
 
@@ -39,6 +39,7 @@ Once you have opened the notebook you want to use, follow the instructions and r
 
 > ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/74545655/0b4fa1bf-6428-4851-a67c-def1fdbd7d3e)
 
+---
 
 ### **4. Navigating to Your Dataset on Google Drive**
 
@@ -70,7 +71,7 @@ Once you have opened the notebook you want to use, follow the instructions and r
 ---
 ### **5. Understanding how your data are stored in CellTracksColab**
 
-Once you've completed the data loading steps, two primary data frames will be generated, we call these the CallTracksColab format. These data frames contain the compiled information from your dataset:
+Once you've completed the data loading steps, two primary data frames will be generated, we call these the [CellTracksColab format](https://imagej.net/TrackMate). These data frames contain the compiled information from your dataset:
 
 - `merged_tracks_df`: This DataFrame consolidates track information. Key columns include:
   - `TRACK_ID`: The unique identifier for each track you loaded
