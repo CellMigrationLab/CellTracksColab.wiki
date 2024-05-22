@@ -1,10 +1,9 @@
 ## **Open the Notebook You Want to Use**
 
-You can acces the notebooks either directly through the [startpage of this wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki) 
+* You can acces the notebooks either directly through the [startpage of this wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki) 
 > ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/27e70d9f-e3b8-47c3-b3a4-c0d8bf8a9575)
 
-Or by downloading the notebooks into your Google Drive and open them from there
-
+* Or by downloading the notebooks into your Google Drive and open them from there
 
 
 ## **Prepare the Session and Load Your Data**
