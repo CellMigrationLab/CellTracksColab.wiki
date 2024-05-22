@@ -1,11 +1,32 @@
-| Notebook                 | Input data                              | Optional data  |
-|--------------------------|-----------------------------------------|----------------|
-| Viewer                   | CellTracksColab format*             |                |
-
-\* Output of the TrackMate and Custom notebooks
-
 # The Viewer Notebook
 
-The viewer notebook provides a way to visualize and plot tracking data, that has already been formatted to the [TrackMate format](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-CellTracksColab-format). It requires that the tracking data has already been compiled into the `merged_tracks_df` and `merged_spots_df` files. 
+The Viewer Notebook is designed to provide an easy way to visualize and share tracking data formatted into the CellTracksColab format. This notebook is particularly useful for sharing data with colleagues and for publications.
 
-To compile your tracking data into CellTracksColab format use the [TrackMate notebook](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-TrackMate-notebook) for TrackMate data and the [Custom notebook](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-Custom-notebook) for data generated using other software. 
+<a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Viewer.ipynb">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
+</a>
+
+## Requirements
+
+To use the Viewer Notebook, your data must be formatted in the CellTracksColab format. This involves compiling your tracking data into two main DataFrames: `merged_tracks_df` and `merged_spots_df`.
+
+## Compiling Your Data
+
+To format your tracking data into the CellTracksColab format, you can use the following notebooks:
+- **TrackMate Notebook**: Use this notebook to compile data from TrackMate into the required format. For detailed instructions, visit the [TrackMate notebook wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-TrackMate-notebook).
+- **Custom Notebook**: Use this notebook to compile data generated from other tracking software into the required format. For detailed instructions, visit the [Custom notebook wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-Custom-notebook).
+
+## Usage
+
+Once your data is in the correct format, you can load it into the Viewer Notebook to create visualizations and plots. This is ideal for:
+- Sharing data with colleagues
+- Sharing data in publications
+- Re-open already analysed datasets
+
+## Getting Started
+
+To get started, simply open the Viewer Notebook using the link below:
+
+<a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Viewer.ipynb">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
+</a>
