@@ -11,7 +11,7 @@
 ### 🚀 **Getting Started**
 - 📔 [**The TrackMate notebook**](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
 - 📓 [**The Custom notebook**](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-Custom-notebook)
-- 🖼️ [**The Viewer notebook**](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Visualization-and-Data-Refinement)
+- 🖼️ [**The Viewer notebook**](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-Viewer-notebook)
 
 ---
 
