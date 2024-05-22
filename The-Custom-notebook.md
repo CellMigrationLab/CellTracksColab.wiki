@@ -1,3 +1,7 @@
+| Notebook                 | Input data                              | Optional data  |
+|--------------------------|-----------------------------------------|----------------|
+| Custom                   | csv                                     |                |
+
 #### 🛠 **Data Requirements**
 
 For a successful analysis using this notebook, ensure your data meets the following criteria:
