@@ -45,7 +45,7 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
 ### 3. Organize Your Data
 - Ensure your data is organized as shown in the [Data Requirements and Supported Software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software).
 
-### 4. Import the CellTracksColab Environment
+### 4. Install CellTracksColab
 
 1. **Open Anaconda Prompt**
    - Open the Anaconda Prompt from your start menu (Windows) or applications folder (macOS/Linux).
