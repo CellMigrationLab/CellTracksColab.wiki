@@ -72,7 +72,7 @@ Here are the column names for remapping purposes for these tracking outputs:
 |-----------------------------|--------------------------------------------|---------------------------------------------------------------------------------------------|
 | CellProfiler - TrackObjects | https://cellprofiler.org/                  |                                                                                             |
 | Fiji - Manual tracking      | https://imagej.net/software/fiji/downloads | check that all files have same column headers                                               |
-| Icy - spot tracking         | https://icy.bioimageanalysis.org/          | csv files need to be exportet specifically using the 'Track Processor Export to CSV' module |
+| Icy - spot tracking         | https://icy.bioimageanalysis.org/          | csv files need to be exported specifically using the 'Track Processor Export to CSV' module |
 | ilastik - Tracking          | https://www.ilastik.org/                   |                                                                                             |
 
 All tested datasets can be downloaded in Zenodo (add link here).
