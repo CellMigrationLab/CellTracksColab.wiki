@@ -28,15 +28,15 @@ In this representation, different symbols are used to represent folders and file
 ## 🛠 **Data Requirements**
 Depending on the notebook you want to use your input data varies: 
 
-|   | Notebook                 | Input data                              | Optional data  |
-|---|--------------------------|-----------------------------------------|----------------|
-| A | Trackmate                | xml or csv                              |                |
-| B | Custom                   | csv                                     |                |
-| C | Trackmate plate          | xml or csv                              |                |
-| D | Viewer                   | CellTracksColab dataframes*             |                |
-| E | Distance to ROI          | CellTracksColab dataframes,  ROI images | Raw movies     |
-| F | Clustering               | CellTracksColab dataframes              |                |
-| G | Dimensionality reduction | CellTracksColab dataframes              | Raw movies     |
+| Notebook                 | Input data                              | Optional data  |
+|--------------------------|-----------------------------------------|----------------|
+| Trackmate                | xml or csv                              |                |
+| Custom                   | csv                                     |                |
+| Trackmate plate          | xml or csv                              |                |
+| Viewer                   | CellTracksColab dataframes*             |                |
+| Distance to ROI          | CellTracksColab dataframes,  ROI images | Raw movies     |
+| Clustering               | CellTracksColab dataframes              |                |
+| Dimensionality reduction | CellTracksColab dataframes              | Raw movies     |
 
 \* Output of the Trackmate and Custom notebooks
 
