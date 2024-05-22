@@ -57,11 +57,11 @@ Maximize your analysis with our supplementary tools and modules.
 
 Prepare for your analysis journey. Understand the data requirements, familiarize yourself with the recommended folder hierarchy, and get hands-on with our test dataset.
 
-  * [Check the Get Started page](https://github.com/guijacquemet/CellTracksColab/wiki/Getting-started)
+  * [Check the data requirements and the supported software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software)
 
-  * [Get Started with the General Notebook](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
+  * [Check how to run CellTracksColab in GoogleColab](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
 
-  * [Get Started with the TrackMate Notebook](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
+  * [Check how to run CellTracksColab locally](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
 
 ---
 
