@@ -1,29 +1,90 @@
-## Before you start
+## Before You Start
 
-* Download the CellTracksColab folder from Github
-* Have Jupyter installed 
-* Have your data organized as shown in [Data requirement and supported software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software)
+### 1. Download the CellTracksColab Folder from GitHub
+- Visit the [CellTracksColab GitHub page](https://github.com/CellMigrationLab/CellTracksColab).
+- Click on the green "Code" button and select "Download ZIP".
+- Extract the downloaded ZIP file to a location on your computer.
 
-## Import the Environment (only needed the first time)
-1. Open Anaconda prompt 
-2. Navigate to the celltrackscolab folder downloaded from GitHub using `cd C:\...`
-3. Import the environment 
-`conda env create -f environment.yml`
+### 2. Install Anaconda
+- Anaconda is a distribution of Python and R for scientific computing and data science.
+- [Download Anaconda](https://www.anaconda.com/products/distribution#download-section) for your operating system.
+- Follow the [installation instructions](https://docs.anaconda.com/anaconda/install/) for your operating system.
 
-(For information how to import the environment through the Anaconda GUI check the [Anaconda tutorial here ](https://docs.anaconda.com/free/navigator/tutorials/manage-environments/#:~:text=At%20the%20bottom%20of%20the%20environments%20list%2C%20select%20Import.,or%20use%20the%20existing%20name))
-***
-## Run the notebook in **Jupyter lab**
-1. Navigate to the your celltrackscolab folder e.g.:
-`cd C:/Users/.../CellTracksColab`
-2. Activate the environment :`activate celltracks`
-3. Start jupyter lab: `jupyter lab`
-> ![image](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/b7b232b1-9464-4498-ba69-05e72b745fda)
-4. The landing page will open in your browser
-> <img width="960" alt="image" src="https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/22560905-8448-4a3d-88e0-4934b2a90e77">
+### 3. Install Jupyter
+- Jupyter is included with Anaconda. If it's not already installed, you can install it via the Anaconda Navigator or using the command line.
+- To install Jupyter using Anaconda Navigator:
+  1. Open Anaconda Navigator.
+  2. Go to the "Home" tab.
+  3. Search for "Jupyter" and click "Install".
 
-5. Open the notebook you want to run 
-> <img width="960" alt="image" src="https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/99c3cf68-381d-4768-a02e-fafef7f7cc33">
-***
+- To install Jupyter using the command line:
+  1. Open Anaconda Prompt (Windows) or Terminal (macOS/Linux).
+  2. Run the following command:
+     ```bash
+     conda install jupyter
+     ```
+
+### 4. Organize Your Data
+- Ensure your data is organized as shown in the [Data Requirements and Supported Software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software).
+
+
+## Import the CellTracksColab Environment (Only Needed the First Time)
+
+1. **Open Anaconda Prompt**
+   - Open the Anaconda Prompt from your start menu (Windows) or applications folder (macOS/Linux).
+
+2. **Navigate to the CellTracksColab Folder**
+   - Use the `cd` command to change the directory to the location of the CellTracksColab folder you downloaded from GitHub. For example:
+     ```bash
+     cd C:\Path\To\CellTracksColab
+     ```
+   - Replace `C:\Path\To\CellTracksColab` with the actual path to the folder on your computer.
+
+3. **Import the Environment**
+   - Run the following command to create the environment from the `environment.yml` file:
+     ```bash
+     conda env create -f environment.yml
+     ```
+
+4. **Additional Information**
+   - For information on how to import the environment through the Anaconda GUI, check the [Anaconda tutorial here](https://docs.anaconda.com/free/navigator/tutorials/manage-environments/#:~:text=At%20the%20bottom%20of%20the%20environments%20list%2C%20select%20Import.,or%20use%20the%20existing%20name).
+
+
+## Run the Notebook in **Jupyter Lab**
+
+1. **Navigate to the CellTracksColab Folder**
+   - Open Anaconda Prompt and navigate to your CellTracksColab folder using the `cd` command. For example:
+     ```bash
+     cd C:/Users/YourUsername/Path/To/CellTracksColab
+     ```
+   - Replace `C:/Users/YourUsername/Path/To/CellTracksColab` with the actual path to the folder on your computer.
+
+2. **Activate the Environment**
+   - Activate the environment by running the following command:
+     ```bash
+     conda activate celltracks
+     ```
+
+3. **Start Jupyter Lab**
+   - Start Jupyter Lab by typing:
+     ```bash
+     jupyter lab
+     ```
+
+4. **Access the Landing Page**
+   - Jupyter Lab will open in your default web browser. You should see a landing page similar to the image below:
+
+   ![Landing Page](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/b7b232b1-9464-4498-ba69-05e72b745fda)
+
+5. **Open the Notebook You Want to Run**
+   - Navigate to the notebook you want to run and open it. The interface should look similar to the image below:
+
+   ![Notebook Interface](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/22560905-8448-4a3d-88e0-4934b2a90e77)
+
+   - Your opened notebook should look something like this:
+
+   ![Opened Notebook](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/99c3cf68-381d-4768-a02e-fafef7f7cc33)
+
 ## Run the notebook in a locally connected GoogleColab (find a better phrase)
 1. Navigate to the your celltrackscolab folder e.g.:
 `cd C:/Users/.../CellTracksColab`
