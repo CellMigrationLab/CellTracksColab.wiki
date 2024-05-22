@@ -1,6 +1,6 @@
 ## Before you start
 
-* Download the notebook(s) and environment to a celltrackscolab folder
+* Download the CellTracksColab folder from Github
 * Have Jupyter installed 
 * Have your data organized as shown in [Data requirement and supported software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software)
 
