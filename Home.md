@@ -59,7 +59,7 @@ Prepare for your analysis journey. Understand the data requirements, familiarize
 
   * [Check the data requirements and the supported software](https://github.com/CellMigrationLab/CellTracksColab/wiki/Data-requirements-and-supported-software)
 
-  * [Check how to run CellTracksColab in GoogleColab](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
+  * [Check how to run CellTracksColab in GoogleColab](https://github.com/CellMigrationLab/CellTracksColab/wiki/Running-CellTracksColab-using-Google-Colab)
 
   * [Check how to run CellTracksColab locally](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
 
