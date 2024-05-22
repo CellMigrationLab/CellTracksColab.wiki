@@ -2,7 +2,7 @@
 |--------------------------|-----------------------------------------|----------------|
 | Custom                   | csv                                     |                |
 
-#### 🛠 **Data Requirements**
+## 🛠 **Data Requirements**
 
 For a successful analysis using this notebook, ensure your data meets the following criteria:
 
@@ -45,7 +45,7 @@ All tested datasets can be downloaded in Zenodo (add link here).
 
 ---
 
-#### 📂 **Data Organization**
+## 📂 **Data Organization**
 
 For smooth processing, maintain a two-tiered folder hierarchy:
 
@@ -78,18 +78,5 @@ In this representation, different symbols are used to represent folders and file
 A test dataset can be downloaded directly within this notebook or accessed via the following link:
 
 [**Test Dataset on Zenodo**](https://zenodo.org/records/8420011)
-
----
-
-#### 📤 **Uploading to Google Drive**
-
-To integrate with Google Drive:
-
-1. Start your analysis in an empty folder on Google Drive.
-2. Optionally, pre-create a "Results" folder within this directory for organized storage.
-3. Grant notebook access to your Google Drive when prompted.
-4. The notebook will save processed data directly to the specified folder in Google Drive.
-
-Remember always to be cautious about data privacy!
 
 ---
