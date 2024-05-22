@@ -14,16 +14,12 @@ Welcome to CellTracksColab, your comprehensive platform for analyzing cell migra
 </a>
 <p style="text-align: center;">Tutorial 1: Getting Started with CellTracksColab</p>
 </td>
-</tr>
-<tr>
 <td>
 <a href="https://www.youtube.com/watch?v=example2" target="_blank">
 <img src="https://img.youtube.com/vi/example2/0.jpg" alt="Tutorial 2" width="100%">
 </a>
 <p style="text-align: center;">Tutorial 2: Using CellTracksColab locally using Jupyter</p>
 </td>
-</tr>
-<tr>
 <td>
 <a href="https://www.youtube.com/watch?v=example3" target="_blank">
 <img src="https://img.youtube.com/vi/example3/0.jpg" alt="Tutorial 3" width="100%">
