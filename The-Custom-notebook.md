@@ -17,6 +17,9 @@ CellTracksColab Custom notebook has been tested with tracking outputs from:
   </tr>
 </table>
 
+<a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Custom.ipynb">
+        <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
+
 ### Notes for Specific Software:
  
 - **CellProfiler**: Compatible with TrackObjects. Visit [CellProfiler](https://cellprofiler.org/) for more details.
