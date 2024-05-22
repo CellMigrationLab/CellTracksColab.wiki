@@ -55,7 +55,7 @@ For a successful analysis using this notebook, ensure your data meets the follow
 
 ## 📂 **Data Mapping**
 
-In the notebook, you will be asked to map your data to the required columns. Your CSV file's naming and the sequence of columns aren't critical. You'll have the flexibility to map them during the analysis process in this notebook. Here are the column names for remapping purposes for these tracking outputs:
+In the notebook, you will be asked to map your data to the required columns. Your CSV file's naming and the sequence of columns aren't critical. You'll have the flexibility to map them during the analysis process in this notebook. Here are the column names for remapping the tracking outputs of the supported Software:
 
 | Software  | Track ID | X Coordinate  | Y Coordinate | Time Point | 
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
