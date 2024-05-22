@@ -88,9 +88,64 @@ Prepare for your analysis journey. Understand the data requirements, familiarize
 
 ---
 
+---
+
 ## ⭐️ **Acknowledgments**
 
 CellTracksColab is inspired by several key projects in cell tracking and analysis. We acknowledge the influential contributions of **[Traject3d](https://www.nature.com/articles/s41467-022-32958-x)**, **[CellPhe](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10070448/)**, **[CelltrackR](https://www.sciencedirect.com/science/article/pii/S2667119021000033)**, the **[MotilityLab website](https://www.motilitylab.net/)**, and **[Cellplato on Zenodo](https://zenodo.org/records/8096717)**. The innovative use of UMAP and HDBSCAN for analyzing tracking data, as featured in CellTracksColab, was first introduced in **[CellPlato](https://github.com/Michael-shannon/cellPLATO)**.
+
+---
+## 📦 **Resources**
+- **Test Dataset**: Start exploring with our test datasets in [CellTracksColab CSV format](https://zenodo.org/records/8420011), or [TrackMate CSV format](https://zenodo.org/records/8413510).
+- **Data Structure**: Organize with our two-tiered folder hierarchy. [Details here](https://github.com/CellMigrationLab/CellTracksColab/wiki/Prepare-the-Session-and-Load-Your-Data#3-navigating-to-your-dataset-on-google-drive).
+- **Data Requirements**: Note that **CellTracksColab** does not yet support track merging or splitting.
+
+---
+
+## 📚 **Documentation**
+Dive deeper. [Visit our comprehensive wiki](https://github.com/guijacquemet/CellTracksColab/wiki).
+
+---
+
+## ✍️ **Contributors**
+
+- [Estibaliz Gómez-de-Mariscal](https://esgomezm.github.io/)
+- [Hanna Grobe](https://www.abo.fi/en/contact/hanna-grobe/)
+- [Joanna W. Pylvänäinen](https://research.abo.fi/en/persons/joanna-pylv%C3%A4n%C3%A4inen)
+- [Laura Xénard](https://research.pasteur.fr/en/member/laura-xenard/)
+- [Ricardo Henriques](https://henriqueslab.github.io/)
+- [Jean-Yves Tinevez](https://research.pasteur.fr/en/member/jean-yves-tinevez/)
+- [Guillaume Jacquemet](https://cellmig.org/)
+
+---
+
+## 🤝 **Contribute**
+
+We welcome your insights and improvements! There are several ways you can contribute to the CellTracksColab project:
+
+### Issues
+If you encounter any bugs, have suggestions for improvements, or want to discuss new features, please raise an issue on our [GitHub Issues page](https://github.com/CellMigrationLab/CellTracksColab/issues).
+
+### New Analysis Notebooks
+We are excited to see new analysis notebooks built on the CellTracksColab platform. If you have developed a new notebook, please submit it via a pull request. All submitted notebooks should include a test dataset to showcase their functionality. Each notebook will be tested by a member of the team before being released.
+
+### Code of Conduct
+We expect all contributors to adhere to our simple code of conduct:
+
+- Be respectful and considerate of others.
+- Provide constructive feedback.
+- Collaborate openly and honestly.
+
+By participating in this project, you agree to abide by these guidelines.
+
+---
+
+Thank you for contributing to CellTracksColab! Your support and contributions help us improve and expand the platform for everyone in the community.
+
+---
+
+## **License**
+Licensed under the MIT License. [Details here](https://opensource.org/licenses/MIT).
 
 ---
 
@@ -102,6 +157,7 @@ If you use CellTracksColab in your research, please cite the following paper:
 Guillaume Jacquemet. (2023). CellTracksColab—A platform for compiling, analyzing, and exploring tracking data. *bioRxiv*. [https://doi.org/10.1101/2023.10.20.563252](https://doi.org/10.1101/2023.10.20.563252)
 
 [Download PDF](https://www.biorxiv.org/content/early/2023/10/26/2023.10.20.563252.full.pdf)
+
 
 ---
 
