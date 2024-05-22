@@ -1,34 +1,50 @@
-### **2. Filtering and Smoothing Tracks**
-Fine-tune your tracking data for a more precise analysis and interpretation:
+# Filtering and Smoothing Tracks
 
-- **Filtering**: Focus on tracks of specific lengths that align with your study.
-  - Adjust the `Min Length` and `Max Length` sliders to set desired track length boundaries.
-  - This step can help eliminate short tracks that may be noise or exceptionally long tracks that could be artifacts.
+## 1. Choosing your filters
 
-- **Smoothing**: Enhance the clarity of track trajectories.
-  - Adjust the `Smoothing` slider to refine the positional data of tracks.
-  - Especially beneficial for data with jitter or minor fluctuations.
-  - Uses a moving average technique to make the tracks more indicative of genuine trajectories.
-  - Be mindful: smoothing can be resource-intensive for large datasets.
+This section provides an interactive way to refine your tracking data. Here's what it's designed to achieve:
 
-**How to Use**:
-1. **Min Length**: Define the minimum track length.
-2. **Max Length**: Set the maximum track length.
-3. **Smoothing**: Control the track smoothing level.
-4. **Apply Filters**: Click this button to apply your chosen parameters.
+-**Filter Tracks**:
+   - Define a range for track lengths, mean speed, max speed, min speed, and total distance. This helps in filtering out tracks that might be artifacts or noise in your data.
+
+-**Smooth Tracks**:
+   - Apply a moving average technique to the positional data in your tracks. By adjusting the `Smoothing Neighbors` slider, you can control the degree of smoothing. The smoothing of tracks is performed using a moving average technique, which averages the position data over a specified number of neighboring points centered around each data point. This reduces jitter and minor positional fluctuations in the data. For points at the edges where a full window of neighbors isn't available, the original values are used to ensure no data is lost.
+
+### Parameters
+
+- **Track Duration Slider**: Adjust to filter out tracks shorter than the specified duration.
+- **Mean Speed Slider**: Adjust to filter out tracks with a mean speed less than the specified value.
+- **Max Speed Slider**: Adjust to filter out tracks with a speed exceeding the specified value.
+- **Min Speed Slider**: Adjust to filter out tracks with a speed below the specified value.
+- **Total Distance Slider**: Adjust to filter out tracks that have traveled less than the specified distance.
+- **Smoothing Neighbors Slider**: Set the number of neighboring points used for smoothing the tracks. Higher values result in smoother tracks by averaging over more points.
+
+### How to Use
+
+- Adjust the sliders to your desired filtering and smoothing criteria.
+- **Apply Filters**: After adjusting the sliders, click the "Apply Filters" button. This will process the data based on your settings and prepare it for downstream analyses.
+
+### Saving Parameters
+
+The filtering and smoothing parameters are saved in a CSV file in the results folder, allowing for reproducibility and easy reference for future analyses.
 
 > ![Screenshot of Filtering](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20filter.png)
 
-### **3. Choose Data for Further Analysis**
+## 2. Compare Raw vs. Filtered Tracks
+
 After refining your data, it's pivotal to decide which dataset will serve as the foundation for subsequent analysis:
 
 - **Visual Comparison**: Contrast raw and filtered tracks side-by-side to make an informed decision.
-  
+
 > ![Screenshot for Side by Side Comparison](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20compare%20tracks.png)
 
-- **Dataset Selection**:
-  - **Raw Data**: The unmodified initial dataset.
-  - **Smoothed and Filtered Data**: The refined dataset after filtering and smoothing.
-  - Make your choice based on visual assessment and research needs.
-  
+## 3. Choosing Data for Further Analysis
+
+This section allows you to select whether to use your filtered and smoothed dataset or the raw dataset for downstream analysis. **If you choose the filtered dataset, raw tracks will be discarded beyond this point. To recover them, you will need to reload your dataset.**
+
+### Instructions
+
+- **Data Selection**: Use the radio buttons to select either the raw data or the smoothed and filtered data for further analysis.
+- **Confirmation**: Click the "Select" button to confirm your choice.
+
 > ![Screenshot for Data Decision](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20data%20to%20use.png)
