@@ -142,7 +142,7 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
    **NOTE:** Jupyter will open in your browser. Please ignore it and go back to your Anaconda Prompt.
 
 6. **Copy Your Local Runtime Address**
-   - Copy the local runtime address from the console output in Anaconda Prompt.
+   - Copy the  local runtime link from the console output in Anaconda Prompt.
 
    ![Copy Runtime Address](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f127d3d1-ab9c-4917-a7ab-ef1a2e450233)
 
