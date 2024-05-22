@@ -11,6 +11,25 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
 ### 2. **Google Colab with Local Runtime**:
    - **Hybrid Solution**: This approach leverages Google Colab's user-friendly interface while running computations on your local resources. This mitigates data privacy concerns and reduces dependency on Google's cloud services.
 
+## 📹 **Video Tutorials**
+
+<table>
+<tr>
+<td>
+<a href="https://www.youtube.com/watch?v=example2" target="_blank">
+<img src="https://img.youtube.com/vi/example2/0.jpg" alt="Tutorial 2" width="100%">
+</a>
+<p style="text-align: center;">Tutorial: Using CellTracksColab Locally with Jupyter</p>
+</td>
+<td>
+<a href="https://www.youtube.com/watch?v=example3" target="_blank">
+<img src="https://img.youtube.com/vi/example3/0.jpg" alt="Tutorial 3" width="100%">
+</a>
+<p style="text-align: center;">Tutorial: Using CellTracksColab Locally with Google Colab</p>
+</td>
+</tr>
+</table>
+
 ## Getting Started
 
 ### 1. Download the CellTracksColab Folder from GitHub
