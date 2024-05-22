@@ -1,5 +1,9 @@
 # Exploring High-Dimensional Data with UMAP, t-SNE, and HDBSCAN
 
+| Notebook                 | Input data                              | Optional data  |
+|--------------------------|-----------------------------------------|----------------|
+| Dimensionality reduction | CellTracksColab dataframes              | Raw movies     |
+
 ## Introduction
 
 High-dimensional data exploration is key to uncovering complex patterns and structures in complex data. UMAP (Uniform Manifold Approximation and Projection) and t-SNE (t-distributed Stochastic Neighbor Embedding) are advanced techniques for dimensionality reduction, making such data more interpretable. HDBSCAN (Hierarchical Density-Based Spatial Clustering of Applications with Noise) complements these techniques by identifying dense clusters in the reduced-dimensional space.
