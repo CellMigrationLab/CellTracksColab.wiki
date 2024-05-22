@@ -1,4 +1,16 @@
-## Before You Start
+## Why running locally
+
+
+Google Colab, while user-friendly, has some limitations, especially concerning data upload, data privacy and reliance on Google's cloud services. To address these concerns, we offer the following options for running CellTracksColab locally. This can be achieved using Jupyter notebook or by using Google Colab with Local Runtime.
+
+1. **Jupyter Notebooks**: 
+   - **Full Privacy**: Running the platform locally using Jupyter Notebooks ensures complete data privacy as all computations are performed on your local machine.
+   - **Code Visibility**: Although Jupyter Notebooks do not natively support hiding code, we have encapsulated the visible code within external functions. This significantly improves the clarity of the user interface and reduces potential intimidation for non-programmers, making the platform more user-friendly for all.
+
+2. **Google Colab with Local Runtime**:
+   - **Hybrid Solution**: This approach leverages Google Colab's user-friendly interface while running computations on your local resources. This mitigates data privacy concerns and reduces dependency on Google's cloud services.
+
+Both solutions requires you to :
 
 ### 1. Download the CellTracksColab Folder from GitHub
 - Visit the [CellTracksColab GitHub page](https://github.com/CellMigrationLab/CellTracksColab).
