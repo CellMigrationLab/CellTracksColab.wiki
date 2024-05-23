@@ -4,7 +4,7 @@
 |--------------------------|-----------------------------------------|----------------|
 | Dimensionality reduction | CellTracksColab format                  | Raw movies     |
 
-\* Output of the TrackMate and Custom notebooks
+\* Output of the TrackMate and Custom notebooks, for more information see [here](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-CellTracksColab-format)
 
 ## Introduction
 
