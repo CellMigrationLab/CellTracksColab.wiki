@@ -102,6 +102,8 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
 
    ![Opened Notebook](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/99c3cf68-381d-4768-a02e-fafef7f7cc33)
 
+6. **When using the notebooks**
+
 **IMPORTANT:** The first section (Part 0) of all notebooks is dedicated to setting up the Google Colab session. Skip these when running the notebooks locally.
 
 ⚠️ **NOTE:** ⚠️  When run in jupyter lab some of the generated plots are being displayed in the log window which can be minimized at the bottom of you screen. To see the plots make sure to enlarge your log window. 
