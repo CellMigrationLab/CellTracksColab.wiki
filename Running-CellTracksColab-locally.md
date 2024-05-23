@@ -176,3 +176,7 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
     - Follow the instructions provided in the notebook for running analyses.
 
 **IMPORTANT:** The first section (Part 0) of all notebooks is dedicated to setting up the Google Colab session. Skip these when running the notebooks locally.
+
+**NOTE:** When running the notebooks this side panel might open, but can be ignored:
+
+![Widget Sidepanel](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/c945e61a-7c13-4605-ba02-2abc0114eb50)
