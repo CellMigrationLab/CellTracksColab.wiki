@@ -157,9 +157,9 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
 
       ![Widget Sidepanel](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/c945e61a-7c13-4605-ba02-2abc0114eb50)
 
-
 ## Troubleshooting with using Google Colab with Local Runtime:
-In order to use a local runtime, Google Colab connects with HTTP. Such traffic may not be enabled by default in some operating systems and browsers. To do so, an additional installation may be required: 
+
+To use a local runtime, Google Colab connects with HTTP. This traffic may not be enabled by default in some operating systems and browsers. To do so, an additional installation may be required: 
 1. **Install Jupyter HTTP Over WebSockets in the CellTracksColab Environment**
    - Activate the CellTracksColab Environment using the Anaconda Prompt or the terminal and install the `jupyter_http_over_ws` Python package.
      ```bash
@@ -174,10 +174,10 @@ In order to use a local runtime, Google Colab connects with HTTP. Such traffic m
      ```
 
 3. **Start Jupyter Notebook with Google Colab Access**
-   - Follow the same steps as in the previous session, but rather than starting Jupyter Lab alone, you need to enable the connection with Google Colab:
+   - Follow the same steps as in the section [using Google Colab with Local Runtime](./#running-the-celltrackscolab-notebook-in-google-colab-with-local-runtime), but rather than starting Jupyter Lab alone, you need to enable the connection with Google Colab:
      ```bash
      jupyter notebook --NotebookApp.allow_origin='https://colab.research.google.com' --port=8888 --NotebookApp.port_retries=0
      ```
      ![Console Output](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1730bea9-5dc5-4b43-96fd-b15cb960bce0)
    
-   - Now you can follow the steps 4-6 from the previous section.
+   - Now you can follow the steps 4-6 from the previous section [Running the CellTracksColab Notebook in Google Colab with Local Runtime](./#running-the-celltrackscolab-notebook-in-google-colab-with-local-runtime).
