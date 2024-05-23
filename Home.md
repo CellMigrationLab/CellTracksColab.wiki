@@ -156,7 +156,12 @@ These notebooks require your dataset to be in the CellTracksColab format.
 
 More to come
 
+##  Other Notebooks
 
+#### CellTracksColab - TrackMate - Plate:
+  - Handle TrackMate CSV files structured in a plate format, such as file names commonly produced by incubator microscopes like Incucytes.
+  - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_TrackMate_Plate.ipynb)
+    
 ---
 ## 📦 **Resources**
 - **Test Dataset**: Start exploring with our test datasets in [CellTracksColab CSV format](https://zenodo.org/records/8420011), or [TrackMate CSV format](https://zenodo.org/records/8413510).
