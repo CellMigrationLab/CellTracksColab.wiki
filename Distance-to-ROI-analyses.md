@@ -17,7 +17,7 @@ The "Distance to ROI" notebook in CellTracksColab analyzes movement tracks relat
 
 ## Requirements
 
-- **DataFrames from CellTrackColab**: Ensure spots and tracks DataFrames compiled by CellTrackColab are available.
+- **DataFrames from CellTracksColab**: Ensure spots and tracks DataFrames compiled by CellTracksColab are available.
 - **ROI Images in TIF Format**: Use mask or label images in TIF format with a pixel value of 0 for the background.
 - **Consistent Naming of ROI Images**: Follow a consistent naming convention like `File_name_ROI_name.tif`.
 - **ROI Image Files in One Folder**: For streamlined access and analysis, store all ROI image files in the same folder.
