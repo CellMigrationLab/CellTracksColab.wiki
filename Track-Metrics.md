@@ -47,18 +47,51 @@ These metrics can be computed in the TrackMate, Custom, or Viewer notebooks:
 
 ### Morphological Metrics
 
-In the notebook, additional morphological and intensity metrics such as the mean, median, standard deviation, minimum, and maximum values of spots parameters are computed for each track when available. 
+In the notebook, additional morphological and intensity metrics such as the mean, median, standard deviation, minimum, and maximum values of spots parameters are computed for each track when available. These metrics provide detailed insights into the shape, size, and intensity characteristics of the tracked objects.
 
 #### TrackMate Metrics
 These metrics are derived from the information provided by TrackMate in the spots table:
 - **Intensity Metrics**: Mean, median, min, max, total, and standard deviation of intensities in different channels.
+  - Examples: `MEAN_INTENSITY_CH1`, `MEDIAN_INTENSITY_CH1`, `MIN_INTENSITY_CH1`, `MAX_INTENSITY_CH1`, `TOTAL_INTENSITY_CH1`, `STD_INTENSITY_CH1`
 - **Shape Metrics**: Ellipse parameters, area, perimeter, circularity, solidity, and shape index.
+  - Examples: `ELLIPSE_X0`, `ELLIPSE_Y0`, `ELLIPSE_MAJOR`, `ELLIPSE_MINOR`, `ELLIPSE_THETA`, `ELLIPSE_ASPECTRATIO`, `AREA`, `PERIMETER`, `CIRCULARITY`, `SOLIDITY`, `SHAPE_INDEX`
+
+The following is a comprehensive list of potential metrics that can be computed:
+
+- `MEAN_INTENSITY_CH1`, `MEDIAN_INTENSITY_CH1`, `MIN_INTENSITY_CH1`, `MAX_INTENSITY_CH1`, `TOTAL_INTENSITY_CH1`, `STD_INTENSITY_CH1`, `CONTRAST_CH1`, `SNR_CH1`
+- `ELLIPSE_X0`, `ELLIPSE_Y0`, `ELLIPSE_MAJOR`, `ELLIPSE_MINOR`, `ELLIPSE_THETA`, `ELLIPSE_ASPECTRATIO`, `AREA`, `PERIMETER`, `CIRCULARITY`, `SOLIDITY`, `SHAPE_INDEX`
+- `MEAN_INTENSITY_CH2`, `MEDIAN_INTENSITY_CH2`, `MIN_INTENSITY_CH2`, `MAX_INTENSITY_CH2`, `TOTAL_INTENSITY_CH2`, `STD_INTENSITY_CH2`, `CONTRAST_CH2`, `SNR_CH2`
+- `MEAN_INTENSITY_CH3`, `MEDIAN_INTENSITY_CH3`, `MIN_INTENSITY_CH3`, `MAX_INTENSITY_CH3`, `TOTAL_INTENSITY_CH3`, `STD_INTENSITY_CH3`, `CONTRAST_CH3`, `SNR_CH3`
+- `MEAN_INTENSITY_CH4`, `MEDIAN_INTENSITY_CH4`, `MIN_INTENSITY_CH4`, `MAX_INTENSITY_CH4`, `TOTAL_INTENSITY_CH4`, `STD_INTENSITY_CH4`, `CONTRAST_CH4`, `SNR_CH4`
 
 #### ilastik Metrics
 These metrics are derived from the information provided by ilastik:
-- **Diameter**: Diameter metrics.
-- **Skeleton Metrics**: Number of holes, length of the skeleton, convexity, etc.
+- **Shape Metrics**: Diameter metrics Number of holes, length of the skeleton, convexity, etc.
+  - Examples: `Diameter_0`, `Euclidean_Diameter_0`, `Number_of_Holes_0`, `Center_of_the_Skeleton_0`, `Length_of_the_Skeleton_0`, `Convexity_0`
 - **Intensity Metrics**: Kurtosis, maximum, mean, minimum, skewness, and total intensity.
+  - Examples: `Kurtosis_of_Intensity_0`, `Maximum_intensity_0`, `Mean_Intensity_0`, `Minimum_intensity_0`, `Skewness_of_Intensity_0`, `Total_Intensity_0`
+
+The following is a comprehensive list of potential metrics that can be computed:
+
+- `Diameter_0`, `Euclidean_Diameter_0`, `Number_of_Holes_0`, `Center_of_the_Skeleton_0`, `Center_of_the_Skeleton_1`
+- `Length_of_the_Skeleton_0`, `Convexity_0`, `Number_of_Defects_0`, `Mean_Defect_Displacement_0`, `Mean_Defect_Area_0`, `Variance_of_Defect_Area_0`
+- `Convex_Hull_Center_0`, `Convex_Hull_Center_1`, `Object_Center_0`, `Object_Center_1`, `Object_Area_0`
+- `Kurtosis_of_Intensity_0`, `Maximum_intensity_0`, `Mean_Intensity_0`, `Minimum_intensity_0`
+- `Principal_components_of_the_object_0`, `Principal_components_of_the_object_1`, `Principal_components_of_the_object_2`, `Principal_components_of_the_object_3`
+- `Radii_of_the_object_0`, `Radii_of_the_object_1`, `Skewness_of_Intensity_0`, `Total_Intensity_0`, `Variance_of_Intensity_0`
+- `Bounding_Box_Maximum_0`, `Bounding_Box_Maximum_1`, `Bounding_Box_Minimum_0`, `Bounding_Box_Minimum_1`, `Size_in_pixels_0`
+
+#### Example of Metric Computations
+The notebooks compute the mean, median, standard deviation, minimum, and maximum for each of these metrics:
+
+- **Mean Intensity (Channel 1)**: `MEAN_INTENSITY_CH1`
+- **Median Intensity (Channel 1)**: `MEDIAN_INTENSITY_CH1`
+- **Min Intensity (Channel 1)**: `MIN_INTENSITY_CH1`
+- **Max Intensity (Channel 1)**: `MAX_INTENSITY_CH1`
+- **Total Intensity (Channel 1)**: `TOTAL_INTENSITY_CH1`
+- **Standard Deviation of Intensity (Channel 1)**: `STD_INTENSITY_CH1`
+
+By providing these detailed metrics, CellTracksColab offers comprehensive insights into the characteristics and behavior of tracked objects, supporting advanced analysis and interpretation of tracking data.
 
 ### Distance to ROI Metrics
 
