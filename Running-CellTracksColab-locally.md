@@ -1,5 +1,3 @@
-# Running CellTracksColab Locally
-
 Google Colab, while user-friendly, has some limitations, especially concerning data upload, data privacy, and reliance on Google's cloud services. To address these concerns, we offer the following options for running CellTracksColab locally. This can be achieved using Jupyter Notebook or by using Google Colab with Local Runtime.
 
 ## Options for Running CellTracksColab Locally
