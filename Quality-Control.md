@@ -40,6 +40,10 @@ This section provides tools for computing and visualizing similarities between d
 3. **Linkage Method**: Select the method for calculating distances between clusters.
 4. **Visualization**: Click on "Select the track parameters and visualize similarity" to display dendrograms.
 
+### Interpretation
+
+Hierarchical clustering in CellTracksColab visually suggests the presence of outliers and patterns within the data. However, relying solely on this technique might not provide the rigorous statistical analysis necessary for excluding repeats of field of view from the analysis. This approach helps users identify potential issues with specific fields of view or biological repeats, encouraging experimenters to consider their data differently to ensure accuracy. To assess the robustness of the analysis, users can vary the clustering and linkage methods to observe differences in the dendrograms produced. 
+
 #### Visualization of Similarity Metrics
 
 > ![Similarity between FOV and biological repeats](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/dendograms.png)
