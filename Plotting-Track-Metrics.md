@@ -6,7 +6,7 @@
 
 In this section, users can generate visual representations and statistical analyses of the computed track parameters. All generated data and graphs are automatically saved in the designated results folder. 
 
-> **Note**: The computed parameters are based on the units provided when tracking your data in TrackMate. If you're using the general notebook, the units are defined during the calibration step.
+> **Note**: The computed parameters are based on the units provided when tracking your data. If you're using the Custom notebook, the units can be defined during the calibration step.
 
 ---
 
