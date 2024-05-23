@@ -104,6 +104,16 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
 
 **IMPORTANT:** The first section (Part 0) of all notebooks is dedicated to setting up the Google Colab session. Skip these when running the notebooks locally.
 
+⚠️ **NOTE:** ⚠️  When run in jupyter lab some of the generated plots are being displayed in the log window which can be minimized at the bottom of you screen. To see the plots make sure to enlarge your log window. 
+   - In the bottom left corner find the minimized log window:
+
+   ![Minimized log window](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/4cc9eaf8-89f1-4567-b543-467ff162a928)
+   
+   - Drag the window open to see the plots being generated:
+ 
+   ![Opened log window](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/326a2637-b5f3-44f4-8bb2-e0ef37ed249b)
+
+
 ## Running the CellTracksColab Notebook in Google Colab with Local Runtime
 
 1. **Navigate to the CellTracksColab Folder**
