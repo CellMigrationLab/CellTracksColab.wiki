@@ -86,7 +86,7 @@ You will be asked to map your data to the required columns in the notebook. Your
 
 | Software  | Track ID | X Coordinate  | Y Coordinate | Time Point | 
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-| CellProfiler - TrackObjects      | TrackObjects_Label_xx * | AreaShape_Center_X | AreaShape_Center_Y | Metadata_FrameNumber |
+| CellProfiler - TrackObjects      | TrackObjects_Label_xx * | Location_Center_X | Location_Center_Y | Metadata_FrameNumber |
 | Fiji - Manual tracking | Track n° | X | Y | Slice n° |
 | Icy - spot tracking | TrackID | x | y | t |
 | ilastik - Tracking | trackId | Object_Center_0 | Object_Center_1 | frame |
