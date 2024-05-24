@@ -181,3 +181,5 @@ To use a local runtime, Google Colab connects with HTTP. This traffic may not be
      ![Console Output](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1730bea9-5dc5-4b43-96fd-b15cb960bce0)
    
    - Now you can follow the steps 4-6 from the previous section [Running the CellTracksColab Notebook in Google Colab with Local Runtime](./#running-the-celltrackscolab-notebook-in-google-colab-with-local-runtime).
+
+⚠️ If you are still unable to connect make sure that your add blocker and any other privacy-enhancing tools in your browser are disabled for Google Colab to allow the connection with your local computing system.
