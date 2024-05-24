@@ -50,7 +50,7 @@ These metrics can be computed in the TrackMate, Custom, or Viewer notebooks:
 In the notebook, additional morphological and intensity metrics such as the mean, median, standard deviation, minimum, and maximum values of spots parameters are computed for each track when available. These metrics provide detailed insights into the shape, size, and intensity characteristics of the tracked objects.
 
 #### TrackMate Metrics
-These metrics are derived from the information provided by TrackMate in the spots table:
+These metrics are derived from the information provided by [TrackMate](https://imagej.net/plugins/trackmate/analyzers/#spot-analyzers) in the spots table:
 - **Intensity Metrics**: Mean, median, min, max, total, and standard deviation of intensities in different channels.
   - Examples: `MEAN_INTENSITY_CH1`, `MEDIAN_INTENSITY_CH1`, `MIN_INTENSITY_CH1`, `MAX_INTENSITY_CH1`, `TOTAL_INTENSITY_CH1`, `STD_INTENSITY_CH1`
 - **Shape Metrics**: Ellipse parameters, area, perimeter, circularity, solidity, and shape index.
@@ -65,7 +65,7 @@ The following is a comprehensive list of potential metrics that can be computed:
 - `MEAN_INTENSITY_CH4`, `MEDIAN_INTENSITY_CH4`, `MIN_INTENSITY_CH4`, `MAX_INTENSITY_CH4`, `TOTAL_INTENSITY_CH4`, `STD_INTENSITY_CH4`, `CONTRAST_CH4`, `SNR_CH4`
 
 #### ilastik Metrics
-These metrics are derived from the information provided by ilastik:
+These metrics are derived from the information provided by [ilastik](https://www.ilastik.org/documentation/objects/objectfeatures.html#standard-object-features): 
 - **Shape Metrics**: Diameter metrics Number of holes, length of the skeleton, convexity, etc.
   - Examples: `Diameter_0`, `Euclidean_Diameter_0`, `Number_of_Holes_0`, `Center_of_the_Skeleton_0`, `Length_of_the_Skeleton_0`, `Convexity_0`
 - **Intensity Metrics**: Kurtosis, maximum, mean, minimum, skewness, and total intensity.
