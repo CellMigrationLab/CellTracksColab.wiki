@@ -7,10 +7,11 @@ Compiling the tracking data into CellTracksColab format removes all tracks that 
 ### a. **The `merged_tracks_df` DataFrame**
 
 - `TRACK_ID`: Unique identifier for each track (in each loaded file).
-- `File_name`: Source file name for the track data.
+- `File_name_raw`: Source file name for the track data.
 - `Condition`: Denotes the experimental condition.
 - `experiment_nb`: Represents the experiment or repeat number.
 - `Repeat`: A generated identifier for each condition's repeat.
+- `File_name`: Unique file identifier formed by combining `Condition` + `Repeat` + `File_name_raw`.
 - `Unique_ID`: The unique Track identifier formed by combining `File_name` and `TRACK_ID`.
 
 ### b. **The `merged_spots_df` DataFrame**
@@ -22,8 +23,5 @@ Compiling the tracking data into CellTracksColab format removes all tracks that 
 - `Condition`: Denotes the experimental condition.
 - `experiment_nb`: Represents the experiment or repeat number.
 - `Repeat`: A generated identifier for each condition's repeat.
+- `File_name`: Unique file identifier formed by combining `Condition` + `Repeat` + `File_name_raw`.
 - `Unique_ID`: A unique identifier formed by combining `File_name` and `TRACK_ID`.
-
-### c. **The `spots_df_to_use` DataFrame**
-
-This DataFrame is a derivative of `merged_spots_df` and serves as the primary data source for computing track metrics in the notebook. It is generated after the filtering and smoothing stages.
