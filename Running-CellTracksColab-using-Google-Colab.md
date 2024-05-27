@@ -11,8 +11,8 @@ If you are unfamiliar with Google Colab, you can watch the following tutorials t
       <p style="text-align: center;"><a href="https://www.youtube.com/watch?v=Ii6gs9zADEA" target="_blank">Colab 101: Your Ultimate Beginner's Guide!</a></p>
     </td>
     <td>
-      <a href="https://www.youtube.com/watch?v=example" target="_blank">
-        <img src="https://img.youtube.com/vi/example/0.jpg" alt="Using CellTracksColab with Google Colab" width="100%">
+      <a href="https://youtu.be/BzE_YPkgzSM" target="_blank">
+        <img src="https://img.youtube.com/vi/BzE_YPkgzSM/0.jpg" alt="Video Thumbnail">
       </a>
       <p style="text-align: center;"><a href="https://www.youtube.com/watch?v=example" target="_blank">Using CellTracksColab with Google Colab</a></p>
     </td>
