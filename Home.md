@@ -9,10 +9,10 @@ Welcome to CellTracksColab, your comprehensive platform for analyzing cell migra
 <table>
 <tr>
 <td>
-<a href="https://www.youtube.com/watch?v=example1" target="_blank">
-<img src="https://img.youtube.com/vi/example1/0.jpg" alt="Tutorial 1" width="100%">
+<a href="https://youtu.be/BzE_YPkgzSM" target="_blank">
+<img src="https://img.youtube.com/vi/BzE_YPkgzSM/0.jpg" alt="Video Thumbnail">
 </a>
-<p style="text-align: center;">Tutorial 1: Getting Started with CellTracksColab</p>
+<p style="text-align: center;">Tutorial 1: Getting Started with CellTracksColab using Google Colab</p>
 </td>
 <td>
 <a href="https://www.youtube.com/watch?v=example2" target="_blank">
