@@ -10,13 +10,13 @@ Welcome to CellTracksColab, your comprehensive platform for analyzing cell migra
 <tr>
 <td>
 <a href="https://youtu.be/BzE_YPkgzSM" target="_blank">
-<img src="https://img.youtube.com/vi/BzE_YPkgzSM/0.jpg" alt="Video Thumbnail">
+<img src="https://img.youtube.com/vi/BzE_YPkgzSM/0.jpg" alt="CellTracksColab in Goolgle drive">
 </a>
 <p style="text-align: center;">Tutorial 1: Getting Started with CellTracksColab using Google Colab</p>
 </td>
 <td>
 <a href="https://youtu.be/9vU8vjgTKqI" target="_blank">
-<img src="https://youtu.be/9vU8vjgTKqI/0.jpg" alt="Tutorial 2" width="100%">
+<img src="https://img.youtube.com/vi/9vU8vjgTKqI/0.jpg" alt="CellTracksColab in Jupyter lab">
 </a>
 <p style="text-align: center;">Tutorial 2: Using CellTracksColab locally using Jupyter</p>
 </td>
