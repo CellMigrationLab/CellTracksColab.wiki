@@ -21,8 +21,8 @@ Welcome to CellTracksColab, your comprehensive platform for analyzing cell migra
 <p style="text-align: center;">Tutorial 2: Using CellTracksColab locally using Jupyter</p>
 </td>
 <td>
-<a href="https://www.youtube.com/watch?v=example3" target="_blank">
-<img src="https://img.youtube.com/vi/example3/0.jpg" alt="Tutorial 3" width="100%">
+<a href="https://youtu.be/xZyVT2w15_c" target="_blank">
+<img src="https://img.youtube.com/vi/xZyVT2w15_c/0.jpg" alt="CellTracksColab in locally with Google Colab">
 </a>
 <p style="text-align: center;">Tutorial 3: Using CellTracksColab locally using Google Colab</p>
 </td>
