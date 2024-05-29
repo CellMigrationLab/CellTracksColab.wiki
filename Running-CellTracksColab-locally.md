@@ -15,8 +15,8 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
 <table>
 <tr>
 <td>
-<a href="https://www.youtube.com/watch?v=example2" target="_blank">
-<img src="https://img.youtube.com/vi/example2/0.jpg" alt="Tutorial 2" width="100%">
+<a href="https://youtu.be/9vU8vjgTKqI" target="_blank">
+<img src="https://img.youtube.com/vi/9vU8vjgTKqI/0.jpg" alt="CellTracksColab in Jupyter lab">
 </a>
 <p style="text-align: center;">Tutorial: Using CellTracksColab locally with Jupyter</p>
 </td>
