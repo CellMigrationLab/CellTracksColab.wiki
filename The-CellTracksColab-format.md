@@ -19,7 +19,7 @@ Compiling the tracking data into CellTracksColab format removes all tracks that 
 - `POSITION_X`, `POSITION_Y`, `POSITION_Z`: Spatial coordinates of the tracked object.
 - `POSITION_T`: The time or frame of the spot capture.
 - `TRACK_ID`: Links the spot to its parent track (in each loaded file).
-- `File_name`: Source file name for the spot data.
+- `File_name_raw`: Source file name for the spot data.
 - `Condition`: Denotes the experimental condition.
 - `experiment_nb`: Represents the experiment or repeat number.
 - `Repeat`: A generated identifier for each condition's repeat.
