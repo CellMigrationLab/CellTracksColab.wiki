@@ -24,6 +24,25 @@ These metrics can be computed in the TrackMate, Custom, or Viewer notebooks:
 - **Total Turning Angle**: Indicates the cumulative amount of turning along the path, with higher values indicating more turning.
 - **Spatial Coverage**: Represents the area (2D) or volume (3D) covered by the object's movement.
 
+#### Forward Movement Index (FMI) and image coordinates
+
+The Forward Movement Index (FMI) reports the fraction of total path length that occurs in each cardinal direction:
+
+- **FMI_x_plus**: Fraction of total movement in the positive x-direction.
+- **FMI_x_minus**: Fraction of total movement in the negative x-direction.
+- **FMI_y_plus**: Fraction of total movement in the positive y-direction.
+- **FMI_y_minus**: Fraction of total movement in the negative y-direction.
+
+#### Image coordinate system
+
+CellTracksColab uses the conventional image coordinate system where:
+
+- **(0, 0)** is the **top-left** corner of the image.
+- **x** increases to the **right**.
+- **y** increases **downward**.
+
+Because y increases downward, a cell moving from the **bottom → top** of the movie has a **negative** y-displacement (**dy < 0**). This is why such upward motion appears as a higher **FMI_y_minus** value.
+
 ### Metrics Computed Using Rolling Windows
 
 The rolling window approach is particularly useful when comparing tracks of different lengths, especially when the metric is not normalized over time, such as the total distance traveled. By using rolling averages, you ensure that the comparisons account for variations in track length and provide a more consistent basis for analysis.
