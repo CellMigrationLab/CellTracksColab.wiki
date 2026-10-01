@@ -18,9 +18,9 @@ In this section, users can generate visual representations and statistical analy
 
 ## **Examples**
 
-> ![Example](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Directionality_Plot.png)
+> ![Example](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Directionality_Plot.png)
 
-> ![Example 2](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Mean_speed_Plot.png)
+> ![Example 2](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Mean_speed_Plot.png)
 
 ---
 
@@ -91,7 +91,7 @@ The resampling process involves the following steps:
 - **Reproducibility**: A `random_seed` parameter ensures reproducibility.
 - **Maintaining Data Integrity**: Care is taken to ensure that the downsampling process does not significantly alter the inherent properties of the dataset.
 
-> ![Screenshot of before after Resampling](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/before%20after%20Resampling.png)
+> ![Screenshot of before after Resampling](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/before%20after%20Resampling.png)
 
 ### **How to Evaluate Resampling?**
 
@@ -99,7 +99,7 @@ To evaluate the impact of resampling, the following steps are undertaken:
 - **Kolmogorov-Smirnov Test**: This statistical test compares the distribution of each numerical column in the original and resampled datasets to assess if there is a significant change. The Kolmogorov-Smirnov p-values are saved as a CSV file in the `Balanced_dataset` directory within your `Results_Folder` for further analysis or record-keeping.
 - **Visualization**: Heatmaps are generated to represent the Kolmogorov-Smirnov p-values visually, providing an easy way to identify significant differences in distributions. These heatmaps are saved in a PDF file in the `Balanced_dataset` directory within your `Results_Folder`.
 
-> ![Screenshot of Kolmogorov-Smirnov Test heatmaps](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Kolmogorov-Smirnov%20Test%20heatmaps.png)
+> ![Screenshot of Kolmogorov-Smirnov Test heatmaps](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Kolmogorov-Smirnov%20Test%20heatmaps.png)
 
 ### **Saved Results**
 

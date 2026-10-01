@@ -13,7 +13,7 @@ The TrackMate notebook supports both TrackMate **XML files** and **CSV files**:
   <li><strong>XML Files</strong>: Convenient for directly reading the tracked information, but they are large and may be cumbersome to upload in Google Colab.</li>
   <li><strong>CSV Files</strong>: Smaller and easier to upload.</li>
 </ul>
-<a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_TrackMate.ipynb">
+<a href="https://colab.research.google.com/github/CellMigrationLab/CellTracksColab/blob/main/notebooks/CellTracksColab_TrackMate/CellTracksColab_TrackMate.ipynb">
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
 </a>
 </td>
@@ -24,9 +24,9 @@ The TrackMate notebook supports both TrackMate **XML files** and **CSV files**:
 
 * 🎇 [Track Visualization](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Visualization)
 * 🔍[Track Filtering](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-filtering)
-* 📈 [Track Metrics](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics)
-* ✅ [Quality Control](https://github.com/guijacquemet/CellTracksColab/wiki/Quality-Control)
-* 📉 [Plotting Track Metrics](https://github.com/guijacquemet/CellTracksColab/wiki/Plotting-Track-Metrics)
+* 📈 [Track Metrics](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Metrics)
+* ✅ [Quality Control](https://github.com/CellMigrationLab/CellTracksColab/wiki/Quality-Control)
+* 📉 [Plotting Track Metrics](https://github.com/CellMigrationLab/CellTracksColab/wiki/Plotting-Track-Metrics)
 
 
 ## 📄 **Data Requirements**

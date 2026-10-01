@@ -5,7 +5,7 @@ Visualizing raw tracks is the first critical step, ensuring that your data is lo
 - The platform visualizes tracks for each loaded field of view.
 - Use the dropdown menu to select and inspect individual files dynamically.
   
-> ![Screenshot of Track Visualization](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20tracks.png)
+> ![Screenshot of Track Visualization](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Screenshot%20tracks.png)
 
 - Process all fields of view, which will generate a pdf of each file in the Tracks folder in your results folder.
 

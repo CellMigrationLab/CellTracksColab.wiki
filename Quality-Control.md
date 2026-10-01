@@ -12,7 +12,7 @@ Ensuring a balanced dataset is crucial in cell tracking and similar biological a
 
 > **Note**: If your data is imbalanced, consider balancing it when plotting your track metrics to prevent skewing your results.
 
-> ![Dataset Balance Evaluation](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Balancing.png)
+> ![Dataset Balance Evaluation](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Balancing.png)
 
 
 
@@ -46,7 +46,7 @@ Hierarchical clustering in CellTracksColab visually suggests the presence of out
 
 #### Visualization of Similarity Metrics
 
-> ![Similarity between FOV and biological repeats](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/dendograms.png)
+> ![Similarity between FOV and biological repeats](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/dendograms.png)
 
 
 ### Where Results are Saved

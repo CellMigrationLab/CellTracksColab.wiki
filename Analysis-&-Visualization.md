@@ -7,7 +7,7 @@ CellTracksColab offers advanced capabilities to refine and enhance the quality o
 - **Track Filtering**: Remove short-lived or irrelevant tracks to focus on significant object movements.
 - **Track Smoothing**: Address jitteriness in object tracks using moving average. It is beneficial when the main interest is discerning an object's overall movement direction rather than momentary shifts.
 
-For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
+For more details, visit [here](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Metrics).
 
 ## 📈 Track Metrics
 
@@ -18,7 +18,7 @@ CellTracksColab computes multiple useful track metrics :
 - **Total Turning Angle**: Captures the cumulative angular change as the object moves, providing insights into its overall path deviations.
 - **Spatial Coverage**: Represents the area or volume covered by an object's movement in 2D or 3D space, respectively.
 
-For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
+For more details, visit [here](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Metrics).
 
 ## 📉 Plotting Track Metrics
 
@@ -29,7 +29,7 @@ Visualization tools in CellTracksColab facilitate the interpretation of tracking
 - Distinct color-coding for biological repeat aids clarity.
 - Statistical insights, such as Cohen's d-value and randomization p-values, are provided, allowing researchers to discern significant patterns in their data.
 
-For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
+For more details, visit [here](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Metrics).
 
 
 ## ✅ Quality Control
@@ -39,7 +39,7 @@ Quality control ensures the tracking data is consistent, reliable, and outliers-
 - **Hierarchical Clustering**: Used to determine the similarity among different fields of view, experimental conditions, and repeats.
 - **Dendrograms**: Visual representations showcasing the hierarchical relationship between data points.
 
-For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
+For more details, visit [here](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Metrics).
 
 ## 🔍 Explore your high-dimensional data
 
@@ -51,5 +51,5 @@ High-dimensional tracking data can be overwhelming, but CellTracksColab offers t
 - **Exemplar Tracks**: HDBSCAN can pinpoint representative tracks for each cluster, bridging the gap between abstract data points and tangible examples.
 - **Fingerprinting**: This feature captures the distribution of clusters across different experimental conditions, providing a holistic and unbiased snapshot of the data.
 
-For more details, visit [here](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics).
+For more details, visit [here](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Metrics).
 

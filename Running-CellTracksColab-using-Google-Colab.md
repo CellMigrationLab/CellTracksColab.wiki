@@ -14,7 +14,7 @@ If you are unfamiliar with Google Colab, you can watch the following tutorials t
       <a href="https://youtu.be/BzE_YPkgzSM" target="_blank">
         <img src="https://img.youtube.com/vi/BzE_YPkgzSM/0.jpg" alt="Video Thumbnail">
       </a>
-      <p style="text-align: center;"><a href="https://www.youtube.com/watch?v=example" target="_blank">Using CellTracksColab with Google Colab</a></p>
+      <p style="text-align: center;"><a href="https://youtu.be/BzE_YPkgzSM" target="_blank">Using CellTracksColab with Google Colab</a></p>
     </td>
   </tr>
 </table>
@@ -28,7 +28,7 @@ If you are unfamiliar with Google Colab, you can watch the following tutorials t
 
 ## **Open the Notebook You Want to Use**
 
-You can access the notebooks directly from [here](https://github.com/CellMigrationLab/CellTracksColab/wiki).
+You can access the notebooks directly from [here](https://github.com/CellMigrationLab/CellTracksColab/wiki) or from the [README](https://github.com/CellMigrationLab/CellTracksColab#quick-start).
 
 **Open the Notebook**: Click on the open in colab button.
 
@@ -50,9 +50,9 @@ Once you have opened the notebook you want to use, follow the instructions and r
 ### **1. Installation and Setup**
 - Set up the necessary dependencies and libraries.
 - Install the required packages.
-- When running the notebook locally, this step can be skipped.
+- This is done by the **Load key dependencies** cell (section 1.1): in Colab it downloads CellTracksColab into the session and connects your Google Drive. When the same notebook runs on your computer, this cell detects it and skips the Colab-only steps automatically.
 
-![Installation and Setup](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20install.png)
+![Installation and Setup](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Screenshot%20install.png)
 
 ---
 
@@ -60,7 +60,7 @@ Once you have opened the notebook you want to use, follow the instructions and r
 - Ensure your data is available on Google Drive.
 - Authenticate and authorize the notebook to access your Google Drive.
 
-![Google Drive Connection](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20Google%20Drive.png)
+![Google Drive Connection](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Screenshot%20Google%20Drive.png)
 
 - Click on the Files tab on the left sidebar in Google Colab to see if you have successfully connected to your Google Drive. You should see your Google Drive folder in the left menu.
 
@@ -93,8 +93,8 @@ Once you have opened the notebook you want to use, follow the instructions and r
 
 4. **Adhere to Data Organization**:
    - Please make sure your data is organized as required. The data requirements might vary depending on which notebook you're working with.
-     - For the General notebook: [Data Organization & Requirements](https://github.com/guijacquemet/CellTracksColab/wiki/The-General-notebook)
-     - For the TrackMate notebook: [Data Organization & Requirements](https://github.com/guijacquemet/CellTracksColab/wiki/The-TrackMate-notebook)
+     - For the Custom notebook: [Data Organization & Requirements](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-Custom-notebook)
+     - For the TrackMate notebook: [Data Organization & Requirements](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-TrackMate-notebook)
 
 5. **Using the Test Dataset (Optional)**:
    - To explore using the provided test dataset, tick the `Use_test_dataset` box.
@@ -104,7 +104,7 @@ Once you have opened the notebook you want to use, follow the instructions and r
    - Choose a directory on your Google Drive for storing analysis results.
    - Adjust the `Results_Folder` parameter to match your chosen path.
 
-![Step 3 Screenshot](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20load%20your%20data.png)
+![Step 3 Screenshot](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Screenshot%20load%20your%20data.png)
 
 ---
 

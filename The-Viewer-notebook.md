@@ -2,7 +2,7 @@
 
 The Viewer Notebook is designed to provide an easy way to visualize and share tracking data formatted into the CellTracksColab format. This notebook is particularly useful for sharing data with colleagues and for publications.
 
-<a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Viewer.ipynb">
+<a href="https://colab.research.google.com/github/CellMigrationLab/CellTracksColab/blob/main/notebooks/CellTracksColab_Viewer/CellTracksColab_Viewer.ipynb">
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
 </a>
 
@@ -14,9 +14,9 @@ To use the Viewer Notebook, your data must be formatted in the CellTracksColab f
 
 * 🎇 [Track Visualization](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Visualization)
 * 🔍[Track Filtering](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-filtering)
-* 📈 [Track Metrics](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics)
-* ✅ [Quality Control](https://github.com/guijacquemet/CellTracksColab/wiki/Quality-Control)
-* 📉 [Plotting Track Metrics](https://github.com/guijacquemet/CellTracksColab/wiki/Plotting-Track-Metrics)
+* 📈 [Track Metrics](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Metrics)
+* ✅ [Quality Control](https://github.com/CellMigrationLab/CellTracksColab/wiki/Quality-Control)
+* 📉 [Plotting Track Metrics](https://github.com/CellMigrationLab/CellTracksColab/wiki/Plotting-Track-Metrics)
 
 ## Compiling Your Data
 
@@ -35,6 +35,6 @@ Once your data is in the correct format, you can load it into the Viewer Noteboo
 
 To get started, simply open the Viewer Notebook using the link below:
 
-<a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Viewer.ipynb">
+<a href="https://colab.research.google.com/github/CellMigrationLab/CellTracksColab/blob/main/notebooks/CellTracksColab_Viewer/CellTracksColab_Viewer.ipynb">
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
 </a>

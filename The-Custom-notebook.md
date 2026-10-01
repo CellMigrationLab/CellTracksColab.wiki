@@ -17,7 +17,7 @@ CellTracksColab Custom notebook has been tested with tracking outputs from:
   </tr>
 </table>
 
-<a href="https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Custom.ipynb">
+<a href="https://colab.research.google.com/github/CellMigrationLab/CellTracksColab/blob/main/notebooks/CellTracksColab_Custom/CellTracksColab_Custom.ipynb">
         <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
 
 ### Notes for Specific Software:
@@ -60,9 +60,9 @@ For a successful analysis using this notebook, ensure your data meets the follow
 
 * 🎇 [Track Visualization](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Visualization)
 * 🔍[Track Filtering](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-filtering)
-* 📈 [Track Metrics](https://github.com/guijacquemet/CellTracksColab/wiki/Track-Metrics)
-* ✅ [Quality Control](https://github.com/guijacquemet/CellTracksColab/wiki/Quality-Control)
-* 📉 [Plotting Track Metrics](https://github.com/guijacquemet/CellTracksColab/wiki/Plotting-Track-Metrics)
+* 📈 [Track Metrics](https://github.com/CellMigrationLab/CellTracksColab/wiki/Track-Metrics)
+* ✅ [Quality Control](https://github.com/CellMigrationLab/CellTracksColab/wiki/Quality-Control)
+* 📉 [Plotting Track Metrics](https://github.com/CellMigrationLab/CellTracksColab/wiki/Plotting-Track-Metrics)
 
 ## 📂 **Data Organization**
 

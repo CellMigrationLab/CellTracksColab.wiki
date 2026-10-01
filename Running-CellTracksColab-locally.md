@@ -1,14 +1,18 @@
-Google Colab, while user-friendly, has some limitations, especially concerning data upload, data privacy, and reliance on Google's cloud services. To address these concerns, we offer the following options for running CellTracksColab locally: Jupyter Notebooks or using the Google Colab API with a local runtime.
+Google Colab, while user-friendly, has some limitations, especially concerning data upload, data privacy, and reliance on Google's cloud services. CellTracksColab can therefore also run entirely on your own computer. The notebooks are the same ones used in Colab: they detect automatically whether they run in Colab or locally.
 
 ## Options for Running CellTracksColab Locally
 
-### 1. **Jupyter Notebooks**: 
-   - **Full Privacy**: Running the platform locally using Jupyter Notebooks ensures complete data privacy, as the data, code and analysis are kept on your local machine.
-   - **Offline analysis**: After installing CellTracksColab, this option allows for local analysis without requiring internet connection.
-   - **Code Visibility**: Although Jupyter Notebooks do not natively support hiding code, we have encapsulated the visible code within external functions. This significantly improves the clarity of the user interface and reduces potential intimidation for non-programmers, making the platform more user-friendly for all.
+### 1. **Desktop app (recommended)**
+   - **No setup**: A one-click installer for Windows, macOS and Linux that bundles Python, JupyterLab and all dependencies (built with [LabConstrictor](https://github.com/CellMigrationLab/LabConstrictor)).
+   - **Full privacy and offline analysis**: Data, code and analysis stay on your computer.
+   - **Built-in updates**: The Welcome notebook lists all notebooks and checks for updates.
 
-### 2. **Google Colab with Local Runtime**:
-   - **Hybrid Solution**: This approach leverages Google Colab's user-friendly interface while running computations on your local resources. This mitigates data privacy concerns and reduces dependency on Google's cloud services and data sharing.
+### 2. **Your own conda environment**
+   - **Full control**: For users who prefer to manage Python themselves or want to develop new analyses.
+   - **Full privacy and offline analysis**: As with the desktop app, everything stays on your computer.
+
+### 3. **Google Colab with Local Runtime**:
+   - **Hybrid Solution**: Uses Google Colab's interface while running computations on your local resources (using the conda environment from option 2). This mitigates data privacy concerns and reduces dependency on Google's cloud services.
 
 ## 📹 **Video Tutorials**
 
@@ -29,57 +33,68 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
 </tr>
 </table>
 
-## Getting Started
+> ℹ️ These tutorials were recorded with an earlier version of CellTracksColab. The workflow is the same, but use the commands on this page.
 
-### 1. Download the CellTracksColab Folder from GitHub
+## Option 1: Desktop app
+
+1. **Install** CellTracksColab by following the [installation guide](https://github.com/CellMigrationLab/CellTracksColab/blob/main/.tools/docs/download_executable.md) for your operating system. All installers are also on the [Releases page](https://github.com/CellMigrationLab/CellTracksColab/releases).
+2. **Launch** CellTracksColab from the Start Menu (Windows), the Applications folder (macOS) or your applications menu (Linux). A terminal window opens: keep it open while you work. JupyterLab then opens in your browser with the **Welcome** notebook.
+3. **Open a notebook** by clicking **Open the Notebook** next to the analysis you want in the Welcome dashboard.
+4. **Run the notebook** cell by cell. Code cells may be hidden; see [how to run notebooks in the desktop app](https://github.com/CellMigrationLab/CellTracksColab/blob/main/.tools/docs/code_hiding.md).
+
+More information: [Using the notebooks after installation](https://github.com/CellMigrationLab/CellTracksColab/blob/main/.tools/docs/notebook_usage.md) · [Desktop app troubleshooting](https://github.com/CellMigrationLab/CellTracksColab/blob/main/.tools/docs/troubleshooting.md).
+
+## Option 2: Your own conda environment
+
+### 1. Download CellTracksColab from GitHub
 - Visit the [CellTracksColab GitHub repository](https://github.com/CellMigrationLab/CellTracksColab).
-- Click on the green "Code" button and select "Download ZIP".
-- Extract the downloaded ZIP file to a location on your computer.
+- Click on the green "Code" button and select "Download ZIP", then extract the ZIP file to a location on your computer.
+- Or, if you use git:
+  ```bash
+  git clone https://github.com/CellMigrationLab/CellTracksColab.git
+  ```
 
-### 2. Install Anaconda
-- Anaconda is a distribution of Python and R for scientific computing and data science.
-- [Download Anaconda](https://www.anaconda.com/products/distribution#download-section) for your operating system.
-- Follow the [installation instructions](https://docs.anaconda.com/anaconda/install/) for your operating system.
+### 2. Install conda
+- We recommend [Miniforge](https://conda-forge.org/download/), a minimal conda installer that uses the conda-forge channel. [Anaconda](https://www.anaconda.com/download) or Miniconda also work.
+- Follow the installation instructions for your operating system.
 
-### 3. Install CellTracksColab
+### 3. Create the CellTracksColab environment
 
-1. **Open Anaconda Prompt**
-   - Open the Anaconda Prompt from your start menu (Windows) or applications folder (macOS/Linux).
+1. **Open a terminal**
+   - On Windows, open the **Miniforge Prompt** (or **Anaconda Prompt**) from the Start Menu. On macOS/Linux, open a terminal.
 
-2. **Navigate to the CellTracksColab Folder**
-   - Use the `cd` command to change the directory to the location of the CellTracksColab folder you downloaded from GitHub. For example:
+2. **Navigate to the CellTracksColab folder**
+   - Use the `cd` command to go to the folder you downloaded (the one that contains `environment.yaml`). For example:
      ```bash
      cd C:\Path\To\CellTracksColab
      ```
-   - Replace `C:\Path\To\CellTracksColab` with the actual path to the folder on your computer.
 
-3. **Install CellTracksColab**
-   - Run the following command to create the environment from the `environment.yml` file:
+3. **Create and activate the environment**
+   - This creates an environment called `celltrackscolab` with Python 3.12 and JupyterLab:
      ```bash
-     conda env create -f environment.yml
-     ```
-   - During the installation the terminal may ask you to install a list of packages. Write ```y``` (for yes) and click on Enter. Once this process is finished, you will have a new conda environment called “celltrackscolab” with all the required dependencies.
-
-4. **Additional Information**
-   - For information on how to install an environment through the Anaconda GUI, check the [Anaconda tutorial here](https://docs.anaconda.com/free/navigator/tutorials/manage-environments/#:~:text=At%20the%20bottom%20of%20the%20environments%20list%2C%20select%20Import.,or%20use%20the%20existing%20name).
-
-## Running CellTracksColab Notebooks in **Jupyter Lab**
-
-1. **Navigate to the CellTracksColab Folder**
-   - Open Anaconda Prompt and navigate to your CellTracksColab folder using the `cd` command. For example:
-     ```bash
-     cd C:/Users/YourUsername/Path/To/CellTracksColab
-     ```
-   - Replace `C:/Users/YourUsername/Path/To/CellTracksColab` with the actual path to the folder on your computer.
-
-2. **Activate the CellTracksColab Environment**
-   - Activate the environment by running the following command:
-     ```bash
+     conda env create -f environment.yaml
      conda activate celltrackscolab
      ```
 
-3. **Start Jupyter Lab**
-   - Start Jupyter Lab by typing:
+4. **Install the CellTracksColab dependencies and code**
+   - Install the Python packages used by the notebooks and the `celltracks` package itself (stored in `src/celltracks/`):
+     ```bash
+     pip install -r requirements.txt
+     pip install -e .
+     ```
+   - If you have an NVIDIA GPU, you can use `pip install -r requirements_gpu.txt` instead of `requirements.txt`.
+
+You only need to do this once. To **update** CellTracksColab later, download the latest version (or run `git pull`), activate the environment and run the two `pip install` commands again.
+
+## Running CellTracksColab Notebooks in **Jupyter Lab**
+
+1. **Navigate to the CellTracksColab folder and activate the environment**
+     ```bash
+     cd C:/Users/YourUsername/Path/To/CellTracksColab
+     conda activate celltrackscolab
+     ```
+
+2. **Start Jupyter Lab**
      ```bash
      jupyter lab
      ```
@@ -91,8 +106,8 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
 
    <img src="https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f127d3d1-ab9c-4917-a7ab-ef1a2e450233" alt="Copy Runtime Address" width="80%">
 
-4. **Open the Notebook You Want to Run**
-   - Int he web browser, navigate to the notebook you want to run and open it by double-clicking it. The interface should look similar to the image below:
+3. **Open the Notebook You Want to Run**
+   - In the web browser, navigate to the notebook you want to run and open it by double-clicking it. The interface should look similar to the image below:
      
     <img src="https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/22560905-8448-4a3d-88e0-4934b2a90e77" alt="Notebook Interface" width="80%">
 
@@ -100,9 +115,12 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
 
     <img src="https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/99c3cf68-381d-4768-a02e-fafef7f7cc33" alt="Opened Notebook" width="80%">
 
-5. **IMPORTANT notes when using the notebooks**
+   - The notebooks are in the `notebooks` folder, one folder per notebook (for example `notebooks/CellTracksColab_TrackMate/CellTracksColab_TrackMate.ipynb`).
 
-  - ⚠️  The first section (Part 0) of all notebooks is dedicated to setting up the Google Colab session. **Skip these when running the notebooks locally**.
+4. **IMPORTANT notes when using the notebooks**
+
+  - The **Load key dependencies** cell (section 1.1) detects that it is running locally and skips the Colab-only installation and Google Drive steps, so you can run all cells in order.
+  - Enter the paths of folders on your computer in the text boxes (on Windows and Linux you can also pick them with the folder selector).
 
   - ⚠️ **NOTE:** ⚠️  In Jupyter Lab some of the generated plots may be displayed in the log window, which is minimized at the bottom of your screen. To see the plots enlarge your log window:
 
@@ -113,32 +131,25 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
 
 ## Running the CellTracksColab Notebook in Google Colab with Local Runtime
 
-1. **Navigate to the CellTracksColab Folder**
-   - Open Anaconda Prompt and navigate to your CellTracksColab folder using the `cd` command. For example:
+1. **Navigate to the CellTracksColab folder and activate the environment** (created in [Option 2](#option-2-your-own-conda-environment))
      ```bash
      cd C:/Users/YourUsername/Path/To/CellTracksColab
-     ```
-   - Replace `C:/Users/YourUsername/Path/To/CellTracksColab` with the actual path to the folder on your computer.
-
-2. **Activate the Environment**
-   - Activate the environment by running the following command:
-     ```bash
      conda activate celltrackscolab
      ```
-3. **Start Jupyter Lab and copy the Local Runtime Address**
-   - Start Jupyter Lab.
+
+2. **Start Jupyter Lab allowing connections from Google Colab and copy the Local Runtime Address**
      ```bash
-     jupyter lab
+     jupyter lab --no-browser --ServerApp.allow_origin='https://colab.research.google.com' --port=8888 --ServerApp.port_retries=0
      ```
-   - Jupyter will open in your browser. Please ignore it and go back to your Anaconda Prompt. There, copy the URL with the local runtime 
+   - Copy the URL with the token printed in the terminal (for example `http://localhost:8888/lab?token=...`).
 
    ![Copy Runtime Address](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f127d3d1-ab9c-4917-a7ab-ef1a2e450233)
 
-4. **Open the Desired Notebook in Google Colab**
+3. **Open the Desired Notebook in Google Colab**
    - Go to the [start page of this wiki](https://github.com/CellMigrationLab/CellTracksColab/wiki) and open the desired notebook in Google Colab or upload one of your local notebooks to Google Colab. 
    - ⚠️ **NOTE:** The notebook from Google Colab is not stored locally on your machine. Therefore, we strongly recommend you download or save it from Colab once the analysis is concluded.
 
-5. **Connect to Local Runtime from Colab**
+4. **Connect to Local Runtime from Colab**
    - In Google Colab, click on the "Connect" button in the top right corner, then select "Connect to local runtime."
    - Paste the URL of your local runtime copied from the console and click "Connect."
 
@@ -149,37 +160,14 @@ Google Colab, while user-friendly, has some limitations, especially concerning d
      <img src="https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/8a2e7ef5-65c9-4337-a074-066612c6be96" alt="Confirm Connection" width="50%"> 
      <img src="https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/f5dd348e-d64c-4bc2-8bcb-3c6e07afe148" alt="Connected" width="45%"> 
 
-6. **Run the Notebook**
+5. **Run the Notebook**
     - Follow the instructions provided in the notebook for running analyses.
-    - ⚠️ **IMPORTANT:** The first section (Part 0) of all notebooks is dedicated to setting up the Google Colab session. Skip these when running the notebooks locally.
-    - ⚠️ **NOTE:** The notebook from Google Colab is not stored locally on your machine. Therefore, we strongly recommend you download or save it from Colab once the analysis is concluded.
+    - Because the code runs on your computer, the **Load key dependencies** cell treats it as a local session: it uses the environment you installed and your local folders (Google Drive is not mounted).
     - ⚠️ **NOTE:** When running the notebooks this side panel might open, but can be ignored:
 
       ![Widget Sidepanel](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/c945e61a-7c13-4605-ba02-2abc0114eb50)
 
 ## Troubleshooting with using Google Colab with Local Runtime:
 
-To use a local runtime, Google Colab connects with HTTP. This traffic may not be enabled by default in some operating systems and browsers. To do so, an additional installation may be required: 
-1. **Install Jupyter HTTP Over WebSockets in the CellTracksColab Environment**
-   - Activate the CellTracksColab Environment using the Anaconda Prompt or the terminal and install the `jupyter_http_over_ws` Python package.
-     ```bash
-     conda activate celltrackscolab
-     pip install jupyter_http_over_ws
-     ```
-
-2. **Enable the Extension**
-   - Enable the Jupyter HTTP over WebSockets extension:
-     ```bash
-     jupyter server extension enable --py jupyter_http_over_ws
-     ```
-
-3. **Start Jupyter Notebook with Google Colab Access**
-   - Follow the same steps as in the section [using Google Colab with Local Runtime](./#running-the-celltrackscolab-notebook-in-google-colab-with-local-runtime), but rather than starting Jupyter Lab alone, you need to enable the connection with Google Colab:
-     ```bash
-     jupyter notebook --NotebookApp.allow_origin='https://colab.research.google.com' --port=8888 --NotebookApp.port_retries=0
-     ```
-     ![Console Output](https://github.com/CellMigrationLab/CellTracksColab/assets/158022513/1730bea9-5dc5-4b43-96fd-b15cb960bce0)
-   
-   - Now you can follow the steps 4-6 from the previous section [Running the CellTracksColab Notebook in Google Colab with Local Runtime](./#running-the-celltrackscolab-notebook-in-google-colab-with-local-runtime).
-
-⚠️ If you are still unable to connect make sure that your **add blocker and any other privacy-enhancing tools in your browser are disabled** for Google Colab to allow the connection with your local computing system.
+- Make sure you started Jupyter Lab with the `--ServerApp.allow_origin='https://colab.research.google.com'` option shown above, and that you pasted the full URL including the token.
+- ⚠️ If you are still unable to connect make sure that your **ad blocker and any other privacy-enhancing tools in your browser are disabled** for Google Colab to allow the connection with your local computing system.

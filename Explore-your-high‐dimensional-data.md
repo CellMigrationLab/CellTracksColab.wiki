@@ -22,7 +22,7 @@ UMAP and t-SNE effectively reduce the dimensionality of cell-tracking datasets w
 2. **UMAP/t-SNE Configuration**: Configure settings for either UMAP or t-SNE. Detailed configuration options are available in the notebook.
 3. **Visualization**: Post-reduction, visualize results in scatter plots, where each point represents a cell track, and its layout indicates similarity in high-dimensional space.
 
-> ![Dataset Balance Evaluation](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/UMAP_2d.png)
+> ![Dataset Balance Evaluation](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/UMAP_2d.png)
 
 
 ## HDBSCAN: Clustering
@@ -37,7 +37,7 @@ HDBSCAN excels in clustering data from UMAP or t-SNE outputs. It determines clus
 2. **Cluster Identification**: The algorithm labels each cell track with its cluster membership.
 3. **Cluster Visualization**: Display clusters in scatter plots, with distinct colors representing each cluster.
 
-> ![Dataset Balance Evaluation](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/HDBSCAN.png)
+> ![Dataset Balance Evaluation](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/HDBSCAN.png)
 
 ### Where Results are Saved
 
@@ -52,7 +52,7 @@ HDBSCAN excels in clustering data from UMAP or t-SNE outputs. It determines clus
 
 Visualize the distribution of clusters across different conditions, revealing each cluster's unique 'fingerprint' per condition.
 
-> ![Dataset Balance Evaluation](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Fingerprint.png)
+> ![Dataset Balance Evaluation](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Fingerprint.png)
 
 ### Understanding Clusters Using Heatmaps
 

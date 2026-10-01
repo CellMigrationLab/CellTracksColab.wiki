@@ -13,7 +13,7 @@ The "Distance to ROI" notebook in CellTracksColab analyzes movement tracks relat
 > **Note**: This notebook only works with 2D + t datasets
 
 
-   - **CellTracksColab - Distance to ROI**  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Distance_to_ROI.ipynb)
+   - **CellTracksColab - Distance to ROI**  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CellMigrationLab/CellTracksColab/blob/main/notebooks/CellTracksColab_Distance_to_ROI/CellTracksColab_Distance_to_ROI.ipynb)
 
 ## Requirements
 
@@ -38,7 +38,7 @@ The "Distance to ROI" notebook in CellTracksColab analyzes movement tracks relat
 
 - **Visual Check**: Validate computed distances in the notebook.
 
-> ![Distance_to_ROI](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Distance_to_ROI.png)
+> ![Distance_to_ROI](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Distance_to_ROI.png)
 
 ### Metrics Computation 
 

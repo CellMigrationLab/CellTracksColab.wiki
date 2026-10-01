@@ -28,7 +28,7 @@ This section provides an interactive way to refine your tracking data. Here's wh
 
 The filtering and smoothing parameters are saved in a CSV file in the results folder, allowing for reproducibility and easy reference for future analyses.
 
-> ![Screenshot of Filtering](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20filter.png)
+> ![Screenshot of Filtering](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Screenshot%20filter.png)
 
 ## 2. Compare Raw vs. Filtered Tracks
 
@@ -36,7 +36,7 @@ After refining your data, it's pivotal to decide which dataset will serve as the
 
 - **Visual Comparison**: Contrast raw and filtered tracks side-by-side to make an informed decision.
 
-> ![Screenshot for Side by Side Comparison](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20compare%20tracks.png)
+> ![Screenshot for Side by Side Comparison](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Screenshot%20compare%20tracks.png)
 
 ## 3. Choosing Data for Further Analysis
 
@@ -47,4 +47,4 @@ This section allows you to select whether to use your filtered and smoothed data
 - **Data Selection**: Use the radio buttons to select either the raw data or the smoothed and filtered data for further analysis.
 - **Confirmation**: Click the "Select" button to confirm your choice.
 
-> ![Screenshot for Data Decision](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/Screenshot%20data%20to%20use.png)
+> ![Screenshot for Data Decision](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/Screenshot%20data%20to%20use.png)

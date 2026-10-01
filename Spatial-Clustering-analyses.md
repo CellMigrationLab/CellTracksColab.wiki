@@ -6,7 +6,7 @@
 ## Access the Notebook
 
 - **CellTracksColab - Track Clustering Analysis**:
-  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guijacquemet/CellTracksColab/blob/main/Notebook/CellTracksColab_Track_Clustering.ipynb)
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CellMigrationLab/CellTracksColab/blob/main/notebooks/CellTracksColab_Track_Clustering/CellTracksColab_Track_Clustering.ipynb)
 
 ## Assessing Spatial Clustering Using Ripley's L Function
 
@@ -39,16 +39,16 @@ This interactive tool allows for comparing and selecting the most suitable analy
 
 - **Plot Results for Each FOV**: Visualize the outcomes of Ripley's L function.
 
-> ![RipleyL](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/RipleyL.png)
+> ![RipleyL](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/RipleyL.png)
 
 - **Choose a Specific Radius and Plot Results**: Focus analysis on a particular spatial scale.
 - **Comparison of Ripley's L Values Across Conditions**: Examine differences across experimental conditions.
 
-> ![RipleyL_conditions](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/RipleyL_conditions.png)
+> ![RipleyL_conditions](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/RipleyL_conditions.png)
 
 - **Plot the Analysis Point for Each FOV**: Gain deeper insights by visualizing the selected analysis points.
 
-> ![coordinates](https://github.com/guijacquemet/CellTracksColab/blob/main/Wiki/coordinates.png)
+> ![coordinates](https://github.com/CellMigrationLab/CellTracksColab/blob/main/Wiki/coordinates.png)
 
 ---
 
